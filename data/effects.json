@@ -1,0 +1,4430 @@
+[
+  {
+    "id": "effect:w:1:anti-armor",
+    "name": "Anti-armor",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Anti-armor"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^\\+50% armor penetration$"
+    ],
+    "mechanics": "Armor penetration bonus.",
+    "parameters": {
+      "armorPenetrationPct": 50
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:aristocrats",
+    "name": "Aristocrat's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Aristocrat's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^up to \\+\\d+% damage based on caps you have\\. currently \\+\\d+%$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:bloodied",
+    "name": "Bloodied",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Bloodied"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^damage increases up to \\+\\d+% as health decreases\\. currently \\+\\d+%$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:juggernauts",
+    "name": "Juggernaut's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Juggernaut's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^damage increases up to \\+\\d+% as health increases\\. currently \\+\\d+%$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:gourmands",
+    "name": "Gourmand's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Gourmand's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^damage increases up to \\+\\d+% as you fill your hunger and thirst meters\\. currently \\+\\d+%$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:mutants",
+    "name": "Mutant's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Mutant's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^damage increases up to \\+\\d+% as you gain mutations\\. currently \\+\\d+%$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:junkies",
+    "name": "Junkie's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Junkie's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^damage increases per addiction up to \\+\\d+% currently \\+\\d+%$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:instigating",
+    "name": "Instigating",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [
+      "Instigating"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% damage against targets above \\d+% health$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:executioners",
+    "name": "Executioner's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Executioner's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% more damage when your target is below \\d+% health$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:hunters",
+    "name": "Hunter's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Hunter's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% damage to animals$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:vampires",
+    "name": "Vampire's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Vampire's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^restore \\d+% health over \\d+ seconds when you hit a target$"
+    ],
+    "mechanics": "Successful hits restore health over time.",
+    "parameters": {
+      "healPct": 2,
+      "durationSeconds": 2
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:furious",
+    "name": "Furious",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Furious"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% damage per onslaught stack, \\+\\d+ max stacks$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:stalkers",
+    "name": "Stalker's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [
+      "Stalker's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% sneak attack damage$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:quad",
+    "name": "Quad",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [
+      "Quad"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^\\+300% ammo capacity$"
+    ],
+    "mechanics": "Increases magazine capacity.",
+    "parameters": {
+      "capacityBonusPct": 300
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:two-shot",
+    "name": "Two Shot",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [
+      "Two Shot"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^\\+1 projectiles \\+\\d+% damage$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:adrenal",
+    "name": "Adrenal",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Adrenal"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:assassins",
+    "name": "Assassin's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Assassin's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:berserkers",
+    "name": "Berserker's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Berserker's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:exterminators",
+    "name": "Exterminator's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Exterminator's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:ferals",
+    "name": "Feral's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "melee"
+    ],
+    "aliases": [],
+    "prefixes": [
+      "Feral's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^target kills makes you go feral faster$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:ghoul-slayers",
+    "name": "Ghoul Slayer's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Ghoul Slayer's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:lucid",
+    "name": "Lucid",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Lucid"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:medics",
+    "name": "Medic's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Medic's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:mutant-slayers",
+    "name": "Mutant Slayer's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Mutant Slayer's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:nocturnal",
+    "name": "Nocturnal",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Nocturnal"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:snipers",
+    "name": "Sniper's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Sniper's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:suppressors",
+    "name": "Suppressor's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Suppressor's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:troubleshooters",
+    "name": "Troubleshooter's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Troubleshooter's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:1:zealots",
+    "name": "Zealot's",
+    "star": 1,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Zealot's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:hitmans",
+    "name": "Hitman's",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% damage while aiming$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:steady",
+    "name": "Steady",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "melee"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% melee damage while not moving$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:rapid",
+    "name": "Rapid",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% weapon speed$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:heavy-hitters",
+    "name": "Heavy Hitter's",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "melee"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% power attack damage$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:bashers",
+    "name": "Basher's",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% bash damage$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:v-a-t-s-enhanced",
+    "name": "V.A.T.S. Enhanced",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% chance to hit a target in v\\.a\\.t\\.s\\.$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:vital",
+    "name": "Vital",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% critical damage$"
+    ],
+    "mechanics": "Increases critical hit damage.",
+    "parameters": {
+      "criticalDamagePct": 50
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:crippling",
+    "name": "Crippling",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% limb damage$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:explosive",
+    "name": "Explosive",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^projectiles explode for \\+\\d+% weapon damage$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:inertial",
+    "name": "Inertial",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^replenish \\d+ action points with each kill$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:last-shot",
+    "name": "Last Shot",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^the last round in a magazine has a \\d+% chance to deal \\+\\d+% damage$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:pick-pocketers",
+    "name": "Pick Pocketer's",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:riposting",
+    "name": "Riposting",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:cryologists",
+    "name": "Cryologist's",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:pyro-technicians",
+    "name": "Pyro-Technician's",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:poisoners",
+    "name": "Poisoner's",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:2:hazmat",
+    "name": "HazMat",
+    "star": 2,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:strength",
+    "name": "Strength",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+3 strength$"
+    ],
+    "mechanics": "Increases strength.",
+    "parameters": {
+      "stat": "Strength",
+      "bonus": 3
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:strength",
+    "name": "Strength",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+2 strength$"
+    ],
+    "mechanics": "Increases strength.",
+    "parameters": {
+      "stat": "Strength",
+      "bonus": 2
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:perception",
+    "name": "Perception",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+3 perception$"
+    ],
+    "mechanics": "Increases perception.",
+    "parameters": {
+      "stat": "Perception",
+      "bonus": 3
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:perception",
+    "name": "Perception",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+2 perception$"
+    ],
+    "mechanics": "Increases perception.",
+    "parameters": {
+      "stat": "Perception",
+      "bonus": 2
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:endurance",
+    "name": "Endurance",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+3 endurance$"
+    ],
+    "mechanics": "Increases endurance.",
+    "parameters": {
+      "stat": "Endurance",
+      "bonus": 3
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:endurance",
+    "name": "Endurance",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+2 endurance$"
+    ],
+    "mechanics": "Increases endurance.",
+    "parameters": {
+      "stat": "Endurance",
+      "bonus": 2
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:charisma",
+    "name": "Charisma",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+3 charisma$"
+    ],
+    "mechanics": "Increases charisma.",
+    "parameters": {
+      "stat": "Charisma",
+      "bonus": 3
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:charisma",
+    "name": "Charisma",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+2 charisma$"
+    ],
+    "mechanics": "Increases charisma.",
+    "parameters": {
+      "stat": "Charisma",
+      "bonus": 2
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:intelligence",
+    "name": "Intelligence",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+3 intelligence$"
+    ],
+    "mechanics": "Increases intelligence.",
+    "parameters": {
+      "stat": "Intelligence",
+      "bonus": 3
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:intelligence",
+    "name": "Intelligence",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+2 intelligence$"
+    ],
+    "mechanics": "Increases intelligence.",
+    "parameters": {
+      "stat": "Intelligence",
+      "bonus": 2
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:agility",
+    "name": "Agility",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+3 agility$"
+    ],
+    "mechanics": "Increases agility.",
+    "parameters": {
+      "stat": "Agility",
+      "bonus": 3
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:agility",
+    "name": "Agility",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+2 agility$"
+    ],
+    "mechanics": "Increases agility.",
+    "parameters": {
+      "stat": "Agility",
+      "bonus": 2
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:luck",
+    "name": "Luck",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+3 luck$"
+    ],
+    "mechanics": "Increases luck.",
+    "parameters": {
+      "stat": "Luck",
+      "bonus": 3
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:luck",
+    "name": "Luck",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+2 luck$"
+    ],
+    "mechanics": "Increases luck.",
+    "parameters": {
+      "stat": "Luck",
+      "bonus": 2
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:nimble",
+    "name": "Nimble",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% faster movement speed while aiming$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:lucky",
+    "name": "Lucky",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [
+      "Lucky Hit"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+ bonus v\\.a\\.t\\.s\\. critical charge$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:swift",
+    "name": "Swift",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% reload speed$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:steadfast",
+    "name": "Steadfast",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+ damage resistance while aiming$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:v-a-t-s-optimized",
+    "name": "V.A.T.S. Optimized",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^-\\d+% action point cost$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:lightweight",
+    "name": "Lightweight",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^-\\d+% weight$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:ghosts",
+    "name": "Ghost's",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\d+% chance to cause the player to be invisible for \\d+ seconds when hitting a target$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:durability",
+    "name": "Durability",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^weapons break \\d+% slower$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:resilient",
+    "name": "Resilient",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "ranged"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^when reloading, gain \\+\\d+ to all resistances$",
+      "^\\+500 damage resistance while reloading$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:barbarian",
+    "name": "Barbarian",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:blocker",
+    "name": "Blocker",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:defenders",
+    "name": "Defender's",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [
+      "melee"
+    ],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+40% chance to automatically block attacks$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:3:glowing",
+    "name": "Glowing",
+    "star": 3,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^target kills increase rads by a small amount\\.$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:polished",
+    "name": "Polished",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^damage increases up to \\+\\d+% as weapon durability increases above 100%\\. currently \\+\\d+%$"
+    ],
+    "mechanics": "Increases damage for weapon condition above normal maximum.",
+    "parameters": {
+      "conditionThresholdPct": 100,
+      "maxDamagePct": 60
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:bullys",
+    "name": "Bully's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:charged",
+    "name": "Charged",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:combo-breakers",
+    "name": "Combo-Breaker's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:conductors",
+    "name": "Conductor's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:electricians",
+    "name": "Electrician's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:encirclers",
+    "name": "Encircler's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:fencers",
+    "name": "Fencer's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:fracturers",
+    "name": "Fracturer's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:icemens",
+    "name": "Icemen's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:pin-pointers",
+    "name": "Pin-Pointer's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:pounders",
+    "name": "Pounder's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:pyromaniacs",
+    "name": "Pyromaniac's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:runners",
+    "name": "Runner's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:stabilizers",
+    "name": "Stabilizer's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:vipers",
+    "name": "Viper's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:regenerating",
+    "name": "Regenerating",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Regenerating"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+(?:\\.\\d+)?% heal rate$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:adrenal",
+    "name": "Adrenal",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Adrenal"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+ damage and energy resistance per kill while on a kill streak \\(max \\d+\\)\\.?$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:nocturnal",
+    "name": "Nocturnal",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Nocturnal"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+ per and agi while cloaked$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:hunters",
+    "name": "Hunter's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Hunter's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^-\\d+% damage from animals$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:ghoul-slayers",
+    "name": "Ghoul Slayer's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Ghoul Slayer's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^-\\d+% damage from ghouls$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:exterminators",
+    "name": "Exterminator's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Exterminator's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^-\\d+% damage from mirelurks and insects$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:troubleshooters",
+    "name": "Troubleshooter's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Troubleshooter's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^-\\d+% damage from robots$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:zealots",
+    "name": "Zealot's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Zealot's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^-\\d+% damage from scorched$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:mutant-slayers",
+    "name": "Mutant Slayer's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Mutant Slayer's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^-\\d+% damage from super mutants$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:r:1:life-saving",
+    "name": "Life Saving",
+    "star": 1,
+    "categories": [
+      "armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Life Saving"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^automatically revive yourself with a stimpak\\. cooldown \\d+ minutes, reduced by \\d+ seconds per additional life saving mod$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:chameleon",
+    "name": "Chameleon",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Chameleon"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^become invisible while sneaking and not moving$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:cloaking",
+    "name": "Cloaking",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Cloaking"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^being hit in melee causes the player to become invisible once every \\d+ seconds$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:r:1:unyielding",
+    "name": "Unyielding",
+    "star": 1,
+    "categories": [
+      "armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Unyielding"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^gain up to \\+\\d+ to all s\\.p\\.e\\.c\\.i\\.a\\.l\\. stats \\(except end\\) when health is low\\. currently \\+\\d+$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:heavyweight",
+    "name": "Heavyweight",
+    "star": 1,
+    "categories": [
+      "armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Heavyweight"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^grants up to \\d+% damage reduction at higher encumberance\\. currently \\d+(?:\\.\\d+)?%\\.?$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:bolstering",
+    "name": "Bolstering",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Bolstering"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^grants up to \\d+% damage reduction at lower health percent\\. currently \\d+(?:\\.\\d+)?%\\.?$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:vanguards",
+    "name": "Vanguard's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Vanguard's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^grants up to \\d+% damage reduction as health increases\\. currently \\d+(?:\\.\\d+)?%\\.?$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:overeaters",
+    "name": "Overeater's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Overeater's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^increases max health up to \\+\\d+ as you fill your hunger and thirst meters\\. currently \\+\\d+$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:aristocrats",
+    "name": "Aristocrat's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Aristocrat's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^reflect incoming damage based on caps held\\. currently \\d+(?:\\.\\d+)?%$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:mutants",
+    "name": "Mutant's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Mutant's"
+    ],
+    "suffixes": [],
+    "patterns": [
+      "^up to \\d+% damage reduction as you acquire more mutations\\. currently \\d+(?:\\.\\d+)?%\\.?$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:assassins",
+    "name": "Assassin's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Assassin's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:auto-stim",
+    "name": "Auto Stim",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Auto Stim"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:ferals",
+    "name": "Feral's",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Feral's"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:lucid",
+    "name": "Lucid",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Lucid"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:1:weightless",
+    "name": "Weightless",
+    "star": 1,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [
+      "Weightless"
+    ],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:antiseptic",
+    "name": "Antiseptic",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% environmental disease resistance$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:powered",
+    "name": "Powered",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% action point regen$"
+    ],
+    "mechanics": "Increases action point regeneration.",
+    "parameters": {
+      "apRegenPct": 5
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:warming",
+    "name": "Warming",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [
+      "Cryo Resistance"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+ cryo resistance$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:pyro-technicians",
+    "name": "Pyro-Technician's",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [
+      "Fire Resistance"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+ fire resistance$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:poisoners",
+    "name": "Poisoner's",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [
+      "Poison Resistance"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+ poison resistance$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:hazmat",
+    "name": "HazMat",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+ radiation resistance$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:glutton",
+    "name": "Glutton",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^hunger and thirst grow \\d+% slower$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:hardy",
+    "name": "Hardy",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^receive \\d+% less explosion damage$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:safecrackers",
+    "name": "Safecracker's",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [
+      "Safecracker"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+1 hacking skill \\+1 lockpicking skill$",
+      "^\\+1 lockpicking skill \\+1 hacking skill$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:dissipating",
+    "name": "Dissipating",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% radiation damage recovery$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:doctors",
+    "name": "Doctor's",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% effectiveness of stimpaks, radaway, and rad-x$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:acrobats",
+    "name": "Acrobat's",
+    "star": 3,
+    "categories": [
+      "armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^-\\d+% fall damage$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:cavaliers",
+    "name": "Cavalier's",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\d+% damage reduction while sprinting\\.$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:sentinels",
+    "name": "Sentinel's",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\d+% damage reduction while standing still\\.$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:belted",
+    "name": "Belted",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^ammo weight reduced by \\d+%$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:durability",
+    "name": "Durability",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^breaks \\d+% slower$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:thru-hikers",
+    "name": "Thru-hiker's",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^food, drink, and chem weights reduced by \\d+%$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:pack-rats",
+    "name": "Pack Rat's",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^junk item weights reduced by \\d+%$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:arms-keepers",
+    "name": "Arms Keeper's",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^weapon weights reduced by \\d+%$"
+    ],
+    "mechanics": "Reduces carried weapon weight.",
+    "parameters": {
+      "weightReductionPct": 20
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:burning",
+    "name": "Burning",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\d+% chance to deal \\d+ fire damage per second for \\d+ seconds to melee attackers\\.$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:frozen",
+    "name": "Frozen",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\d+% chance to deal \\d+ cryo damage per second for \\d+ seconds to melee attackers\\.$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:toxic",
+    "name": "Toxic",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\d+% chance to deal \\d+ poison damage per second for \\d+ seconds to melee attackers\\.$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:electrified",
+    "name": "Electrified",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\d+% chance to deal \\d+ energy damage per second for \\d+ seconds to melee attackers\\.$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": [
+      "Historical or conflicting magnitude/behavior; current patch not established."
+    ],
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:r:3:secret-agents",
+    "name": "Secret Agent's",
+    "star": 3,
+    "categories": [
+      "armor"
+    ],
+    "tags": [],
+    "aliases": [
+      "Sneak"
+    ],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+\\d+% less noise while sneaking \\+\\d+% reduce detection chance$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:4:battle-loaders",
+    "name": "Battle-Loader's",
+    "star": 4,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\d+% chance to instantly reload when bashing enemies \\(up to \\d+% chance on full stack\\)$"
+    ],
+    "mechanics": "Bashing may reload the equipped weapon.",
+    "parameters": {
+      "chancePctPerPiece": 15,
+      "maxChancePct": 75
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:p:4:radioactive-powered",
+    "name": "Radioactive-Powered",
+    "star": 4,
+    "categories": [
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^gain \\+\\d+ action point regen at the cost of rads \\(up to \\+\\d+ action point regen on full stack\\)$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:p:4:propelling",
+    "name": "Propelling",
+    "star": 4,
+    "categories": [
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^movement & sprint speed increased by \\+\\d+% \\(up to \\+\\d+% on full stack\\)$"
+    ],
+    "mechanics": "Boosts movement and sprint speed.",
+    "parameters": {
+      "speedPctPerPiece": 5,
+      "maxSpeedPct": 25
+    },
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:p:4:aegis",
+    "name": "Aegis",
+    "star": 4,
+    "categories": [
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:p:4:choo-choos",
+    "name": "Choo-Choo's",
+    "star": 4,
+    "categories": [
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:p:4:reflective",
+    "name": "Reflective",
+    "star": 4,
+    "categories": [
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:p:4:rejuvenators",
+    "name": "Rejuvenator's",
+    "star": 4,
+    "categories": [
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:p:4:scanners",
+    "name": "Scanner's",
+    "star": 4,
+    "categories": [
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:p:4:stalwarts",
+    "name": "Stalwart's",
+    "star": 4,
+    "categories": [
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:4:bruisers",
+    "name": "Bruiser's",
+    "star": 4,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:4:limit-breaking",
+    "name": "Limit-Breaking",
+    "star": 4,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:4:miasmas",
+    "name": "Miasma's",
+    "star": 4,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:4:rangers",
+    "name": "Ranger's",
+    "star": 4,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:4:runners",
+    "name": "Runner's",
+    "star": 4,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:4:sawbones",
+    "name": "Sawbones",
+    "star": 4,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:4:tankys",
+    "name": "Tanky's",
+    "star": 4,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "mods",
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:fierce",
+    "name": "Fierce",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^fortify limb resistance based on kill streak count\\.$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:rushing",
+    "name": "Rushing",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^gain action points over time while on a kill streak\\. effect becomes stronger the higher the kill streak\\.$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:elementalist",
+    "name": "Elementalist",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^increase all resistances by \\+?25$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:2:pain-killer",
+    "name": "Pain Killer",
+    "star": 2,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:defenders",
+    "name": "Defender's",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+5% chance to automatically block attacks$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:active",
+    "name": "Active",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^max ap increased by \\+20$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:r:3:adamantium",
+    "name": "Adamantium",
+    "star": 3,
+    "categories": [
+      "armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^(?:\\+15% limb damage resistance|receive 15% less limb damage)$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:r:3:reflex",
+    "name": "Reflex",
+    "star": 3,
+    "categories": [
+      "armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^\\+?2% evade(?: chance)?$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:3:healthy",
+    "name": "Healthy",
+    "star": 3,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^max hp increased by \\+20$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:r:3:divers",
+    "name": "Diver's",
+    "star": 3,
+    "categories": [
+      "armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [
+      "^breathe underwater$"
+    ],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:satiated",
+    "name": "Satiated",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:severing",
+    "name": "Severing",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:tarnished",
+    "name": "Tarnished",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:thrill-seekers",
+    "name": "Thrill-Seeker's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:w:4:retaliators",
+    "name": "Retaliator's",
+    "star": 4,
+    "categories": [
+      "weapon"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:4:haulers",
+    "name": "Hauler's",
+    "star": 4,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  },
+  {
+    "id": "effect:a:4:vector",
+    "name": "Vector",
+    "star": 4,
+    "categories": [
+      "armor",
+      "power_armor"
+    ],
+    "tags": [],
+    "aliases": [],
+    "prefixes": [],
+    "suffixes": [],
+    "patterns": [],
+    "mechanics": null,
+    "parameters": null,
+    "restrictions": null,
+    "status": "uncertain",
+    "sourceIds": [
+      "nuka"
+    ],
+    "verification": "provisional",
+    "verifiedAt": null
+  }
+]

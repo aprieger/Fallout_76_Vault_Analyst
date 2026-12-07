@@ -1,1 +1,15 @@
-{"name":"vault-analyst-ingestion","version":"0.1.0","private":true,"type":"module","scripts":{"build":"tsc","test":"node --test test.mjs","import":"node cli.mjs"},"devDependencies":{"typescript":"^5.8.3"}}
+{
+  "name": "vault-analyst-ingestion",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node generate-data.mjs && tsc",
+    "test": "node --test test.mjs knowledge.test.mjs",
+    "import": "node cli.mjs",
+    "coverage": "node coverage.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "weapons",
+    "name": "Fallout Wiki weapons",
+    "url": "https://fallout.fandom.com/wiki/Fallout_76_weapons",
+    "type": "community",
+    "retrieved": "2026-12-07",
+    "revision": null,
+    "gameVersion": null,
+    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+  },
+  {
+    "id": "unique",
+    "name": "Fallout Wiki named weapons",
+    "url": "https://fallout.fandom.com/wiki/Fallout_76_unique_weapons",
+    "type": "community",
+    "retrieved": "2026-12-07",
+    "revision": null,
+    "gameVersion": null,
+    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+  },
+  {
+    "id": "armor",
+    "name": "Fallout Wiki armor",
+    "url": "https://fallout.fandom.com/wiki/Fallout_76_armor",
+    "type": "community",
+    "retrieved": "2026-12-07",
+    "revision": null,
+    "gameVersion": null,
+    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+  },
+  {
+    "id": "pa",
+    "name": "Fallout Wiki power armor",
+    "url": "https://fallout.fandom.com/wiki/Power_armor_(Fallout_76)",
+    "type": "community",
+    "retrieved": "2026-12-07",
+    "revision": null,
+    "gameVersion": null,
+    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+  },
+  {
+    "id": "under",
+    "name": "Fallout Wiki armor and apparel",
+    "url": "https://fallout.fandom.com/wiki/Fallout_76_armor_and_apparel",
+    "type": "community",
+    "retrieved": "2026-12-07",
+    "revision": null,
+    "gameVersion": null,
+    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+  },
+  {
+    "id": "mods",
+    "name": "Ghoul Earth legendary mods",
+    "url": "https://www.ghoul-earth.com/guides/legendary-mods-complete-guide/",
+    "type": "community",
+    "retrieved": "2026-12-07",
+    "revision": null,
+    "gameVersion": null,
+    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+  },
+  {
+    "id": "nuka",
+    "name": "Nuka Knights legendary mods",
+    "url": "https://nukaknights.com/articles/legendary-mods-all-descriptions-and-usages.html",
+    "type": "community",
+    "retrieved": "2026-12-07",
+    "revision": "2026-06-24",
+    "gameVersion": null,
+    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+  },
+  {
+    "id": "patch",
+    "name": "Bethesda World Pets release notes",
+    "url": "https://fallout.bethesda.net/it-IT/news/fallout-76-world-pets-release-notes",
+    "type": "official",
+    "retrieved": "2026-12-07",
+    "revision": null,
+    "gameVersion": null,
+    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+  }
+]
