@@ -1,2 +1,8 @@
 .vscode/
 node_modules/
+itemsmod.ini
+preview.json
+vault-analyst-preview.json
+*-preview.json
+inventory-exports/
+private/
