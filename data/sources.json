@@ -7,7 +7,15 @@
     "retrieved": "2026-12-07",
     "revision": null,
     "gameVersion": null,
-    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+    "license": "General policy: https://www.fandom.com/licensing ; article-specific terms not verified.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "community",
+      "methodology": "Community-maintained reference; per-record game-data methodology not independently established.",
+      "recency": "Older search-indexed reference; current-patch completeness unknown.",
+      "reuse": "facts-and-links-only",
+      "notes": "Fandom general wiki license is CC BY-SA 3.0 unless otherwise stated. Individual pages and exceptions not accessible in this session; no new copied prose."
+    }
   },
   {
     "id": "unique",
@@ -17,7 +25,15 @@
     "retrieved": "2026-12-07",
     "revision": null,
     "gameVersion": null,
-    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+    "license": "General policy: https://www.fandom.com/licensing ; article-specific terms not verified.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "community",
+      "methodology": "Community-maintained reference; per-record game-data methodology not independently established.",
+      "recency": "Older search-indexed reference; current-patch completeness unknown.",
+      "reuse": "facts-and-links-only",
+      "notes": "Fandom general wiki license is CC BY-SA 3.0 unless otherwise stated. Individual pages and exceptions not accessible in this session; no new copied prose."
+    }
   },
   {
     "id": "armor",
@@ -27,7 +43,15 @@
     "retrieved": "2026-12-07",
     "revision": null,
     "gameVersion": null,
-    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+    "license": "General policy: https://www.fandom.com/licensing ; article-specific terms not verified.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "community",
+      "methodology": "Community-maintained reference; per-record game-data methodology not independently established.",
+      "recency": "Older search-indexed reference; current-patch completeness unknown.",
+      "reuse": "facts-and-links-only",
+      "notes": "Fandom general wiki license is CC BY-SA 3.0 unless otherwise stated. Individual pages and exceptions not accessible in this session; no new copied prose."
+    }
   },
   {
     "id": "pa",
@@ -37,7 +61,15 @@
     "retrieved": "2026-12-07",
     "revision": null,
     "gameVersion": null,
-    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+    "license": "General policy: https://www.fandom.com/licensing ; article-specific terms not verified.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "community",
+      "methodology": "Community-maintained reference; per-record game-data methodology not independently established.",
+      "recency": "Older search-indexed reference; current-patch completeness unknown.",
+      "reuse": "facts-and-links-only",
+      "notes": "Fandom general wiki license is CC BY-SA 3.0 unless otherwise stated. Individual pages and exceptions not accessible in this session; no new copied prose."
+    }
   },
   {
     "id": "under",
@@ -47,7 +79,15 @@
     "retrieved": "2026-12-07",
     "revision": null,
     "gameVersion": null,
-    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+    "license": "General policy: https://www.fandom.com/licensing ; article-specific terms not verified.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "community",
+      "methodology": "Community-maintained reference; per-record game-data methodology not independently established.",
+      "recency": "Older search-indexed reference; current-patch completeness unknown.",
+      "reuse": "facts-and-links-only",
+      "notes": "Fandom general wiki license is CC BY-SA 3.0 unless otherwise stated. Individual pages and exceptions not accessible in this session; no new copied prose."
+    }
   },
   {
     "id": "mods",
@@ -55,9 +95,17 @@
     "url": "https://www.ghoul-earth.com/guides/legendary-mods-complete-guide/",
     "type": "community",
     "retrieved": "2026-12-07",
-    "revision": null,
+    "revision": "2026-11-22",
     "gameVersion": null,
-    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "community",
+      "methodology": "Author reports ESM data and in-game testing; not independently reproduced.",
+      "recency": "Predates Dec 1 patch; labels November data The Backwoods; Bloodied values conflict with current patch.",
+      "reuse": "unresolved",
+      "notes": "Reference only; no verified reuse permission or tier methodology. Star number is not a usefulness tier."
+    }
   },
   {
     "id": "nuka",
@@ -67,16 +115,158 @@
     "retrieved": "2026-12-07",
     "revision": "2026-06-24",
     "gameVersion": null,
-    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "community",
+      "methodology": "Curated description and usage guide; per-effect testing not independently reproduced.",
+      "recency": "Last shown update June 24, 2026; predates World Pets.",
+      "reuse": "permission-required",
+      "notes": "Imprint reserves reproduction outside legal allowances: https://nukaknights.com/imprint.html . No tier dataset imported."
+    }
   },
   {
     "id": "patch",
     "name": "Bethesda World Pets release notes",
-    "url": "https://fallout.bethesda.net/it-IT/news/fallout-76-world-pets-release-notes",
+    "url": "https://bethesda.net/en-US/news/fallout-76-world-pets-release-notes",
+    "type": "official",
+    "retrieved": "2026-12-07",
+    "revision": "2026-12-01",
+    "gameVersion": "1.7.28.12",
+    "license": "Public release notes; original factual summaries only, no blanket reuse license.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "primary",
+      "methodology": "Publisher live release notes; specific changes, not exhaustive game data.",
+      "recency": "Latest live version located at review date.",
+      "reuse": "facts-and-links-only",
+      "notes": "A later update was announced as planned; recheck before using after next patch."
+    }
+  },
+  {
+    "id": "patch-infestations",
+    "name": "Bethesda Infestations release notes",
+    "url": "https://fallout.bethesda.net/en-US/news/fallout-76-infestations-release-notes",
+    "type": "official",
+    "retrieved": "2026-12-07",
+    "revision": "2026-06-02",
+    "gameVersion": "1.7.25.13",
+    "license": "Original factual summaries only.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "primary",
+      "methodology": "Publisher live release notes.",
+      "recency": "Historical release.",
+      "reuse": "facts-and-links-only",
+      "notes": "Diver effect change, not current-patch verification."
+    }
+  },
+  {
+    "id": "patch-slasher",
+    "name": "Bethesda The Slasher release notes",
+    "url": "https://fallout.bethesda.net/en-US/news/fallout-76-the-slasher-release-notes",
+    "type": "official",
+    "retrieved": "2026-12-07",
+    "revision": "2026-09-15",
+    "gameVersion": "1.7.26.13",
+    "license": "Original factual summaries only.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "primary",
+      "methodology": "Publisher live release notes.",
+      "recency": "Historical release.",
+      "reuse": "facts-and-links-only",
+      "notes": "Unique item modifiability changed; item-specific eligibility remains incomplete."
+    }
+  },
+  {
+    "id": "patch-october",
+    "name": "Bethesda October 20 release notes",
+    "url": "https://fallout.bethesda.net/en-US/news/fallout-76-update-notes-october-20",
+    "type": "official",
+    "retrieved": "2026-12-07",
+    "revision": "2026-10-20",
+    "gameVersion": "1.7.27.11",
+    "license": "Original factual summaries only.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "primary",
+      "methodology": "Publisher live release notes.",
+      "recency": "Historical release.",
+      "reuse": "facts-and-links-only",
+      "notes": "Reviewed for intervening changes; not exhaustive."
+    }
+  },
+  {
+    "id": "patch-backwoods",
+    "name": "Bethesda The Backwoods release notes",
+    "url": "https://fallout.bethesda.net/en-US/news/fallout-76-the-backwoods-release-notes",
     "type": "official",
     "retrieved": "2026-12-07",
     "revision": null,
     "gameVersion": null,
-    "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+    "license": "Original factual summaries only.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "primary",
+      "methodology": "Publisher live release notes.",
+      "recency": "Historical release.",
+      "reuse": "facts-and-links-only",
+      "notes": "Hazmat resistance behavior changed; exact current values not established."
+    }
+  },
+  {
+    "id": "body-suits",
+    "name": "Fallout Wiki body suits",
+    "url": "https://fallout.fandom.com/wiki/Fallout_76_body_suits",
+    "type": "community",
+    "retrieved": "2026-12-07",
+    "revision": null,
+    "gameVersion": null,
+    "license": "General wiki policy https://www.fandom.com/licensing ; no new copied prose.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "community",
+      "methodology": "Community-maintained classification; search excerpt only.",
+      "recency": "Indexed before December patch.",
+      "reuse": "facts-and-links-only",
+      "notes": "General Fandom CC BY-SA policy; specific page inaccessible. Classification and older eligibility are provisional."
+    }
+  },
+  {
+    "id": "community-build-feral",
+    "name": "Nuka Knights feral unarmed build example",
+    "url": "https://nukaknights.com/articles/build-guide-feral-ghoul-unarmed-reverse-onslaught.html",
+    "type": "community",
+    "retrieved": "2026-12-07",
+    "revision": null,
+    "gameVersion": null,
+    "license": "Imprint reserves reuse outside legal allowances.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "community",
+      "methodology": "Individual build example, not a controlled tier study.",
+      "recency": "Predates current patch.",
+      "reuse": "permission-required",
+      "notes": "A build example is not a universal rating; no tier inferred."
+    }
+  },
+  {
+    "id": "community-ranking-timesaver",
+    "name": "Timesaver best legendary effects guide",
+    "url": "https://timesaver.gg/blog/fallout-76-best-legendary-effects-guide-2026",
+    "type": "community",
+    "retrieved": "2026-12-07",
+    "revision": null,
+    "gameVersion": null,
+    "license": "Reuse permission not established.",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "authority": "secondary",
+      "methodology": "Editorial ranking; methodology and source-specific reuse not established.",
+      "recency": "Predates World Pets.",
+      "reuse": "unresolved",
+      "notes": "Not accepted as a current moderated rating; commercial source."
+    }
   }
 ]

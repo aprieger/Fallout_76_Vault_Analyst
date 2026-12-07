@@ -1,0 +1,30 @@
+{
+  "version": "0.3.0-provisional.1",
+  "catalogRevision": "0.3.0-seed.1",
+  "mechanicsRevision": "0.3.0-mechanics.1",
+  "compatibilityRevision": "0.3.0-compatibility.1",
+  "archetypeRevision": "0.3.0-archetypes.1",
+  "synergyRevision": "0.3.0-synergies.1",
+  "ratingsRevision": "0.3.0-ratings.1",
+  "assessmentRevision": "0.3.0-assessments.1",
+  "publishedAt": "2026-12-07",
+  "minConfidence": 0.8,
+  "knowledgeMaxAgeDays": 90,
+  "ratingMaxAgeDays": 90,
+  "keepThreshold": 75,
+  "tradeThreshold": 75,
+  "preserveTradeThreshold": 50,
+  "preserveCollectibilityThreshold": 50,
+  "scrapMaxScore": 25,
+  "ratingConflictDelta": 15,
+  "assessmentConflictDelta": 15,
+  "allowedRatingMethodologies": [],
+  "allowedAssessmentMethodologies": [],
+  "buildFitMethod": "equal-weight-explicit-preference-checks-v1",
+  "productionScrapEnabled": false,
+  "syntheticScrapEnabled": false,
+  "notes": [
+    "Thresholds are conservative application policy choices, not measured game or market facts.",
+    "No real inventory scrap candidates in this revision."
+  ]
+}

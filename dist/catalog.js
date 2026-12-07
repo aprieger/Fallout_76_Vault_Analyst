@@ -15,12 +15,35 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "weapons"
+            "weapons",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher names this weapon in World Pets. Internal ID, English base name and broad weapon category supported; configuration, subtype and aliases remain provisional."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons",
+                "patch"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:tesla-rifle",
@@ -44,7 +67,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:gauss-rifle",
@@ -68,7 +112,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:hunting-rifle",
@@ -93,7 +158,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:lever-action-rifle",
@@ -118,7 +204,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:handmade-rifle",
@@ -141,7 +248,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:combat-rifle",
@@ -164,7 +292,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:assault-rifle",
@@ -187,7 +336,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:radium-rifle",
@@ -210,7 +380,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:black-powder-rifle",
@@ -233,7 +424,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:alien-disintegrator",
@@ -257,7 +469,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:syringer",
@@ -280,7 +513,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:10mm-submachine-gun",
@@ -305,7 +559,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:submachine-gun",
@@ -328,7 +603,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:v63-laser-carbine",
@@ -352,7 +648,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:10mm-pistol",
@@ -375,7 +692,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:44-pistol",
@@ -400,7 +738,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:western-revolver",
@@ -423,7 +782,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:single-action-revolver",
@@ -441,12 +821,35 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "weapons"
+            "weapons",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher names this weapon in World Pets. Internal ID, English base name and broad weapon category supported; configuration, subtype and aliases remain provisional."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons",
+                "patch"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:black-powder-pistol",
@@ -469,7 +872,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:black-powder-blunderbuss",
@@ -492,7 +916,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:crusader-pistol",
@@ -515,7 +960,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:gamma-gun",
@@ -539,7 +1005,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:gauss-pistol",
@@ -558,12 +1045,35 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "weapons"
+            "weapons",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher names this weapon in World Pets. Internal ID, English base name and broad weapon category supported; configuration, subtype and aliases remain provisional."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons",
+                "patch"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:pipe-pistol",
@@ -586,7 +1096,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:pipe-revolver",
@@ -609,7 +1140,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:pipe-bolt-action",
@@ -632,7 +1184,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:salvaged-assaultron-head",
@@ -655,7 +1228,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:flare-gun",
@@ -678,7 +1272,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:alien-blaster",
@@ -702,7 +1317,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:light-machine-gun",
@@ -720,12 +1356,35 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "weapons"
+            "weapons",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher names this weapon in World Pets. Internal ID, English base name and broad weapon category supported; configuration, subtype and aliases remain provisional."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons",
+                "patch"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:gatling-plasma",
@@ -749,7 +1408,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:flamer",
@@ -773,7 +1453,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:gatling-laser",
@@ -797,7 +1498,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:ultracite-gatling-laser",
@@ -821,7 +1543,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:broadsider",
@@ -845,7 +1588,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:minigun",
@@ -868,7 +1632,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:missile-launcher",
@@ -892,7 +1677,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:auto-grenade-launcher",
@@ -918,7 +1724,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:cryolator",
@@ -942,7 +1769,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:50-cal-machine-gun",
@@ -960,12 +1808,35 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "weapons"
+            "weapons",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher names this weapon in World Pets. Internal ID, English base name and broad weapon category supported; configuration, subtype and aliases remain provisional."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons",
+                "patch"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:gatling-gun",
@@ -988,7 +1859,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:gauss-minigun",
@@ -1012,7 +1904,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:fat-man",
@@ -1036,7 +1949,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:plasma-caster",
@@ -1060,7 +1994,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:harpoon-gun",
@@ -1083,7 +2038,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:pepper-shaker",
@@ -1106,7 +2082,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:combat-shotgun",
@@ -1124,12 +2121,35 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "weapons"
+            "weapons",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher names this weapon in World Pets. Internal ID, English base name and broad weapon category supported; configuration, subtype and aliases remain provisional."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons",
+                "patch"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:double-barrel-shotgun",
@@ -1154,7 +2174,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:pump-action-shotgun",
@@ -1177,7 +2218,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:gauss-shotgun",
@@ -1196,12 +2258,35 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "weapons"
+            "weapons",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher names this weapon in World Pets. Internal ID, English base name and broad weapon category supported; configuration, subtype and aliases remain provisional."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons",
+                "patch"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:bow",
@@ -1224,7 +2309,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:compound-bow",
@@ -1247,7 +2353,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:crossbow",
@@ -1270,7 +2397,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:combat-knife",
@@ -1293,7 +2441,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:switchblade",
@@ -1316,7 +2485,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:machete",
@@ -1339,7 +2529,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:chinese-officer-sword",
@@ -1362,7 +2573,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:assaultron-blade",
@@ -1385,7 +2617,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:bowie-knife",
@@ -1408,7 +2661,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:cultist-dagger",
@@ -1431,7 +2705,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:death-tambo",
@@ -1454,7 +2749,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:hatchet",
@@ -1477,7 +2793,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:lead-pipe",
@@ -1500,7 +2837,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:pipe-wrench",
@@ -1523,7 +2881,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:rolling-pin",
@@ -1546,7 +2925,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:sickle",
@@ -1569,7 +2969,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:walking-cane",
@@ -1592,7 +3013,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:drill",
@@ -1616,7 +3058,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:ripper",
@@ -1640,7 +3103,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:shishkebab",
@@ -1663,7 +3147,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:ski-sword",
@@ -1686,7 +3191,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:revolutionary-sword",
@@ -1709,7 +3235,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:sheepsquatch-club",
@@ -1732,7 +3279,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:baseball-bat",
@@ -1755,7 +3323,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:board",
@@ -1778,7 +3367,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:fire-axe",
@@ -1801,7 +3411,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:grognak-axe",
@@ -1824,7 +3455,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:golf-club",
@@ -1847,7 +3499,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:pickaxe",
@@ -1870,7 +3543,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:pitchfork",
@@ -1893,7 +3587,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:pool-cue",
@@ -1916,7 +3631,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:shovel",
@@ -1939,7 +3675,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:sledgehammer",
@@ -1962,7 +3719,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:super-sledge",
@@ -1985,7 +3763,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:war-drum",
@@ -2008,7 +3807,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:pole-hook",
@@ -2031,7 +3851,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:sheepsquatch-staff",
@@ -2054,7 +3895,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:chainsaw",
@@ -2078,7 +3940,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:auto-axe",
@@ -2102,7 +3985,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:mr-handy-buzz-blade",
@@ -2126,7 +4030,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:tenderizer",
@@ -2149,7 +4074,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:protest-sign",
@@ -2172,7 +4118,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:boxing-glove",
@@ -2195,7 +4162,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:deathclaw-gauntlet",
@@ -2218,7 +4206,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:power-fist",
@@ -2241,7 +4250,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:mole-miner-gauntlet",
@@ -2264,7 +4294,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:knuckles",
@@ -2287,7 +4338,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:bear-arm",
@@ -2310,7 +4382,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:gauntlet",
@@ -2333,7 +4426,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:meat-hook",
@@ -2356,7 +4470,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:plasma-gun",
@@ -2391,7 +4526,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:enclave-plasma-gun",
@@ -2426,7 +4582,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:laser-gun",
@@ -2461,7 +4638,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:ultracite-laser-gun",
@@ -2496,7 +4694,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "weapons"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "weapon:all-rise",
@@ -2514,12 +4733,37 @@ export const catalog = [
         "baseId": "weapon:super-sledge",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:bunker-buster",
@@ -2538,12 +4782,37 @@ export const catalog = [
         "baseId": "weapon:missile-launcher",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:the-fixer",
@@ -2561,12 +4830,37 @@ export const catalog = [
         "baseId": "weapon:combat-rifle",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:holy-fire",
@@ -2585,12 +4879,38 @@ export const catalog = [
         "baseId": "weapon:flamer",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification.",
+            "September release notes identify a changed inherent effect; old default legendary rolls are not immutable. Current item-specific behavior requires verification."
+        ]
     },
     {
         "id": "weapon:elders-mark",
@@ -2608,12 +4928,38 @@ export const catalog = [
         "baseId": "weapon:submachine-gun",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification.",
+            "September release notes identify a changed inherent effect; old default legendary rolls are not immutable. Current item-specific behavior requires verification."
+        ]
     },
     {
         "id": "weapon:cold-shoulder",
@@ -2631,12 +4977,37 @@ export const catalog = [
         "baseId": "weapon:double-barrel-shotgun",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:ticket-to-revenge",
@@ -2654,12 +5025,37 @@ export const catalog = [
         "baseId": "weapon:railway-rifle",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:anchorage-ace",
@@ -2677,12 +5073,37 @@ export const catalog = [
         "baseId": "weapon:10mm-submachine-gun",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:perfect-storm",
@@ -2700,12 +5121,37 @@ export const catalog = [
         "baseId": "weapon:10mm-submachine-gun",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:longshot",
@@ -2723,12 +5169,37 @@ export const catalog = [
         "baseId": "weapon:hunting-rifle",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:slug-buster",
@@ -2748,12 +5219,37 @@ export const catalog = [
         "baseId": "weapon:plasma-gun",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:v63-bertha",
@@ -2772,12 +5268,37 @@ export const catalog = [
         "baseId": "weapon:tesla-rifle",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:the-dragon",
@@ -2795,12 +5316,37 @@ export const catalog = [
         "baseId": "weapon:black-powder-rifle",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:western-spirit",
@@ -2818,12 +5364,37 @@ export const catalog = [
         "baseId": "weapon:lever-action-rifle",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:love-tap",
@@ -2841,12 +5412,37 @@ export const catalog = [
         "baseId": "weapon:submachine-gun",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:red-terror",
@@ -2864,12 +5460,37 @@ export const catalog = [
         "baseId": "weapon:light-machine-gun",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:gunther-s-big-iron",
@@ -2887,12 +5508,37 @@ export const catalog = [
         "baseId": "weapon:single-action-revolver",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "weapon:valkyrie",
@@ -2911,12 +5557,37 @@ export const catalog = [
         "baseId": "weapon:gatling-laser",
         "configurations": {},
         "sourceIds": [
-            "unique"
+            "unique",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "unique",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "armor:Combat Armor:Left Arm",
@@ -2940,7 +5611,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Combat Armor:Right Arm",
@@ -2964,7 +5656,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Combat Armor:Left Leg",
@@ -2988,7 +5701,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Combat Armor:Right Leg",
@@ -3012,7 +5746,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Combat Armor:Chest Piece",
@@ -3036,7 +5791,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Combat Armor:Left Arm",
@@ -3060,7 +5836,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Combat Armor:Right Arm",
@@ -3084,7 +5881,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Combat Armor:Left Leg",
@@ -3108,7 +5926,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Combat Armor:Right Leg",
@@ -3132,7 +5971,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Combat Armor:Chest Piece",
@@ -3156,7 +6016,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Combat Armor:Left Arm",
@@ -3180,7 +6061,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Combat Armor:Right Arm",
@@ -3204,7 +6106,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Combat Armor:Left Leg",
@@ -3228,7 +6151,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Combat Armor:Right Leg",
@@ -3252,7 +6196,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Combat Armor:Chest Piece",
@@ -3276,7 +6241,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Combat Armor:Left Arm",
@@ -3300,7 +6286,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Combat Armor:Right Arm",
@@ -3324,7 +6331,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Combat Armor:Left Leg",
@@ -3348,7 +6376,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Combat Armor:Right Leg",
@@ -3372,7 +6421,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Combat Armor:Chest Piece",
@@ -3396,7 +6466,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Metal:Left Arm",
@@ -3420,7 +6511,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Metal:Right Arm",
@@ -3444,7 +6556,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Metal:Left Leg",
@@ -3468,7 +6601,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Metal:Right Leg",
@@ -3492,7 +6646,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Metal:Chest Piece",
@@ -3516,7 +6691,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Metal:Left Arm",
@@ -3540,7 +6736,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Metal:Right Arm",
@@ -3564,7 +6781,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Metal:Left Leg",
@@ -3588,7 +6826,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Metal:Right Leg",
@@ -3612,7 +6871,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Metal:Chest Piece",
@@ -3636,7 +6916,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Metal:Left Arm",
@@ -3660,7 +6961,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Metal:Right Arm",
@@ -3684,7 +7006,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Metal:Left Leg",
@@ -3708,7 +7051,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Metal:Right Leg",
@@ -3732,7 +7096,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Metal:Chest Piece",
@@ -3756,7 +7141,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Metal:Left Arm",
@@ -3780,7 +7186,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Metal:Right Arm",
@@ -3804,7 +7231,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Metal:Left Leg",
@@ -3828,7 +7276,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Metal:Right Leg",
@@ -3852,7 +7321,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Metal:Chest Piece",
@@ -3876,7 +7366,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Robot:Left Arm",
@@ -3900,7 +7411,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Robot:Right Arm",
@@ -3924,7 +7456,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Robot:Left Leg",
@@ -3948,7 +7501,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Robot:Right Leg",
@@ -3972,7 +7546,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Robot:Chest Piece",
@@ -3996,7 +7591,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Robot:Left Arm",
@@ -4020,7 +7636,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Robot:Right Arm",
@@ -4044,7 +7681,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Robot:Left Leg",
@@ -4068,7 +7726,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Robot:Right Leg",
@@ -4092,7 +7771,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Robot:Chest Piece",
@@ -4116,7 +7816,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Robot:Left Arm",
@@ -4140,7 +7861,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Robot:Right Arm",
@@ -4164,7 +7906,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Robot:Left Leg",
@@ -4188,7 +7951,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Robot:Right Leg",
@@ -4212,7 +7996,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Robot:Chest Piece",
@@ -4236,7 +8041,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Robot:Left Arm",
@@ -4260,7 +8086,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Robot:Right Arm",
@@ -4284,7 +8131,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Robot:Left Leg",
@@ -4308,7 +8176,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Robot:Right Leg",
@@ -4332,7 +8221,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Robot:Chest Piece",
@@ -4356,7 +8266,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Leather:Left Arm",
@@ -4380,7 +8311,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Leather:Right Arm",
@@ -4404,7 +8356,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Leather:Left Leg",
@@ -4428,7 +8401,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Leather:Right Leg",
@@ -4452,7 +8446,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Leather:Chest Piece",
@@ -4476,7 +8491,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Leather:Left Arm",
@@ -4500,7 +8536,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Leather:Right Arm",
@@ -4524,7 +8581,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Leather:Left Leg",
@@ -4548,7 +8626,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Leather:Right Leg",
@@ -4572,7 +8671,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Leather:Chest Piece",
@@ -4596,7 +8716,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Leather:Left Arm",
@@ -4620,7 +8761,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Leather:Right Arm",
@@ -4644,7 +8806,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Leather:Left Leg",
@@ -4668,7 +8851,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Leather:Right Leg",
@@ -4692,7 +8896,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Leather:Chest Piece",
@@ -4716,7 +8941,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Leather:Left Arm",
@@ -4740,7 +8986,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Leather:Right Arm",
@@ -4764,7 +9031,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Leather:Left Leg",
@@ -4788,7 +9076,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Leather:Right Leg",
@@ -4812,7 +9121,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Leather:Chest Piece",
@@ -4836,7 +9166,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Raider:Left Arm",
@@ -4860,7 +9211,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Raider:Right Arm",
@@ -4884,7 +9256,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Raider:Left Leg",
@@ -4908,7 +9301,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Raider:Right Leg",
@@ -4932,7 +9346,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Raider:Chest Piece",
@@ -4956,7 +9391,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Raider:Left Arm",
@@ -4980,7 +9436,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Raider:Right Arm",
@@ -5004,7 +9481,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Raider:Left Leg",
@@ -5028,7 +9526,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Raider:Right Leg",
@@ -5052,7 +9571,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Light Raider:Chest Piece",
@@ -5076,7 +9616,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Raider:Left Arm",
@@ -5100,7 +9661,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Raider:Right Arm",
@@ -5124,7 +9706,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Raider:Left Leg",
@@ -5148,7 +9751,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Raider:Right Leg",
@@ -5172,7 +9796,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Sturdy Raider:Chest Piece",
@@ -5196,7 +9841,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Raider:Left Arm",
@@ -5220,7 +9886,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Raider:Right Arm",
@@ -5244,7 +9931,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Raider:Left Leg",
@@ -5268,7 +9976,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Raider:Right Leg",
@@ -5292,7 +10021,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Heavy Raider:Chest Piece",
@@ -5316,7 +10066,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Trapper:Left Arm",
@@ -5340,7 +10111,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Trapper:Right Arm",
@@ -5364,7 +10156,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Trapper:Left Leg",
@@ -5388,7 +10201,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Trapper:Right Leg",
@@ -5412,7 +10246,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Trapper:Chest Piece",
@@ -5436,7 +10291,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Marine Armor:Left Arm",
@@ -5460,7 +10336,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Marine Armor:Right Arm",
@@ -5484,7 +10381,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Marine Armor:Left Leg",
@@ -5508,7 +10426,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Marine Armor:Right Leg",
@@ -5532,7 +10471,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Marine Armor:Chest Piece",
@@ -5556,7 +10516,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Forest Scout:Left Arm",
@@ -5581,7 +10562,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Forest Scout:Right Arm",
@@ -5606,7 +10608,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Forest Scout:Left Leg",
@@ -5631,7 +10654,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Forest Scout:Right Leg",
@@ -5656,7 +10700,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Forest Scout:Chest Piece",
@@ -5681,7 +10746,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Urban Scout:Left Arm",
@@ -5706,7 +10792,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Urban Scout:Right Arm",
@@ -5731,7 +10838,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Urban Scout:Left Leg",
@@ -5756,7 +10884,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Urban Scout:Right Leg",
@@ -5781,7 +10930,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Urban Scout:Chest Piece",
@@ -5806,7 +10976,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Wood:Left Arm",
@@ -5830,7 +11021,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Wood:Right Arm",
@@ -5854,7 +11066,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Wood:Left Leg",
@@ -5878,7 +11111,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Wood:Right Leg",
@@ -5902,7 +11156,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Wood:Chest Piece",
@@ -5926,7 +11201,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Secret Service:Left Arm",
@@ -5950,7 +11246,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Secret Service:Right Arm",
@@ -5974,7 +11291,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Secret Service:Left Leg",
@@ -5998,7 +11336,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Secret Service:Right Leg",
@@ -6022,7 +11381,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Secret Service:Chest Piece",
@@ -6046,7 +11426,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Brotherhood Recon:Left Arm",
@@ -6070,7 +11471,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Brotherhood Recon:Right Arm",
@@ -6094,7 +11516,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Brotherhood Recon:Left Leg",
@@ -6118,7 +11561,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Brotherhood Recon:Right Leg",
@@ -6142,7 +11606,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Brotherhood Recon:Chest Piece",
@@ -6166,7 +11651,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Civil Engineer:Left Arm",
@@ -6190,7 +11696,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Civil Engineer:Right Arm",
@@ -6214,7 +11741,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Civil Engineer:Left Leg",
@@ -6238,7 +11786,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Civil Engineer:Right Leg",
@@ -6262,7 +11831,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Civil Engineer:Chest Piece",
@@ -6286,7 +11876,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Covert Scout:Left Arm",
@@ -6310,7 +11921,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Covert Scout:Right Arm",
@@ -6334,7 +11966,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Covert Scout:Left Leg",
@@ -6358,7 +12011,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Covert Scout:Right Leg",
@@ -6382,7 +12056,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Covert Scout:Chest Piece",
@@ -6406,7 +12101,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Thorn:Left Arm",
@@ -6430,7 +12146,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Thorn:Right Arm",
@@ -6454,7 +12191,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Thorn:Left Leg",
@@ -6478,7 +12236,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Thorn:Right Leg",
@@ -6502,7 +12281,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Thorn:Chest Piece",
@@ -6526,7 +12326,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Solar:Left Arm",
@@ -6550,7 +12371,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Solar:Right Arm",
@@ -6574,7 +12416,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Solar:Left Leg",
@@ -6598,7 +12461,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Solar:Right Leg",
@@ -6622,7 +12506,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Solar:Chest Piece",
@@ -6646,7 +12551,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Arctic Marine:Left Arm",
@@ -6670,7 +12596,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Arctic Marine:Right Arm",
@@ -6694,7 +12641,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Arctic Marine:Left Leg",
@@ -6718,7 +12686,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Arctic Marine:Right Leg",
@@ -6742,7 +12731,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:Arctic Marine:Chest Piece",
@@ -6766,7 +12776,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Excavator:Left Arm",
@@ -6791,7 +12822,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Excavator:Right Arm",
@@ -6816,7 +12868,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Excavator:Left Leg",
@@ -6841,7 +12914,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Excavator:Right Leg",
@@ -6866,7 +12960,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Excavator:Torso",
@@ -6890,7 +13005,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Excavator:Helmet",
@@ -6914,7 +13050,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Ultracite:Left Arm",
@@ -6939,7 +13096,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Ultracite:Right Arm",
@@ -6964,7 +13142,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Ultracite:Left Leg",
@@ -6989,7 +13188,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Ultracite:Right Leg",
@@ -7014,7 +13234,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Ultracite:Torso",
@@ -7038,7 +13279,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Ultracite:Helmet",
@@ -7062,7 +13324,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:X-01:Left Arm",
@@ -7088,7 +13371,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:X-01:Right Arm",
@@ -7114,7 +13418,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:X-01:Left Leg",
@@ -7140,7 +13465,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:X-01:Right Leg",
@@ -7166,7 +13512,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:X-01:Torso",
@@ -7191,7 +13558,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:X-01:Helmet",
@@ -7216,7 +13604,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-45:Left Arm",
@@ -7241,7 +13650,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-45:Right Arm",
@@ -7266,7 +13696,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-45:Left Leg",
@@ -7291,7 +13742,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-45:Right Leg",
@@ -7316,7 +13788,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-45:Torso",
@@ -7340,7 +13833,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-45:Helmet",
@@ -7364,7 +13878,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-51b:Left Arm",
@@ -7389,7 +13924,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-51b:Right Arm",
@@ -7414,7 +13970,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-51b:Left Leg",
@@ -7439,7 +14016,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-51b:Right Leg",
@@ -7464,7 +14062,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-51b:Torso",
@@ -7488,7 +14107,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-51b:Helmet",
@@ -7512,7 +14152,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-60:Left Arm",
@@ -7537,7 +14198,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-60:Right Arm",
@@ -7562,7 +14244,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-60:Left Leg",
@@ -7587,7 +14290,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-60:Right Leg",
@@ -7612,7 +14336,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-60:Torso",
@@ -7636,7 +14381,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-60:Helmet",
@@ -7660,7 +14426,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Raider Power:Left Arm",
@@ -7685,7 +14472,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Raider Power:Right Arm",
@@ -7710,7 +14518,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Raider Power:Left Leg",
@@ -7735,7 +14564,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Raider Power:Right Leg",
@@ -7760,7 +14610,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Raider Power:Torso",
@@ -7784,7 +14655,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Raider Power:Helmet",
@@ -7808,7 +14700,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-65:Left Arm",
@@ -7833,7 +14746,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-65:Right Arm",
@@ -7858,7 +14792,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-65:Left Leg",
@@ -7883,7 +14838,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-65:Right Leg",
@@ -7908,7 +14884,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-65:Torso",
@@ -7932,7 +14929,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:T-65:Helmet",
@@ -7956,7 +14974,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Hellcat:Left Arm",
@@ -7976,12 +15015,37 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "pa"
+            "pa",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": "World Pets: damage reduction starts at 5%; each teammate in power armor adds another 5%. Activation details are not established here.",
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa",
+                "patch"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Official patch confirms the stated Hellcat set-bonus change, not exact activation rules or this piece’s independent defense."
+        },
+        "specialMechanics": [
+            "Hellcat set bonus depends on teammate equipment; do not calculate individual or full-set effectiveness from this record."
+        ]
     },
     {
         "id": "pa:Hellcat:Right Arm",
@@ -8001,12 +15065,37 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "pa"
+            "pa",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": "World Pets: damage reduction starts at 5%; each teammate in power armor adds another 5%. Activation details are not established here.",
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa",
+                "patch"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Official patch confirms the stated Hellcat set-bonus change, not exact activation rules or this piece’s independent defense."
+        },
+        "specialMechanics": [
+            "Hellcat set bonus depends on teammate equipment; do not calculate individual or full-set effectiveness from this record."
+        ]
     },
     {
         "id": "pa:Hellcat:Left Leg",
@@ -8026,12 +15115,37 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "pa"
+            "pa",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": "World Pets: damage reduction starts at 5%; each teammate in power armor adds another 5%. Activation details are not established here.",
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa",
+                "patch"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Official patch confirms the stated Hellcat set-bonus change, not exact activation rules or this piece’s independent defense."
+        },
+        "specialMechanics": [
+            "Hellcat set bonus depends on teammate equipment; do not calculate individual or full-set effectiveness from this record."
+        ]
     },
     {
         "id": "pa:Hellcat:Right Leg",
@@ -8051,12 +15165,37 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "pa"
+            "pa",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": "World Pets: damage reduction starts at 5%; each teammate in power armor adds another 5%. Activation details are not established here.",
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa",
+                "patch"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Official patch confirms the stated Hellcat set-bonus change, not exact activation rules or this piece’s independent defense."
+        },
+        "specialMechanics": [
+            "Hellcat set bonus depends on teammate equipment; do not calculate individual or full-set effectiveness from this record."
+        ]
     },
     {
         "id": "pa:Hellcat:Torso",
@@ -8075,12 +15214,37 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "pa"
+            "pa",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": "World Pets: damage reduction starts at 5%; each teammate in power armor adds another 5%. Activation details are not established here.",
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa",
+                "patch"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Official patch confirms the stated Hellcat set-bonus change, not exact activation rules or this piece’s independent defense."
+        },
+        "specialMechanics": [
+            "Hellcat set bonus depends on teammate equipment; do not calculate individual or full-set effectiveness from this record."
+        ]
     },
     {
         "id": "pa:Hellcat:Helmet",
@@ -8099,12 +15263,37 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "pa"
+            "pa",
+            "patch"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": "World Pets: damage reduction starts at 5%; each teammate in power armor adds another 5%. Activation details are not established here.",
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa",
+                "patch"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Official patch confirms the stated Hellcat set-bonus change, not exact activation rules or this piece’s independent defense."
+        },
+        "specialMechanics": [
+            "Hellcat set bonus depends on teammate equipment; do not calculate individual or full-set effectiveness from this record."
+        ]
     },
     {
         "id": "pa:Union:Left Arm",
@@ -8129,7 +15318,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Union:Right Arm",
@@ -8154,7 +15364,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Union:Left Leg",
@@ -8179,7 +15410,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Union:Right Leg",
@@ -8204,7 +15456,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Union:Torso",
@@ -8228,7 +15501,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Union:Helmet",
@@ -8252,7 +15546,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Strangler Heart:Left Arm",
@@ -8277,7 +15592,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Strangler Heart:Right Arm",
@@ -8302,7 +15638,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Strangler Heart:Left Leg",
@@ -8327,7 +15684,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Strangler Heart:Right Leg",
@@ -8352,7 +15730,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Strangler Heart:Torso",
@@ -8376,7 +15775,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Strangler Heart:Helmet",
@@ -8400,7 +15820,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Vulcan:Left Arm",
@@ -8425,7 +15866,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Vulcan:Right Arm",
@@ -8450,7 +15912,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Vulcan:Left Leg",
@@ -8475,7 +15958,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Vulcan:Right Leg",
@@ -8500,7 +16004,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Vulcan:Torso",
@@ -8524,7 +16049,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "pa:Vulcan:Helmet",
@@ -8548,7 +16094,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:chassis",
@@ -8568,7 +16135,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "pa"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Military Fatigues",
@@ -8588,7 +16176,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Raider Leathers",
@@ -8608,7 +16217,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Vault 76 Jumpsuit",
@@ -8628,7 +16258,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Vault Tec University Jumpsuit",
@@ -8648,7 +16299,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Secret Service Underarmor",
@@ -8668,7 +16340,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Marine Wetsuit",
@@ -8688,7 +16381,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Brotherhood Soldier Suit",
@@ -8708,7 +16422,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Brotherhood Officer Suit",
@@ -8728,7 +16463,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Brotherhood Knight Suit",
@@ -8748,7 +16504,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Road Leathers",
@@ -8768,7 +16545,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Long Johns",
@@ -8788,7 +16586,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Harness",
@@ -8808,7 +16627,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Flannel Shirt and Jeans",
@@ -8828,7 +16668,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Forest Operative Underarmor",
@@ -8848,7 +16709,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Urban Operative Underarmor",
@@ -8868,7 +16750,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Enclave Underarmor",
@@ -8888,7 +16791,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "underarmor:Casual Underarmor",
@@ -8908,7 +16832,28 @@ export const catalog = [
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "under"
+            ],
+            "note": "Base stats, eligibility, restrictions and set bonuses are not comprehensively verified."
+        },
+        "specialMechanics": []
     },
     {
         "id": "armor:last-bastion",
@@ -8925,17 +16870,42 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "armor"
+            "armor",
+            "patch-slasher"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "armor",
+                "patch-slasher"
+            ],
+            "note": "Inherited deterministic English-name candidate; aliases, subtypes and stable game IDs are not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification."
+        ]
     },
     {
         "id": "armor:garb-of-mysteries",
         "name": "Garb of Mysteries",
-        "category": "armor",
+        "category": "protective_apparel",
         "aliases": [],
         "tags": [],
         "family": null,
@@ -8945,12 +16915,86 @@ export const catalog = [
         "baseId": null,
         "configurations": {},
         "sourceIds": [
-            "armor"
+            "armor",
+            "patch-slasher",
+            "body-suits"
         ],
         "verification": "provisional",
         "verifiedAt": null,
         "restrictions": null,
-        "setBonus": null
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "body-suits"
+            ],
+            "note": "Community body-suit classification; old internal ID retained."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "The Slasher introduced modification of unique equipment; individual eligibility, implicit effects and current restrictions remain unverified."
+        },
+        "specialMechanics": [
+            "Named-item implicit effects and crafting restrictions require item-specific verification.",
+            "Full-body protective apparel; current special mechanics unresolved."
+        ]
+    },
+    {
+        "id": "apparel:hazmat-suit",
+        "name": "Hazmat Suit",
+        "category": "protective_apparel",
+        "aliases": [],
+        "tags": [
+            "protective",
+            "radiation"
+        ],
+        "family": null,
+        "slot": "Full Body",
+        "weightClass": null,
+        "unique": false,
+        "baseId": null,
+        "configurations": {},
+        "sourceIds": [
+            "body-suits",
+            "patch-backwoods"
+        ],
+        "verification": "provisional",
+        "verifiedAt": null,
+        "restrictions": null,
+        "setBonus": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "body-suits"
+            ],
+            "note": "Body suit is a special protective apparel class, not a regular armor piece; current stable game IDs unverified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "body-suits",
+                "patch-backwoods"
+            ],
+            "note": "Older sources support radiation protection and special eligibility; exact current resistances and restrictions not verified."
+        },
+        "specialMechanics": [
+            "Full-body protective apparel; keep separate from ordinary armor. Do not infer legendary eligibility or radiation immunity."
+        ]
     }
 ];
 export const legendary = [
@@ -8981,7 +17025,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:aristocrats",
@@ -9008,7 +17075,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:bloodied",
@@ -9026,18 +17116,44 @@ export const legendary = [
         "patterns": [
             "^damage increases up to \\+\\d+% as health decreases\\. currently \\+\\d+%$"
         ],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "The maximum low-health damage bonus is reached at 20% HP.",
+        "parameters": {
+            "fullBonusHealthPct": 20
+        },
         "restrictions": [
             "Historical or conflicting magnitude/behavior; current patch not established."
         ],
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms the health threshold; maximum damage magnitude and full scaling curve remain unknown. Historical imported text is not current evidence."
+        },
+        "historicalPatterns": [
+            "^damage increases up to \\+\\d+% as health decreases\\. currently \\+\\d+%$"
+        ]
     },
     {
         "id": "effect:w:1:juggernauts",
@@ -9066,7 +17182,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:gourmands",
@@ -9095,7 +17234,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:mutants",
@@ -9124,7 +17286,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:junkies",
@@ -9151,7 +17336,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:instigating",
@@ -9182,7 +17390,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:executioners",
@@ -9209,7 +17440,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:hunters",
@@ -9236,7 +17490,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:vampires",
@@ -9266,7 +17543,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:furious",
@@ -9293,7 +17593,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:stalkers",
@@ -9324,7 +17647,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:quad",
@@ -9355,7 +17701,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:two-shot",
@@ -9386,7 +17755,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:adrenal",
@@ -9411,7 +17803,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:assassins",
@@ -9436,7 +17851,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:berserkers",
@@ -9461,7 +17899,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:exterminators",
@@ -9486,7 +17947,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:ferals",
@@ -9515,7 +17999,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:ghoul-slayers",
@@ -9540,7 +18047,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:lucid",
@@ -9565,7 +18095,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:medics",
@@ -9590,7 +18143,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:mutant-slayers",
@@ -9615,7 +18191,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:nocturnal",
@@ -9640,7 +18239,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:snipers",
@@ -9665,7 +18287,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:suppressors",
@@ -9690,7 +18335,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:troubleshooters",
@@ -9715,7 +18383,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:1:zealots",
@@ -9740,7 +18431,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:hitmans",
@@ -9767,7 +18481,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:steady",
@@ -9794,7 +18531,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:rapid",
@@ -9810,16 +18570,38 @@ export const legendary = [
         "patterns": [
             "^\\+\\d+% weapon speed$"
         ],
-        "mechanics": null,
+        "mechanics": "Also reduces charge time for charging weapons.",
         "parameters": null,
         "restrictions": null,
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms the added charge-time behavior, but not the magnitude or per-weapon implementation."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:heavy-hitters",
@@ -9846,7 +18628,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:bashers",
@@ -9873,7 +18678,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:v-a-t-s-enhanced",
@@ -9900,7 +18728,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:vital",
@@ -9927,7 +18778,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:crippling",
@@ -9952,7 +18826,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:explosive",
@@ -9979,7 +18876,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:inertial",
@@ -10004,7 +18924,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:last-shot",
@@ -10031,7 +18974,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:pick-pocketers",
@@ -10054,7 +19020,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:riposting",
@@ -10077,7 +19066,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:cryologists",
@@ -10091,16 +19103,41 @@ export const legendary = [
         "prefixes": [],
         "suffixes": [],
         "patterns": [],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "Increases the corresponding elemental damage dealt by the wielder.",
+        "parameters": {
+            "damageType": "cryo",
+            "damageBonusPct": 30
+        },
         "restrictions": null,
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms a 30% bonus of the corresponding damage type and availability on all weapons. Damage calculation, actual element on a specific item and card wording remain unresolved."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:pyro-technicians",
@@ -10114,16 +19151,41 @@ export const legendary = [
         "prefixes": [],
         "suffixes": [],
         "patterns": [],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "Increases the corresponding elemental damage dealt by the wielder.",
+        "parameters": {
+            "damageType": "fire",
+            "damageBonusPct": 30
+        },
         "restrictions": null,
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms a 30% bonus of the corresponding damage type and availability on all weapons. Damage calculation, actual element on a specific item and card wording remain unresolved."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:poisoners",
@@ -10137,16 +19199,41 @@ export const legendary = [
         "prefixes": [],
         "suffixes": [],
         "patterns": [],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "Increases the corresponding elemental damage dealt by the wielder.",
+        "parameters": {
+            "damageType": "poison",
+            "damageBonusPct": 30
+        },
         "restrictions": null,
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms a 30% bonus of the corresponding damage type and availability on all weapons. Damage calculation, actual element on a specific item and card wording remain unresolved."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:2:hazmat",
@@ -10160,16 +19247,41 @@ export const legendary = [
         "prefixes": [],
         "suffixes": [],
         "patterns": [],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "Increases the corresponding elemental damage dealt by the wielder.",
+        "parameters": {
+            "damageType": "radiation",
+            "damageBonusPct": 30
+        },
         "restrictions": null,
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms a 30% bonus of the corresponding damage type and availability on all weapons. Damage calculation, actual element on a specific item and card wording remain unresolved."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:strength",
@@ -10197,7 +19309,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:strength",
@@ -10226,7 +19361,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:perception",
@@ -10254,7 +19412,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:perception",
@@ -10283,7 +19464,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:endurance",
@@ -10311,7 +19515,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:endurance",
@@ -10340,7 +19567,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:charisma",
@@ -10368,7 +19618,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:charisma",
@@ -10397,7 +19670,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:intelligence",
@@ -10425,7 +19721,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:intelligence",
@@ -10454,7 +19773,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:agility",
@@ -10482,7 +19824,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:agility",
@@ -10511,7 +19876,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:luck",
@@ -10539,7 +19927,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:luck",
@@ -10568,7 +19979,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:nimble",
@@ -10595,7 +20029,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:lucky",
@@ -10622,7 +20079,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:swift",
@@ -10649,7 +20129,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:steadfast",
@@ -10676,7 +20179,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:v-a-t-s-optimized",
@@ -10703,7 +20229,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:lightweight",
@@ -10728,7 +20277,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:ghosts",
@@ -10755,7 +20327,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:durability",
@@ -10780,7 +20375,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:resilient",
@@ -10810,7 +20428,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:barbarian",
@@ -10833,7 +20474,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:blocker",
@@ -10856,7 +20520,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:defenders",
@@ -10883,7 +20570,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:3:glowing",
@@ -10908,7 +20618,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:polished",
@@ -10936,7 +20669,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:bullys",
@@ -10959,7 +20715,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:charged",
@@ -10982,7 +20761,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:combo-breakers",
@@ -11005,7 +20807,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:conductors",
@@ -11028,7 +20853,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:electricians",
@@ -11051,7 +20899,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:encirclers",
@@ -11074,7 +20945,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:fencers",
@@ -11097,7 +20991,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:fracturers",
@@ -11120,7 +21037,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:icemens",
@@ -11134,16 +21074,40 @@ export const legendary = [
         "prefixes": [],
         "suffixes": [],
         "patterns": [],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "Increases damage against frozen targets.",
+        "parameters": {
+            "damageBonusPct": 50
+        },
         "restrictions": null,
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms the conditional bonus and applicability to any weapon. Other item-specific constraints and card wording are not independently tested."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:pin-pointers",
@@ -11166,7 +21130,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:pounders",
@@ -11189,7 +21176,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:pyromaniacs",
@@ -11212,7 +21222,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:runners",
@@ -11235,7 +21268,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:stabilizers",
@@ -11249,16 +21305,40 @@ export const legendary = [
         "prefixes": [],
         "suffixes": [],
         "patterns": [],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "Publisher fixed the mod’s reduction to its intended value.",
+        "parameters": {
+            "intendedReductionPct": 40
+        },
         "restrictions": null,
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms a correction from an erroneous 80% to 40%; the reduction domain and all conditions are not established here."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:vipers",
@@ -11281,7 +21361,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:regenerating",
@@ -11309,7 +21412,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:adrenal",
@@ -11337,7 +21463,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:nocturnal",
@@ -11365,7 +21514,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:hunters",
@@ -11393,7 +21565,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:ghoul-slayers",
@@ -11421,7 +21616,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:exterminators",
@@ -11449,7 +21667,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:troubleshooters",
@@ -11477,7 +21718,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:zealots",
@@ -11505,7 +21769,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:mutant-slayers",
@@ -11533,7 +21820,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:r:1:life-saving",
@@ -11562,7 +21872,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:chameleon",
@@ -11590,7 +21923,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:cloaking",
@@ -11618,7 +21974,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:r:1:unyielding",
@@ -11636,16 +22015,44 @@ export const legendary = [
         "patterns": [
             "^gain up to \\+\\d+ to all s\\.p\\.e\\.c\\.i\\.a\\.l\\. stats \\(except end\\) when health is low\\. currently \\+\\d+$"
         ],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "The September release adjusted the low-health breakpoints.",
+        "parameters": {
+            "fullBonusHealthPct": 20,
+            "middleHealthPct": 40,
+            "upperHealthPct": 60
+        },
         "restrictions": null,
         "status": "uncertain",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch-slasher"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka",
+                "patch-slasher"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.26.13",
+            "sourceIds": [
+                "patch-slasher"
+            ],
+            "note": "September confirms breakpoints only; current-patch bonus amounts and scope remain unverified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:heavyweight",
@@ -11672,7 +22079,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:bolstering",
@@ -11700,7 +22130,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:vanguards",
@@ -11728,7 +22181,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:overeaters",
@@ -11756,7 +22232,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:aristocrats",
@@ -11784,7 +22283,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:mutants",
@@ -11814,7 +22336,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:assassins",
@@ -11840,7 +22385,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:auto-stim",
@@ -11866,7 +22434,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:ferals",
@@ -11892,7 +22483,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:lucid",
@@ -11918,7 +22532,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:1:weightless",
@@ -11944,7 +22581,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:antiseptic",
@@ -11970,7 +22630,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:powered",
@@ -11998,7 +22681,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:warming",
@@ -12026,7 +22732,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:pyro-technicians",
@@ -12054,7 +22783,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:poisoners",
@@ -12082,7 +22834,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:hazmat",
@@ -12108,7 +22883,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:glutton",
@@ -12134,7 +22932,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:hardy",
@@ -12160,7 +22981,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:safecrackers",
@@ -12189,7 +23033,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:dissipating",
@@ -12217,7 +23084,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:doctors",
@@ -12243,7 +23133,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:acrobats",
@@ -12268,7 +23181,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:cavaliers",
@@ -12294,7 +23230,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:sentinels",
@@ -12320,7 +23279,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:belted",
@@ -12346,7 +23328,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:durability",
@@ -12372,7 +23377,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:thru-hikers",
@@ -12398,7 +23426,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:pack-rats",
@@ -12424,7 +23475,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:arms-keepers",
@@ -12452,7 +23526,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:burning",
@@ -12469,18 +23566,44 @@ export const legendary = [
         "patterns": [
             "^\\d+% chance to deal \\d+ fire damage per second for \\d+ seconds to melee attackers\\.$"
         ],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "Elemental effect activation chance was increased.",
+        "parameters": {
+            "procChancePct": 30
+        },
         "restrictions": [
             "Historical or conflicting magnitude/behavior; current patch not established."
         ],
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms a 30% activation chance; damage magnitude, stacking and exact activation conditions remain unresolved."
+        },
+        "historicalPatterns": [
+            "^\\d+% chance to deal \\d+ fire damage per second for \\d+ seconds to melee attackers\\.$"
+        ]
     },
     {
         "id": "effect:a:3:frozen",
@@ -12497,18 +23620,44 @@ export const legendary = [
         "patterns": [
             "^\\d+% chance to deal \\d+ cryo damage per second for \\d+ seconds to melee attackers\\.$"
         ],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "Elemental effect activation chance was increased.",
+        "parameters": {
+            "procChancePct": 30
+        },
         "restrictions": [
             "Historical or conflicting magnitude/behavior; current patch not established."
         ],
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms a 30% activation chance; damage magnitude, stacking and exact activation conditions remain unresolved."
+        },
+        "historicalPatterns": [
+            "^\\d+% chance to deal \\d+ cryo damage per second for \\d+ seconds to melee attackers\\.$"
+        ]
     },
     {
         "id": "effect:a:3:toxic",
@@ -12525,18 +23674,44 @@ export const legendary = [
         "patterns": [
             "^\\d+% chance to deal \\d+ poison damage per second for \\d+ seconds to melee attackers\\.$"
         ],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "Elemental effect activation chance was increased.",
+        "parameters": {
+            "procChancePct": 30
+        },
         "restrictions": [
             "Historical or conflicting magnitude/behavior; current patch not established."
         ],
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms a 30% activation chance; damage magnitude, stacking and exact activation conditions remain unresolved."
+        },
+        "historicalPatterns": [
+            "^\\d+% chance to deal \\d+ poison damage per second for \\d+ seconds to melee attackers\\.$"
+        ]
     },
     {
         "id": "effect:a:3:electrified",
@@ -12553,18 +23728,44 @@ export const legendary = [
         "patterns": [
             "^\\d+% chance to deal \\d+ energy damage per second for \\d+ seconds to melee attackers\\.$"
         ],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "Elemental effect activation chance was increased.",
+        "parameters": {
+            "procChancePct": 30
+        },
         "restrictions": [
             "Historical or conflicting magnitude/behavior; current patch not established."
         ],
-        "status": "uncertain",
+        "status": "active",
         "sourceIds": [
             "mods",
-            "nuka"
+            "nuka",
+            "patch"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "Publisher identifies this effect and its stated scope. Description variants and game IDs not fully verified."
+        },
+        "mechanicsVerification": {
+            "status": "verified",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.28.12",
+            "sourceIds": [
+                "patch"
+            ],
+            "note": "World Pets confirms a 30% activation chance; damage magnitude, stacking and exact activation conditions remain unresolved."
+        },
+        "historicalPatterns": [
+            "^\\d+% chance to deal \\d+ energy damage per second for \\d+ seconds to melee attackers\\.$"
+        ]
     },
     {
         "id": "effect:r:3:secret-agents",
@@ -12591,7 +23792,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:4:battle-loaders",
@@ -12620,7 +23844,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:p:4:radioactive-powered",
@@ -12645,7 +23892,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:p:4:propelling",
@@ -12673,7 +23943,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:p:4:aegis",
@@ -12696,7 +23989,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:p:4:choo-choos",
@@ -12719,7 +24035,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:p:4:reflective",
@@ -12742,7 +24081,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:p:4:rejuvenators",
@@ -12765,7 +24127,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:p:4:scanners",
@@ -12788,7 +24173,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:p:4:stalwarts",
@@ -12811,7 +24219,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:4:bruisers",
@@ -12835,7 +24266,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:4:limit-breaking",
@@ -12859,7 +24313,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:4:miasmas",
@@ -12883,7 +24360,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:4:rangers",
@@ -12907,7 +24407,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:4:runners",
@@ -12931,7 +24454,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:4:sawbones",
@@ -12955,7 +24501,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:4:tankys",
@@ -12979,7 +24548,30 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "mods",
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:fierce",
@@ -13004,7 +24596,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:rushing",
@@ -13029,7 +24642,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:elementalist",
@@ -13054,7 +24688,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:2:pain-killer",
@@ -13077,7 +24732,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:defenders",
@@ -13102,7 +24778,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:active",
@@ -13127,7 +24824,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:r:3:adamantium",
@@ -13151,7 +24869,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:r:3:reflex",
@@ -13175,7 +24914,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:3:healthy",
@@ -13200,7 +24960,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:r:3:divers",
@@ -13214,17 +24995,44 @@ export const legendary = [
         "prefixes": [],
         "suffixes": [],
         "patterns": [
-            "^breathe underwater$"
+            "^breathe underwater$",
+            "^regenerate health while in water \\+3 hp(?: per second|/s)$"
         ],
-        "mechanics": null,
-        "parameters": null,
+        "mechanics": "The June 2026 release changed this effect to regenerate health while in water.",
+        "parameters": {
+            "healthPerSecond": 3
+        },
         "restrictions": null,
         "status": "uncertain",
         "sourceIds": [
-            "nuka"
+            "nuka",
+            "patch-infestations"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.25.13",
+            "sourceIds": [
+                "patch-infestations"
+            ],
+            "note": "June live release names the effect; regular-armor scope and old wording also documented in community references."
+        },
+        "mechanicsVerification": {
+            "status": "historical",
+            "coverage": "partial",
+            "verifiedAt": "2026-12-07",
+            "gameVersion": "1.7.25.13",
+            "sourceIds": [
+                "patch-infestations"
+            ],
+            "note": "Official June release confirms the changed health recovery rate; current patch not independently verified."
+        },
+        "historicalPatterns": [
+            "^breathe underwater$"
+        ]
     },
     {
         "id": "effect:w:4:satiated",
@@ -13246,7 +25054,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:severing",
@@ -13268,7 +25097,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:tarnished",
@@ -13290,7 +25140,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:thrill-seekers",
@@ -13312,7 +25183,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:w:4:retaliators",
@@ -13334,7 +25226,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:4:haulers",
@@ -13357,7 +25270,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     },
     {
         "id": "effect:a:4:vector",
@@ -13380,7 +25314,28 @@ export const legendary = [
             "nuka"
         ],
         "verification": "provisional",
-        "verifiedAt": null
+        "verifiedAt": null,
+        "identityVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Inherited English-name and description patterns; game IDs and all wording variants are not verified."
+        },
+        "mechanicsVerification": {
+            "status": "provisional",
+            "coverage": "none",
+            "verifiedAt": null,
+            "gameVersion": null,
+            "sourceIds": [
+                "nuka"
+            ],
+            "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+        },
+        "historicalPatterns": []
     }
 ];
 export const sources = [
@@ -13392,7 +25347,15 @@ export const sources = [
         "retrieved": "2026-12-07",
         "revision": null,
         "gameVersion": null,
-        "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+        "license": "General policy: https://www.fandom.com/licensing ; article-specific terms not verified.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "community",
+            "methodology": "Community-maintained reference; per-record game-data methodology not independently established.",
+            "recency": "Older search-indexed reference; current-patch completeness unknown.",
+            "reuse": "facts-and-links-only",
+            "notes": "Fandom general wiki license is CC BY-SA 3.0 unless otherwise stated. Individual pages and exceptions not accessible in this session; no new copied prose."
+        }
     },
     {
         "id": "unique",
@@ -13402,7 +25365,15 @@ export const sources = [
         "retrieved": "2026-12-07",
         "revision": null,
         "gameVersion": null,
-        "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+        "license": "General policy: https://www.fandom.com/licensing ; article-specific terms not verified.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "community",
+            "methodology": "Community-maintained reference; per-record game-data methodology not independently established.",
+            "recency": "Older search-indexed reference; current-patch completeness unknown.",
+            "reuse": "facts-and-links-only",
+            "notes": "Fandom general wiki license is CC BY-SA 3.0 unless otherwise stated. Individual pages and exceptions not accessible in this session; no new copied prose."
+        }
     },
     {
         "id": "armor",
@@ -13412,7 +25383,15 @@ export const sources = [
         "retrieved": "2026-12-07",
         "revision": null,
         "gameVersion": null,
-        "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+        "license": "General policy: https://www.fandom.com/licensing ; article-specific terms not verified.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "community",
+            "methodology": "Community-maintained reference; per-record game-data methodology not independently established.",
+            "recency": "Older search-indexed reference; current-patch completeness unknown.",
+            "reuse": "facts-and-links-only",
+            "notes": "Fandom general wiki license is CC BY-SA 3.0 unless otherwise stated. Individual pages and exceptions not accessible in this session; no new copied prose."
+        }
     },
     {
         "id": "pa",
@@ -13422,7 +25401,15 @@ export const sources = [
         "retrieved": "2026-12-07",
         "revision": null,
         "gameVersion": null,
-        "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+        "license": "General policy: https://www.fandom.com/licensing ; article-specific terms not verified.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "community",
+            "methodology": "Community-maintained reference; per-record game-data methodology not independently established.",
+            "recency": "Older search-indexed reference; current-patch completeness unknown.",
+            "reuse": "facts-and-links-only",
+            "notes": "Fandom general wiki license is CC BY-SA 3.0 unless otherwise stated. Individual pages and exceptions not accessible in this session; no new copied prose."
+        }
     },
     {
         "id": "under",
@@ -13432,7 +25419,15 @@ export const sources = [
         "retrieved": "2026-12-07",
         "revision": null,
         "gameVersion": null,
-        "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+        "license": "General policy: https://www.fandom.com/licensing ; article-specific terms not verified.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "community",
+            "methodology": "Community-maintained reference; per-record game-data methodology not independently established.",
+            "recency": "Older search-indexed reference; current-patch completeness unknown.",
+            "reuse": "facts-and-links-only",
+            "notes": "Fandom general wiki license is CC BY-SA 3.0 unless otherwise stated. Individual pages and exceptions not accessible in this session; no new copied prose."
+        }
     },
     {
         "id": "mods",
@@ -13440,9 +25435,17 @@ export const sources = [
         "url": "https://www.ghoul-earth.com/guides/legendary-mods-complete-guide/",
         "type": "community",
         "retrieved": "2026-12-07",
-        "revision": null,
+        "revision": "2026-11-22",
         "gameVersion": null,
-        "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+        "license": "Reuse terms not independently reviewed; original summaries and identifying facts only.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "community",
+            "methodology": "Author reports ESM data and in-game testing; not independently reproduced.",
+            "recency": "Predates Dec 1 patch; labels November data The Backwoods; Bloodied values conflict with current patch.",
+            "reuse": "unresolved",
+            "notes": "Reference only; no verified reuse permission or tier methodology. Star number is not a usefulness tier."
+        }
     },
     {
         "id": "nuka",
@@ -13452,16 +25455,176 @@ export const sources = [
         "retrieved": "2026-12-07",
         "revision": "2026-06-24",
         "gameVersion": null,
-        "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+        "license": "Reuse terms not independently reviewed; original summaries and identifying facts only.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "community",
+            "methodology": "Curated description and usage guide; per-effect testing not independently reproduced.",
+            "recency": "Last shown update June 24, 2026; predates World Pets.",
+            "reuse": "permission-required",
+            "notes": "Imprint reserves reproduction outside legal allowances: https://nukaknights.com/imprint.html . No tier dataset imported."
+        }
     },
     {
         "id": "patch",
         "name": "Bethesda World Pets release notes",
-        "url": "https://fallout.bethesda.net/it-IT/news/fallout-76-world-pets-release-notes",
+        "url": "https://bethesda.net/en-US/news/fallout-76-world-pets-release-notes",
+        "type": "official",
+        "retrieved": "2026-12-07",
+        "revision": "2026-12-01",
+        "gameVersion": "1.7.28.12",
+        "license": "Public release notes; original factual summaries only, no blanket reuse license.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "primary",
+            "methodology": "Publisher live release notes; specific changes, not exhaustive game data.",
+            "recency": "Latest live version located at review date.",
+            "reuse": "facts-and-links-only",
+            "notes": "A later update was announced as planned; recheck before using after next patch."
+        }
+    },
+    {
+        "id": "patch-infestations",
+        "name": "Bethesda Infestations release notes",
+        "url": "https://fallout.bethesda.net/en-US/news/fallout-76-infestations-release-notes",
+        "type": "official",
+        "retrieved": "2026-12-07",
+        "revision": "2026-06-02",
+        "gameVersion": "1.7.25.13",
+        "license": "Original factual summaries only.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "primary",
+            "methodology": "Publisher live release notes.",
+            "recency": "Historical release.",
+            "reuse": "facts-and-links-only",
+            "notes": "Diver effect change, not current-patch verification."
+        }
+    },
+    {
+        "id": "patch-slasher",
+        "name": "Bethesda The Slasher release notes",
+        "url": "https://fallout.bethesda.net/en-US/news/fallout-76-the-slasher-release-notes",
+        "type": "official",
+        "retrieved": "2026-12-07",
+        "revision": "2026-09-15",
+        "gameVersion": "1.7.26.13",
+        "license": "Original factual summaries only.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "primary",
+            "methodology": "Publisher live release notes.",
+            "recency": "Historical release.",
+            "reuse": "facts-and-links-only",
+            "notes": "Unique item modifiability changed; item-specific eligibility remains incomplete."
+        }
+    },
+    {
+        "id": "patch-october",
+        "name": "Bethesda October 20 release notes",
+        "url": "https://fallout.bethesda.net/en-US/news/fallout-76-update-notes-october-20",
+        "type": "official",
+        "retrieved": "2026-12-07",
+        "revision": "2026-10-20",
+        "gameVersion": "1.7.27.11",
+        "license": "Original factual summaries only.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "primary",
+            "methodology": "Publisher live release notes.",
+            "recency": "Historical release.",
+            "reuse": "facts-and-links-only",
+            "notes": "Reviewed for intervening changes; not exhaustive."
+        }
+    },
+    {
+        "id": "patch-backwoods",
+        "name": "Bethesda The Backwoods release notes",
+        "url": "https://fallout.bethesda.net/en-US/news/fallout-76-the-backwoods-release-notes",
         "type": "official",
         "retrieved": "2026-12-07",
         "revision": null,
         "gameVersion": null,
-        "license": "Reuse terms not independently reviewed; original summaries and identifying facts only."
+        "license": "Original factual summaries only.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "primary",
+            "methodology": "Publisher live release notes.",
+            "recency": "Historical release.",
+            "reuse": "facts-and-links-only",
+            "notes": "Hazmat resistance behavior changed; exact current values not established."
+        }
+    },
+    {
+        "id": "body-suits",
+        "name": "Fallout Wiki body suits",
+        "url": "https://fallout.fandom.com/wiki/Fallout_76_body_suits",
+        "type": "community",
+        "retrieved": "2026-12-07",
+        "revision": null,
+        "gameVersion": null,
+        "license": "General wiki policy https://www.fandom.com/licensing ; no new copied prose.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "community",
+            "methodology": "Community-maintained classification; search excerpt only.",
+            "recency": "Indexed before December patch.",
+            "reuse": "facts-and-links-only",
+            "notes": "General Fandom CC BY-SA policy; specific page inaccessible. Classification and older eligibility are provisional."
+        }
+    },
+    {
+        "id": "community-build-feral",
+        "name": "Nuka Knights feral unarmed build example",
+        "url": "https://nukaknights.com/articles/build-guide-feral-ghoul-unarmed-reverse-onslaught.html",
+        "type": "community",
+        "retrieved": "2026-12-07",
+        "revision": null,
+        "gameVersion": null,
+        "license": "Imprint reserves reuse outside legal allowances.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "community",
+            "methodology": "Individual build example, not a controlled tier study.",
+            "recency": "Predates current patch.",
+            "reuse": "permission-required",
+            "notes": "A build example is not a universal rating; no tier inferred."
+        }
+    },
+    {
+        "id": "community-ranking-timesaver",
+        "name": "Timesaver best legendary effects guide",
+        "url": "https://timesaver.gg/blog/fallout-76-best-legendary-effects-guide-2026",
+        "type": "community",
+        "retrieved": "2026-12-07",
+        "revision": null,
+        "gameVersion": null,
+        "license": "Reuse permission not established.",
+        "review": {
+            "reviewedAt": "2026-12-07",
+            "authority": "secondary",
+            "methodology": "Editorial ranking; methodology and source-specific reuse not established.",
+            "recency": "Predates World Pets.",
+            "reuse": "unresolved",
+            "notes": "Not accepted as a current moderated rating; commercial source."
+        }
     }
 ];
+export const metadata = {
+    "schemaVersion": 2,
+    "catalogVersion": "0.3.0-seed.1",
+    "mechanicsRevision": "0.3.0-mechanics.1",
+    "gameVersion": "1.7.28.12",
+    "gameVersionSourceId": "patch",
+    "gameVersionReleasedAt": "2026-12-01",
+    "researchDate": "2026-12-07",
+    "status": "provisional",
+    "mechanicsVerifiedForCurrentPatch": false,
+    "predecessor": "0.2.0-seed.1",
+    "notes": [
+        "Current live patch located, but full catalog not certified.",
+        "Identity and mechanical scope independently stamped; partial verified facts do not authorize full evaluation.",
+        "Weapon versions of Toxic, Burning and Frozen require verified star slot and card wording; no automatic matching added.",
+        "Inventory export does not identify game patch."
+    ]
+};

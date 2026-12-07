@@ -6,7 +6,7 @@ const str = (v) => typeof v === 'string' ? v : null;
 const categories = { 4: 'weapon', 8: 'armor', 16: 'apparel', 32: 'food', 64: 'aid', 1024: 'note', 3072: 'plan', 131072: 'holotape', 16384: 'junk', 32768: 'mod', 8192: 'misc', 12290: 'misc', 532482: 'misc', 532480: 'misc', 540672: 'junk' };
 const boolKeys = ['favorite', 'isTransferLocked', 'canBeTransferLocked', 'isQuestItem', 'isSharedQuestItem', 'isTradable', 'scrapAllowed', 'isLegendary', 'hasUniqueEffect', 'isPremium', 'isSetItem', 'isSetBonusActive', 'isWeightless', 'isLearnedRecipe', 'isOffered', 'isAutoScrappable'];
 const statKeys = ['itemLevel', 'weight', 'weightInStash', 'itemValue', 'equipState', 'currentHealth', 'maximumHealth', 'durability', 'weaponDisplayAccuracy', 'weaponDisplayRange', 'weaponDisplayRateOfFire', 'damage', 'filterFlag', 'itemCategory', 'offerValue'];
-export function parseInventory(text, catalog = [], importId = globalThis.crypto.randomUUID()) {
+export function parseInventory(text, catalog = [], importId = globalThis.crypto.randomUUID(), effectCatalog) {
     if (new TextEncoder().encode(text).length > 25 * 1024 * 1024)
         throw Error('Export exceeds 25 MiB limit');
     const root = JSON.parse(text.replace(/^\uFEFF/, ''));
@@ -47,7 +47,7 @@ export function parseInventory(text, catalog = [], importId = globalThis.crypto.
                 let category = flag === null ? 'unknown' : categories[flag] ?? 'unknown';
                 if (category === 'unknown')
                     warn('Unknown category flag');
-                const identity = matchEquipment(originalName ?? '', category, catalog);
+                const identity = matchEquipment(originalName ?? '', category, catalog, effectCatalog);
                 const match = catalog.find(x => x.id === identity.canonicalId);
                 if (match)
                     category = match.category;
@@ -81,7 +81,7 @@ export function parseInventory(text, catalog = [], importId = globalThis.crypto.
                                 if (effects.some(x => x.slot === slot))
                                     warn('Duplicate effect slot');
                                 const description = m[1].trim();
-                                const result = matchEffect(description, slot, category, match);
+                                const result = matchEffect(description, slot, category, match, effectCatalog);
                                 effects.push({ slot, description, canonicalId: result.canonicalId, match: result });
                             }
                     }
