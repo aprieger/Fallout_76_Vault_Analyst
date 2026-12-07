@@ -1,0 +1,115 @@
+{
+  "revision": "0.3.0-compatibility.1",
+  "rules": [
+    {
+      "id": "compat:effect:w:2:cryologists",
+      "effectId": "effect:w:2:cryologists",
+      "equipmentId": null,
+      "category": "weapon",
+      "equipmentSlot": null,
+      "requiredTags": [],
+      "star": 2,
+      "outcome": "compatible",
+      "scope": "all-items-in-category",
+      "verification": {
+        "status": "verified",
+        "coverage": "complete",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.28.12",
+        "sourceIds": [
+          "patch"
+        ],
+        "note": "Verified only the broad category eligibility stated in the official patch; named gear and other special restrictions require separate evidence."
+      },
+      "reason": "Official World Pets notes explicitly describe availability on all weapons."
+    },
+    {
+      "id": "compat:effect:w:2:pyro-technicians",
+      "effectId": "effect:w:2:pyro-technicians",
+      "equipmentId": null,
+      "category": "weapon",
+      "equipmentSlot": null,
+      "requiredTags": [],
+      "star": 2,
+      "outcome": "compatible",
+      "scope": "all-items-in-category",
+      "verification": {
+        "status": "verified",
+        "coverage": "complete",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.28.12",
+        "sourceIds": [
+          "patch"
+        ],
+        "note": "Verified only the broad category eligibility stated in the official patch; named gear and other special restrictions require separate evidence."
+      },
+      "reason": "Official World Pets notes explicitly describe availability on all weapons."
+    },
+    {
+      "id": "compat:effect:w:2:poisoners",
+      "effectId": "effect:w:2:poisoners",
+      "equipmentId": null,
+      "category": "weapon",
+      "equipmentSlot": null,
+      "requiredTags": [],
+      "star": 2,
+      "outcome": "compatible",
+      "scope": "all-items-in-category",
+      "verification": {
+        "status": "verified",
+        "coverage": "complete",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.28.12",
+        "sourceIds": [
+          "patch"
+        ],
+        "note": "Verified only the broad category eligibility stated in the official patch; named gear and other special restrictions require separate evidence."
+      },
+      "reason": "Official World Pets notes explicitly describe availability on all weapons."
+    },
+    {
+      "id": "compat:effect:w:2:hazmat",
+      "effectId": "effect:w:2:hazmat",
+      "equipmentId": null,
+      "category": "weapon",
+      "equipmentSlot": null,
+      "requiredTags": [],
+      "star": 2,
+      "outcome": "compatible",
+      "scope": "all-items-in-category",
+      "verification": {
+        "status": "verified",
+        "coverage": "complete",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.28.12",
+        "sourceIds": [
+          "patch"
+        ],
+        "note": "Verified only the broad category eligibility stated in the official patch; named gear and other special restrictions require separate evidence."
+      },
+      "reason": "Official World Pets notes explicitly describe availability on all weapons."
+    },
+    {
+      "id": "compat:effect:w:4:icemens",
+      "effectId": "effect:w:4:icemens",
+      "equipmentId": null,
+      "category": "weapon",
+      "equipmentSlot": null,
+      "requiredTags": [],
+      "star": 4,
+      "outcome": "compatible",
+      "scope": "all-items-in-category",
+      "verification": {
+        "status": "verified",
+        "coverage": "complete",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.28.12",
+        "sourceIds": [
+          "patch"
+        ],
+        "note": "Verified only the broad category eligibility stated in the official patch; named gear and other special restrictions require separate evidence."
+      },
+      "reason": "Official World Pets notes explicitly describe availability on all weapons."
+    }
+  ]
+}

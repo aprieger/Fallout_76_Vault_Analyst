@@ -1,5 +1,6 @@
 import {matchEquipment,matchEffect,type MatchResult} from './matching.js';
-export type Category = 'weapon'|'armor'|'power_armor'|'underarmor'|'chassis'|'apparel'|'aid'|'food'|'note'|'plan'|'holotape'|'junk'|'mod'|'misc'|'unknown';
+import type {Legendary} from './knowledge.js';
+export type Category = 'weapon'|'armor'|'power_armor'|'underarmor'|'chassis'|'protective_apparel'|'apparel'|'aid'|'food'|'note'|'plan'|'holotape'|'junk'|'mod'|'misc'|'unknown';
 export interface CatalogItem {id:string; name:string; category:Category; aliases:string[]}
 export interface Effect {slot:number; description:string; canonicalId:string|null; match?:MatchResult}
 export interface Issue {path:string; message:string}
@@ -11,7 +12,7 @@ const str=(v:unknown)=>typeof v==='string'?v:null;
 const categories:Record<number,Category>={4:'weapon',8:'armor',16:'apparel',32:'food',64:'aid',1024:'note',3072:'plan',131072:'holotape',16384:'junk',32768:'mod',8192:'misc',12290:'misc',532482:'misc',532480:'misc',540672:'junk'};
 const boolKeys=['favorite','isTransferLocked','canBeTransferLocked','isQuestItem','isSharedQuestItem','isTradable','scrapAllowed','isLegendary','hasUniqueEffect','isPremium','isSetItem','isSetBonusActive','isWeightless','isLearnedRecipe','isOffered','isAutoScrappable'];
 const statKeys=['itemLevel','weight','weightInStash','itemValue','equipState','currentHealth','maximumHealth','durability','weaponDisplayAccuracy','weaponDisplayRange','weaponDisplayRateOfFire','damage','filterFlag','itemCategory','offerValue'];
-export function parseInventory(text:string,catalog:CatalogItem[]=[],importId=globalThis.crypto.randomUUID()) {
+export function parseInventory(text:string,catalog:CatalogItem[]=[],importId=globalThis.crypto.randomUUID(),effectCatalog?:Legendary[]) {
  if(new TextEncoder().encode(text).length>25*1024*1024)throw Error('Export exceeds 25 MiB limit');
  const root:unknown=JSON.parse(text.replace(/^\uFEFF/,''));
  if(!obj(root)||root.modName!=='Invent-O-Matic-Extractor'||String(root.version)!=='3.02'||!obj(root.characterInventories))throw Error('Unsupported exporter/schema; expected Invent-O-Matic-Extractor 3.02');
@@ -27,11 +28,11 @@ export function parseInventory(text:string,catalog:CatalogItem[]=[],importId=glo
  const quantity=integer(row.count,1);if(quantity===null)warn('Invalid quantity');
  const stars=integer(row.numLegendaryStars,0,4);if(stars===null)warn('Invalid star count');
  const flag=integer(row.filterFlag,0);let category:Category=flag===null?'unknown':categories[flag]??'unknown';if(category==='unknown')warn('Unknown category flag');
- const identity=matchEquipment(originalName??'',category,catalog); const match=catalog.find(x=>x.id===identity.canonicalId);
+ const identity=matchEquipment(originalName??'',category,catalog,effectCatalog); const match=catalog.find(x=>x.id===identity.canonicalId);
  if(match)category=match.category;else warn(identity.status==='ambiguous'?'Ambiguous catalog match':'Unmatched catalog item');
  const effects:Effect[]=[];const cardEntries:Record<string,unknown>[]=[];
  if(!Array.isArray(row.ItemCardEntries))warn('Missing or invalid ItemCardEntries');else for(const e of row.ItemCardEntries){if(!obj(e)){warn('Invalid card entry');continue;} const entry:Record<string,unknown>={};for(const k of ['text','value','damageType','difference','diffRating','precision','showAsDescription','duration','projectileCount','hideDifference','originalValue'])if(['string','number','boolean'].includes(typeof e[k]))entry[k]=e[k];cardEntries.push(entry);
- if(e.text==='DESC'&&typeof e.value==='string')for(const line of e.value.split(/\r?\n/)){const m=line.match(/^(.*?)\s*(¬+)\s*$/);if(!m)continue;const slot=m[2].length;if(slot>4){warn('Unsupported effect slot');continue;}if(effects.some(x=>x.slot===slot))warn('Duplicate effect slot');const description=m[1].trim();const result=matchEffect(description,slot,category,match);effects.push({slot,description,canonicalId:result.canonicalId,match:result});}}
+ if(e.text==='DESC'&&typeof e.value==='string')for(const line of e.value.split(/\r?\n/)){const m=line.match(/^(.*?)\s*(¬+)\s*$/);if(!m)continue;const slot=m[2].length;if(slot>4){warn('Unsupported effect slot');continue;}if(effects.some(x=>x.slot===slot))warn('Duplicate effect slot');const description=m[1].trim();const result=matchEffect(description,slot,category,match,effectCatalog);effects.push({slot,description,canonicalId:result.canonicalId,match:result});}}
  effects.sort((a,b)=>a.slot-b.slot);if(stars!==null&&(effects.length!==stars||effects.some((e,i)=>e.slot!==i+1)))warn('Legendary slots do not match declared count');
  const flags:Item['flags']={};for(const k of boolKeys){flags[k]=typeof row[k]==='boolean'?row[k] as boolean:null;if(flags[k]===null)warn(`Missing or invalid ${k}`);}
  const stats:Item['stats']={};for(const k of statKeys){stats[k]=num(row[k]);if(stats[k]===null)warn(`Missing or invalid ${k}`);}

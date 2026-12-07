@@ -1,24 +1,24 @@
 {
-  "version": "0.2.0-seed.1",
-  "catalogRecords": 375,
+  "version": "0.3.0-seed.1",
+  "catalogRecords": 376,
   "effectRecords": 170,
   "inventoryRecords": 1095,
   "inventoryQuantity": 1679,
   "equipmentCandidates": 246,
   "equipmentQuantity": 246,
   "equipment": {
-    "matched": 245,
+    "matched": 246,
     "ambiguous": 0,
-    "unmatched": 1,
+    "unmatched": 0,
     "total": 246,
-    "percent": 99.59
+    "percent": 100
   },
   "legendary": {
-    "matched": 539,
+    "matched": 541,
     "ambiguous": 0,
-    "unmatched": 2,
+    "unmatched": 0,
     "total": 541,
-    "percent": 99.63
+    "percent": 100
   },
   "byCategory": {
     "weapon": {
@@ -37,18 +37,18 @@
       }
     },
     "armor": {
-      "matched": 106,
+      "matched": 105,
       "ambiguous": 0,
-      "unmatched": 1,
-      "total": 107,
-      "percent": 99.07,
-      "quantity": 107,
+      "unmatched": 0,
+      "total": 105,
+      "percent": 100,
+      "quantity": 105,
       "effects": {
-        "matched": 242,
+        "matched": 244,
         "ambiguous": 0,
-        "unmatched": 2,
+        "unmatched": 0,
         "total": 244,
-        "percent": 99.18
+        "percent": 100
       }
     },
     "power_armor": {
@@ -95,6 +95,21 @@
         "total": 0,
         "percent": null
       }
+    },
+    "protective_apparel": {
+      "matched": 2,
+      "ambiguous": 0,
+      "unmatched": 0,
+      "total": 2,
+      "percent": 100,
+      "quantity": 2,
+      "effects": {
+        "matched": 0,
+        "ambiguous": 0,
+        "unmatched": 0,
+        "total": 0,
+        "percent": null
+      }
     }
   },
   "byStar": {
@@ -113,11 +128,11 @@
       "percent": 100
     },
     "3": {
-      "matched": 119,
+      "matched": 121,
       "ambiguous": 0,
-      "unmatched": 2,
+      "unmatched": 0,
       "total": 121,
-      "percent": 98.35
+      "percent": 100
     },
     "4": {
       "matched": 12,

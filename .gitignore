@@ -6,3 +6,7 @@ vault-analyst-preview.json
 *-preview.json
 inventory-exports/
 private/
+*.private.json
+profiles.local.json
+preferences.local.json
+*.ini

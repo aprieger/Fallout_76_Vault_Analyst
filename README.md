@@ -1,40 +1,75 @@
-# Vault Analyst ingestion 0.2.0 — canonical knowledge preview
+# Vault Analyst v0.3.0 — Phase 3 gear intelligence (provisional)
 
-Standalone TypeScript module, Node 22 recommended. This is an additive extension of ingestion v0.1.0, not the frontend or an evaluation engine. No game access or modification. The included knowledge revision is **0.2.0-seed.1**, a provisional research dataset, not a certified complete or current-patch catalog.
+A local TypeScript library and CLI for importing Fallout 76 Invent-O-Matic-Extractor 3.02 JSON exports, matching equipment and effects, and producing deterministic, explainable evaluations. **Read-only, advisory, no game process interaction.** Phase 4 is not included. No real inventory scrap candidates can be produced by the production evaluator.
 
-## Run locally
+## Getting started
 
-```sh
+Node.js 22 LTS is recommended. No runtime dependencies. TypeScript is a development dependency locked to 5.9.3.
+
+```bash
 npm ci
 npm run build
 npm test
-npm run coverage -- "path/to/itemsmod.ini"
-node cli.mjs "path/to/itemsmod.ini" private-preview.json
+npm run coverage -- /path/to/private/itemsmod.ini
+npm run evaluate -- /path/to/private/itemsmod.ini --archetype full-health-ranged --archetype low-health-ranged
 ```
 
-The CLI output must not already exist. Output contains private character and inventory information; never commit it. The coverage command prints aggregate counts only. The real sample is not bundled. Supported input: Invent-O-Matic-Extractor 3.02 JSON (including .ini), up to 25 MiB. Multiple characters and stash/player inventories remain supported. Malformed rows are retained with issues. Account metadata and serverHandleID are not exported. Import IDs are scoped to a snapshot, not persistent game IDs. All unprotected records default to REVIEW; favorite, transfer locked and quest records stay PROTECTED. No scoring or scrap advice.
+On Windows use your local export path in quotes. The `evaluate` and `coverage` commands emit **aggregate diagnostics only**. Optional `--as-of 2026-12-07T20:00:00Z` fixes the evaluation timestamp; `--game-version VERSION` sets the target patch, and `--import-game-version VERSION` is an assertion by the caller about the export's patch (default unknown, not inferred). Only assert it if independently established. The old import CLI remains available:
 
-## Knowledge structure
+```bash
+npm run import -- /path/to/private/itemsmod.ini /path/to/private/inventory-preview.json
+```
 
-- `data/equipment.json`: canonical equipment records, tags, configuration aliases, family/slot/weight, named status, base relationships and provenance. Existing seed IDs are preserved. Armor sets expand to separate slot records. Some generated families and slot combinations need individual confirmation.
-- `data/effects.json`: category/slot-specific effect IDs, name aliases, prefixes, description patterns, provisional compatibility, optional mechanical parameters and source links. Similar names are separate for weapons and armor. Some effects have names only, deliberately lacking patterns until evidence is available.
-- `data/sources.json`: reference metadata and reuse caveats. Source IDs are research leads, not blanket certification of every record.
-- `data/metadata.json`: catalog/schema revision. The game version is unknown.
-- `knowledge.ts`: TypeScript contracts and basic semantic validation.
-- `matching.ts`: exact/normalized matching, explicit aliases and known single-prefix removal, with no fuzzy acceptance. Effect matching uses anchored patterns, slot, equipment category and weapon tags where applicable. Configuration information is returned when an explicit alias identifies it.
-- `generate-data.mjs`: regenerates `catalog.ts` from JSON for dependency-free runtime access. `npm run build` regenerates and compiles. Do not edit generated catalog.ts or dist directly.
-- `coverage.mjs`: aggregate diagnostics for a local inventory.
+The import preview contains sensitive inventory and character data and must stay local. Keep the original export and personalized profiles outside the repository, or in the ignored `private/` folder. Do not upload them to GitHub. `coverage-report.json` and `evaluation-report.json` are aggregate-only reports, not raw exports.
 
-## Interpretation and maintenance
+## What was added
 
-A match means a deterministic candidate was found, not that its game mechanics or item-specific eligibility are verified. Match confidence is a heuristic indicator (not a statistical probability). Provisional matches carry explicit warnings. Mechanics and compatibility are separately unresolved where sources disagree; no scoring is performed. Descriptions can vary by patch, and the exact game version represented by the inventory is unknown. Exact display name matching cannot detect a player deliberately renaming a different item to a known name. No stable Form/Editor IDs were verified. No suffix removal or fuzzy suggestion engine is enabled. Unknown items remain reviewable. Armor category flags are broad; unknown armor is not confirmed regular armor. Specific weapon restrictions, armor set bonuses, legacy statuses, aliases and official December patch changes need further research. Do not use this catalog to authorize scrapping or predict current performance.
+- Separate, source-stamped catalog identity and mechanic verification, with patch version, date, scope and freshness. 376 equipment records and 170 effect records, all original stable IDs preserved. Hazmat Suit and Garb of Mysteries are classified as protective apparel. Historical effect wording remains distinguishable from a current mechanic.
+- Compatibility evaluation with `compatible`, `incompatible`, and `unknown`, plus a distinct catalog-domain status. Five scoped official broad weapon-eligibility rules, and conservative handling of named items, categories, weapon types and effect star slots.
+- Eleven editable build archetypes; multiple active build profiles, per-character selection, explicit preferences and conditional effect/build observations.
+- Source-specific community rating schema, validation, review state, tier conflict handling, numeric methodology and independent revision. **Approved community records are currently empty**; research leads are not consensus.
+- Pure, versioned `createEvaluationEngine` and recommendation policy, no UI/database/AI dependence. Separate combat, build compatibility, trade, collectibility, utility, set/collection dimensions. Source evidence, reasons, warnings, compatibility, freshness, recommendation rule ID, profile/preference snapshots.
+- Source-scoped dimension assessment infrastructure for approved, explicit methodologies. No real numeric assessment records are approved yet. Synthetic fixtures test positive and negative decisions.
 
-To add data: edit the JSON record, preserve stable IDs, add source references and record verification date only when actually verified, add an anchored description variant and synthetic tests, then run build/test/coverage. Treat an absent pattern as unknown. Keep current mechanics separate from old card wording. If multiple candidates match, leave the ID null. Verify cross-category effect restrictions and item-specific restrictions before publishing a verified catalog release. Do not add community scores to mechanics data. Review source reuse terms before redistribution at scale.
+## Library example
 
-## Sources and research gaps
+```js
+import { readFileSync } from 'node:fs';
+import { parseInventory } from './dist/importer.js';
+import { catalog, legendary, sources, metadata } from './dist/catalog.js';
+import { compatibility, archetypes, synergies, ratings, assessments, ruleset } from './dist/gear-data.js';
+import { profileFromArchetype } from './dist/builds.js';
+import { createEvaluationEngine, defaultUserPreferences } from './dist/evaluation.js';
 
-Research leads are in `data/sources.json`. Nuka Knights (revision listed June 24, 2026), Ghoul Earth, Fallout Wiki, and Bethesda's World Pets release notes were consulted at varying depth. The official release notes were available through search excerpts but the full page could not be opened. Some community tables conflict with each other and with the historical export, e.g. Bloodied, Two Shot, elemental armor retaliation, Life Saving, and VATS AP costs. All records remain provisional; numerical parameters present are source-supported reference values, not guaranteed current values. No claim of complete weapon, unique item, or effect coverage is made. No blanket source license assertion is made.
+const inventory = parseInventory(readFileSync('/private/itemsmod.ini', 'utf8'), catalog, 'local-import', legendary);
+const engine = createEvaluationEngine({catalog, legendary, sources, metadata,
+  compatibility, archetypes, synergies, ratings, assessments}, ruleset);
+const profiles = ['full-health-ranged', 'low-health-ranged'].map(id =>
+  profileFromArchetype(archetypes.records.find(a => a.id === id)));
+const context = { evaluatedAt: '2026-12-07T20:00:00Z',
+  gameVersion: metadata.gameVersion, importGameVersion: null };
+const item = inventory.items.find(i => [4, 8].includes(i.stats.filterFlag));
+if (item) {
+  const result = engine.evaluateItem(item, profiles, defaultUserPreferences, context);
+  // result contains private item information; inspect locally, do not commit.
+  console.log(result.recommendation, result.recommendationReasons);
+}
+```
 
-## Integration and privacy
+Use a unique stable profile ID per profile. `characterId: null` means all characters; a non-null `characterId` is the exact normalized character identifier in this local import. Profile IDs, protected import-scoped item IDs, and desired **canonical** item IDs are distinct. `collectionGoalsKnown: true` means the supplied desired item/family lists are complete for the stated collection objective, not that the game has no other collectible items.
 
-See `INTEGRATE.md`. Both generated previews were observed on main. This ZIP cannot delete tracked files; execute the git removal commands in the integration guide. Historical copies will remain accessible after ordinary deletion. No history rewrite was performed. GitHub integration was read-only in this session; no branch, commit or PR was created. The original source was retrieved through the connector and the importer reconstructed with focused integration changes; no live git clone was possible. Original test cases and new tests were executed against the updated code, not against an independently checked-out baseline. Local build used TypeScript 5.8.3; the existing lockfile pins 5.9.3, so rerun after npm ci before merging. No private raw rows, names, or previews are included in the coverage report.
+For the CLI, `--profiles /private/profiles.json` takes an array of full `BuildProfile` records; alternatively repeat `--archetype ID`. `--preferences /private/preferences.json` accepts `{protectedItemIds: [], desiredItemIds: [], desiredSetFamilies: [], collectionGoalsKnown: false}`. For protected per-row IDs use the same import ID as the caller. The aggregate CLI uses `evaluation-` followed by the SHA-256 of the input bytes, and the normalized row ID appends its row index. This prevents a protection ID from silently carrying over to a changed export; the checksum and row IDs are never emitted by aggregate diagnostics. In the library, choose a unique import ID and never reuse it after an export changes. Persisted identity reconciliation is not part of this release.
+
+Available archetype IDs: `general-purpose`, `full-health-ranged`, `low-health-ranged`, `vats-critical`, `heavy-gunner`, `power-armor`, `melee`, `stealth`, `commando`, `rifleman`, `shotgun`.
+
+## Data and evaluation semantics
+
+`data/*.json` and `data/rulesets/*.json` are the source of truth; `catalog.ts`, `gear-data.ts`, and `dist/` are generated. Run `npm run build` after edits; it generates TypeScript, compiles, and runs semantic validation. Do not hand-edit generated files. Bump affected dataset revisions, pin those revisions in a new ruleset, update the generator to select it, and add tests. Keep old revisions if historical replay is required. The engine snapshots the validated data, returns the exact revisions and context, and has no internal clock or nondeterministic scoring.
+
+**A match is not a mechanic certification.** A provisional identity, stale patch, unresolved effect, unknown compatibility, incomplete protection flags, low confidence or unresolved restriction moves the item toward REVIEW. A partially verified fact can be described without authorizing a complete score. The number 0 is reserved for a measured negative preference/goal result or an approved scale; missing evidence is `null`. The confidence value is a conservative evidence gate (0–1), not a calibrated probability. In particular, confidence zero means insufficient complete evidence for a decision.
+
+Build fit is a limited equal-weight explicit category/tag/requested-effect preference metric, not a DPS or complete build optimizer. Health, VATS, stealth, damage type and other priorities may have qualitative conditional observations; receiver/fire mode is not inferred. Trade is desirability, not a price. Collection membership is explicit goal matching, not a verified armor set activation calculation. Exact-roll assessments also require matching level, known broad configuration and ruleset; a production assessment methodology must document any additional assumptions about mods, condition, target, game mode or other variables before approval. No such production methodology is approved in this release.
+
+Production `recommend()` and `evaluateItem()` never emit `SCRAP_CANDIDATE`. The separately named `evaluateSyntheticPolicy()` exists only to test all-low fixture policy and requires a synthetic ruleset. Never use it with real items. There is no action execution, game memory access or mod-learning guarantee.
+
+See `DEVELOPMENT-REPORT.md`, `SOURCE-VERIFICATION.md`, `INTEGRATE.md` and `data/rulesets/CHANGELOG.md` for results, decisions, remaining work and the manual GitHub workflow.

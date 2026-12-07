@@ -1,1 +1,18 @@
-{"schemaVersion":1,"catalogVersion":"0.2.0-seed.1","gameVersion":null,"researchDate":"2026-12-07","status":"provisional","mechanicsVerifiedForCurrentPatch":false}
+{
+  "schemaVersion": 2,
+  "catalogVersion": "0.3.0-seed.1",
+  "mechanicsRevision": "0.3.0-mechanics.1",
+  "gameVersion": "1.7.28.12",
+  "gameVersionSourceId": "patch",
+  "gameVersionReleasedAt": "2026-12-01",
+  "researchDate": "2026-12-07",
+  "status": "provisional",
+  "mechanicsVerifiedForCurrentPatch": false,
+  "predecessor": "0.2.0-seed.1",
+  "notes": [
+    "Current live patch located, but full catalog not certified.",
+    "Identity and mechanical scope independently stamped; partial verified facts do not authorize full evaluation.",
+    "Weapon versions of Toxic, Burning and Frozen require verified star slot and card wording; no automatic matching added.",
+    "Inventory export does not identify game patch."
+  ]
+}
