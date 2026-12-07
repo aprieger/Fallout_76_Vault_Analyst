@@ -1,0 +1,8 @@
+import {readFileSync} from 'node:fs';import {parseInventory} from './dist/importer.js';import {catalog,legendary} from './dist/catalog.js';import {version} from './dist/knowledge.js';
+const file=process.argv[2];if(!file)throw Error('Usage: npm run coverage -- path/to/itemsmod.ini');
+const {items}=parseInventory(readFileSync(file,'utf8'),catalog,'coverage');const equipment=items.filter(i=>[4,8].includes(i.stats.filterFlag));const effects=equipment.flatMap(i=>i.effects);
+const sum=rs=>rs.reduce((n,r)=>n+(r.quantity??0),0);
+const statuses=rs=>{const c={matched:0,ambiguous:0,unmatched:0};for(const r of rs)c[r.match?.status??'unmatched']++;return {...c,total:rs.length,percent:rs.length?+(100*c.matched/rs.length).toFixed(2):null};};
+const byCategory=Object.fromEntries(['weapon','armor','power_armor','underarmor','chassis'].map(c=>{const rs=equipment.filter(i=>i.category===c);return [c,{...statuses(rs),quantity:sum(rs),effects:statuses(rs.flatMap(i=>i.effects))}];}));
+const byStar=Object.fromEntries([1,2,3,4].map(s=>[s,statuses(effects.filter(e=>e.slot===s))]));
+console.log(JSON.stringify({version,catalogRecords:catalog.length,effectRecords:legendary.length,inventoryRecords:items.length,inventoryQuantity:sum(items),equipmentCandidates:equipment.length,equipmentQuantity:sum(equipment),equipment:statuses(equipment),legendary:statuses(effects),byCategory,byStar,notes:['Armor category includes unresolved armor-flag records; not a confirmed regular-armor total.','Matches identify provisional catalog records, not verified current mechanics.','Only aggregate data is emitted.']},null,2));

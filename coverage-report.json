@@ -1,0 +1,135 @@
+{
+  "version": "0.2.0-seed.1",
+  "catalogRecords": 375,
+  "effectRecords": 170,
+  "inventoryRecords": 1095,
+  "inventoryQuantity": 1679,
+  "equipmentCandidates": 246,
+  "equipmentQuantity": 246,
+  "equipment": {
+    "matched": 245,
+    "ambiguous": 0,
+    "unmatched": 1,
+    "total": 246,
+    "percent": 99.59
+  },
+  "legendary": {
+    "matched": 539,
+    "ambiguous": 0,
+    "unmatched": 2,
+    "total": 541,
+    "percent": 99.63
+  },
+  "byCategory": {
+    "weapon": {
+      "matched": 61,
+      "ambiguous": 0,
+      "unmatched": 0,
+      "total": 61,
+      "percent": 100,
+      "quantity": 61,
+      "effects": {
+        "matched": 150,
+        "ambiguous": 0,
+        "unmatched": 0,
+        "total": 150,
+        "percent": 100
+      }
+    },
+    "armor": {
+      "matched": 106,
+      "ambiguous": 0,
+      "unmatched": 1,
+      "total": 107,
+      "percent": 99.07,
+      "quantity": 107,
+      "effects": {
+        "matched": 242,
+        "ambiguous": 0,
+        "unmatched": 2,
+        "total": 244,
+        "percent": 99.18
+      }
+    },
+    "power_armor": {
+      "matched": 67,
+      "ambiguous": 0,
+      "unmatched": 0,
+      "total": 67,
+      "percent": 100,
+      "quantity": 67,
+      "effects": {
+        "matched": 147,
+        "ambiguous": 0,
+        "unmatched": 0,
+        "total": 147,
+        "percent": 100
+      }
+    },
+    "underarmor": {
+      "matched": 5,
+      "ambiguous": 0,
+      "unmatched": 0,
+      "total": 5,
+      "percent": 100,
+      "quantity": 5,
+      "effects": {
+        "matched": 0,
+        "ambiguous": 0,
+        "unmatched": 0,
+        "total": 0,
+        "percent": null
+      }
+    },
+    "chassis": {
+      "matched": 6,
+      "ambiguous": 0,
+      "unmatched": 0,
+      "total": 6,
+      "percent": 100,
+      "quantity": 6,
+      "effects": {
+        "matched": 0,
+        "ambiguous": 0,
+        "unmatched": 0,
+        "total": 0,
+        "percent": null
+      }
+    }
+  },
+  "byStar": {
+    "1": {
+      "matched": 230,
+      "ambiguous": 0,
+      "unmatched": 0,
+      "total": 230,
+      "percent": 100
+    },
+    "2": {
+      "matched": 178,
+      "ambiguous": 0,
+      "unmatched": 0,
+      "total": 178,
+      "percent": 100
+    },
+    "3": {
+      "matched": 119,
+      "ambiguous": 0,
+      "unmatched": 2,
+      "total": 121,
+      "percent": 98.35
+    },
+    "4": {
+      "matched": 12,
+      "ambiguous": 0,
+      "unmatched": 0,
+      "total": 12,
+      "percent": 100
+    }
+  },
+  "notes": [
+    "Armor category includes unresolved armor-flag records; not a confirmed regular-armor total.",
+    "Matches identify provisional catalog records, not verified current mechanics.",
+    "Only aggregate data is emitted."
+  ]
+}

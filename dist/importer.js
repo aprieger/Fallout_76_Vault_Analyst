@@ -1,8 +1,8 @@
+import { matchEquipment, matchEffect } from './matching.js';
 const obj = (v) => !!v && typeof v === 'object' && !Array.isArray(v);
 const num = (v) => typeof v === 'number' && Number.isFinite(v) ? v : null;
 const integer = (v, min, max = Number.MAX_SAFE_INTEGER) => typeof v === 'number' && Number.isSafeInteger(v) && v >= min && v <= max ? v : null;
 const str = (v) => typeof v === 'string' ? v : null;
-const norm = (s) => s.normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase();
 const categories = { 4: 'weapon', 8: 'armor', 16: 'apparel', 32: 'food', 64: 'aid', 1024: 'note', 3072: 'plan', 131072: 'holotape', 16384: 'junk', 32768: 'mod', 8192: 'misc', 12290: 'misc', 532482: 'misc', 532480: 'misc', 540672: 'junk' };
 const boolKeys = ['favorite', 'isTransferLocked', 'canBeTransferLocked', 'isQuestItem', 'isSharedQuestItem', 'isTradable', 'scrapAllowed', 'isLegendary', 'hasUniqueEffect', 'isPremium', 'isSetItem', 'isSetBonusActive', 'isWeightless', 'isLearnedRecipe', 'isOffered', 'isAutoScrappable'];
 const statKeys = ['itemLevel', 'weight', 'weightInStash', 'itemValue', 'equipState', 'currentHealth', 'maximumHealth', 'durability', 'weaponDisplayAccuracy', 'weaponDisplayRange', 'weaponDisplayRateOfFire', 'damage', 'filterFlag', 'itemCategory', 'offerValue'];
@@ -47,16 +47,12 @@ export function parseInventory(text, catalog = [], importId = globalThis.crypto.
                 let category = flag === null ? 'unknown' : categories[flag] ?? 'unknown';
                 if (category === 'unknown')
                     warn('Unknown category flag');
-                const candidate = (originalName ?? '').replace(/^\(\d+(?:\.\d+)?\)\s*/, '').replace(/\s*¢$/, '').trim();
-                const base = candidate.replace(/^(?:Executioner's|Hunter's|Instigating|Juggernaut's|Anti-armor|Aristocrat's|Bloodied|Bolstering|Chameleon|Cloaking|Exterminator's|Ghoul Slayer's|Gourmand's|Heavyweight|Life Saving|Mutant Slayer's|Mutant's|Nocturnal|Overeater's|Quad|Regenerating|Stalker's|Troubleshooter's|Two Shot|Unyielding|Vampire's|Vanguard's|Zealot's|Adrenal)\s+/i, '').replace(/^Prototype X-01 /i, 'X-01 ');
-                const matches = catalog.filter(x => (x.category === category || (category === 'armor' && ['power_armor', 'underarmor', 'chassis'].includes(x.category))) && [x.name, ...x.aliases].some(a => norm(a) === norm(candidate) || norm(candidate).endsWith(' ' + norm(a))));
-                // Prefer exact alias matches; suffix matches are deliberately not confirmed.
-                const exact = matches.filter(x => [x.name, ...x.aliases].some(a => norm(a) === norm(candidate) || norm(a) === norm(base)));
-                const match = exact.length === 1 ? exact[0] : null;
+                const identity = matchEquipment(originalName ?? '', category, catalog);
+                const match = catalog.find(x => x.id === identity.canonicalId);
                 if (match)
                     category = match.category;
                 else
-                    warn(exact.length > 1 ? 'Ambiguous catalog match' : 'Unmatched catalog item');
+                    warn(identity.status === 'ambiguous' ? 'Ambiguous catalog match' : 'Unmatched catalog item');
                 const effects = [];
                 const cardEntries = [];
                 if (!Array.isArray(row.ItemCardEntries))
@@ -84,7 +80,9 @@ export function parseInventory(text, catalog = [], importId = globalThis.crypto.
                                 }
                                 if (effects.some(x => x.slot === slot))
                                     warn('Duplicate effect slot');
-                                effects.push({ slot, description: m[1].trim(), canonicalId: null });
+                                const description = m[1].trim();
+                                const result = matchEffect(description, slot, category, match);
+                                effects.push({ slot, description, canonicalId: result.canonicalId, match: result });
                             }
                     }
                 effects.sort((a, b) => a.slot - b.slot);
@@ -110,7 +108,7 @@ export function parseInventory(text, catalog = [], importId = globalThis.crypto.
                             vendor[k] = v;
                     }
                 const protectedItem = flags.favorite || flags.isTransferLocked || flags.isQuestItem || flags.isSharedQuestItem;
-                items.push({ id: `${importId}:${items.length}`, character, location, originalName, canonicalName: match?.name ?? null, catalogId: match?.id ?? null, category, quantity, stars, effects, flags, stats, cardEntries, vendor: obj(row.vendingData) ? vendor : null, recommendation: protectedItem ? 'PROTECTED' : 'REVIEW', issues: local });
+                items.push({ id: `${importId}:${items.length}`, character, location, originalName, canonicalName: match?.name ?? null, catalogId: match?.id ?? null, category, quantity, stars, effects, flags, stats, cardEntries, vendor: obj(row.vendingData) ? vendor : null, recommendation: protectedItem ? 'PROTECTED' : 'REVIEW', issues: local, match: identity });
                 issues.push(...local);
             }
         }
