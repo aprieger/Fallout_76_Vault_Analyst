@@ -1,0 +1,8 @@
+# Vault Analyst ingestion 0.1.0
+Standalone TypeScript ingestion module for the future Next.js application. Node 22 recommended. Compiled JS included. No game access or modification.
+
+Run `node cli.mjs "D:\Games\Steam\steamapps\common\Fallout76\Data\itemsmod.ini" preview.json` from this directory. Output must not already exist. Run `npm install`, `npm run build`, `npm test` to develop. The CLI writes a private local preview, not a confirmed database snapshot.
+
+Supported schema: Invent-O-Matic-Extractor 3.02 JSON (including .ini). 25 MiB limit. Multiple characters and both inventory locations; malformed rows retained as placeholders with issues. Unknown fields and account/character metadata excluded. Original names preserved; seed catalog is provisional and intentionally incomplete. Exact aliases and explicit observed prefixes only; no persistent instance identity asserted. Import-scoped UUID plus row ordinal. All unprotected records default to REVIEW. No rating or scrap advice.
+
+Limitations: no CSV sample, database, authentication, web UI, snapshot comparison, canonical effect catalog, or confirmed game-data catalog yet. Armor flag includes non-armor equipment; unmatched armor stays in broad armor category. Category mapping is based on observed flag values, not a verified complete bitmask definition. Card entry components are not retained. Vendor fields are allowlisted but not exhaustively validated. File extension is not enforced by local CLI. Only one real export tested; multi-character tests are synthetic. Do not publish preview JSON: it contains private inventory and character names. No real inventory is bundled in source archive.

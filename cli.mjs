@@ -1,0 +1,12 @@
+import {readFileSync,writeFileSync,statSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {basename} from 'node:path';
+import {parseInventory} from './dist/importer.js';
+import {catalog} from './dist/catalog.js';
+const [input,output]=process.argv.slice(2);
+if(!input||!output)throw Error('Usage: node cli.mjs input.ini output.json');
+if(statSync(input).size>25*1024*1024)throw Error('File too large');
+const bytes=readFileSync(input);const result=parseInventory(bytes.toString('utf8'),catalog);
+const preview={...result,filename:basename(input),checksum:createHash('sha256').update(bytes).digest('hex'),importedAt:new Date().toISOString()};
+writeFileSync(output,JSON.stringify(preview,null,2),{flag:'wx'});
+console.log(JSON.stringify({records:result.items.length,characters:result.characters.length,matched:result.items.filter(i=>i.catalogId).length,issues:result.issues.length,categories:Object.groupBy(result.items,i=>i.category) && Object.fromEntries(Object.entries(Object.groupBy(result.items,i=>i.category)).map(([k,v])=>[k,v.length]))},null,2));
