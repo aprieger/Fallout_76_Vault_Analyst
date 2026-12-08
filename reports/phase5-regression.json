@@ -1,0 +1,74 @@
+{
+  "baselineCommit": "24171dc1989cd36fbc34faf42baa816a808e9b1b",
+  "applicationVersion": "0.5.0",
+  "beforeAndAfterEqual": {
+    "inventoryRecords": 1095,
+    "quantity": 1679,
+    "equipmentMatched": 246,
+    "effectsMatched": 541,
+    "ambiguous": 0,
+    "unmatched": 0,
+    "missingSlots": 0,
+    "unknownCompatibility": 541,
+    "compatibilityConflicts": 0,
+    "knownScores": 0,
+    "unknownScoresTwoBuilds": 1722,
+    "recommendations": {
+      "KEEP": 0,
+      "TRADE": 0,
+      "REVIEW": 245,
+      "PROTECTED": 1,
+      "SCRAP_CANDIDATE": 0
+    }
+  },
+  "inventoryChecksumUnchanged": true,
+  "optimizationChecks": {
+    "protectionRoundTrip": true,
+    "overrideDistinction": true,
+    "bulkReview": true,
+    "confirmationBeforeCompletion": true,
+    "protectionBlocksConfirmation": true,
+    "productionScrapRejected": true,
+    "localStateRoundTrip": true,
+    "aggregatePrivacy": true,
+    "originalUnchanged": true
+  },
+  "communityComparison": {
+    "before": {
+      "catalog": "0.3.0-seed.1",
+      "mechanics": "0.3.0-mechanics.1",
+      "ruleset": "0.3.0-provisional.1",
+      "community": "unpublished"
+    },
+    "after": {
+      "catalog": "0.3.0-seed.1",
+      "mechanics": "0.3.0-mechanics.1",
+      "ruleset": "0.3.0-provisional.1",
+      "community": "unpublished"
+    },
+    "records": 246,
+    "changedRecommendations": 0,
+    "changedCompatibility": 0,
+    "changedConfidence": 0,
+    "newlyKnownScores": 0,
+    "newlyUnknownScores": 0,
+    "newlyStaleEvidence": 0,
+    "changedCommunityEvidence": 0,
+    "changedIdentity": 0,
+    "itemsRequiringReview": 245,
+    "itemsWithChangedEvidence": 0,
+    "checklistsRequiringRevalidation": null,
+    "notes": [
+      "Aggregate only. Optional workflow comparison is read-only and uses the same two default build archetypes. No in-game actions."
+    ]
+  },
+  "communityCoverage": {
+    "schemaVersion": 1,
+    "gameVersion": "1.7.28.12",
+    "activeRevision": null,
+    "sourceCount": 1,
+    "submissions": {},
+    "activeByType": {},
+    "revisions": 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "syntheticOnly": true,
+  "checks": {
+    "pendingPublicationExcluded": true,
+    "validatedPreview": true,
+    "publishedConsensus": true,
+    "noNumericConversion": true,
+    "disputeRemovesConsensus": true,
+    "auditPreserved": true
+  },
+  "eventCount": 12
+}

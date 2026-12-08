@@ -1,4 +1,4 @@
-# Vault Analyst v0.4.0 — Phase 4 inventory optimization (provisional)
+# Vault Analyst v0.5.0 — Phase 5 governed community knowledge (local foundation)
 
 A local TypeScript library and CLI for importing Fallout 76 Invent-O-Matic-Extractor 3.02 JSON exports, matching equipment and effects, and producing deterministic, explainable evaluations. **Read-only, advisory, no game process interaction.** Phase 4 adds a local, advisory cleanup workflow. No real inventory scrap candidates can be produced by the production evaluator.
 
@@ -84,3 +84,18 @@ node validate-optimization.mjs /path/to/itemsmod.ini
 ```
 
 Validation above is tailored to the representative 1,095-record export. It never modifies it and prints only aggregate results. The existing evaluator continues to produce no real scrap candidates. General-review checklist confirmations are organizational only, never disposal eligibility. See the Phase 4 development report and integration instructions.
+
+## Phase 5 — governed community knowledge
+
+See [PHASE5.md](PHASE5.md) for event schemas, moderation, source quality, publication, aggregation, shared builds and PowerShell examples. Phase 5 is a local single-writer foundation, not an authenticated public community service. No new ratings, market observations or numeric assessments are asserted as real. Evaluation remains unchanged unless a community store is explicitly supplied. Production scrap stays disabled.
+
+```powershell
+npm run community -- --help
+npm run community -- community.private.json batch data/community-source-seed.json
+npm run community -- community.private.json coverage 2026-12-07
+node validate-community.mjs
+npm run evaluate -- "C:\private\itemsmod.ini" --community-store community.private.json --platform PC --as-of 2026-12-07T20:00:00Z
+node compare-community.mjs "C:\private\itemsmod.ini" community.private.json 2026-12-07T20:00:00Z
+```
+
+The seed is an optional reviewed source reference, not a set of approved game claims. Do not re-import it into the same store. Keep all local stores, backups, request files, and inventory exports private. See `reports/` for aggregate regression and synthetic validation outputs.

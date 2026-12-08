@@ -30,3 +30,7 @@ New weapon variants of Toxic, Burning and Frozen were noted by the current publi
 5. Increment individual data revisions and create a new pinned ruleset when evidence or policy changes. Preserve prior datasets for reproducible historical re-evaluation. Run build validation and regression tests. Do not publish private inventory rows.
 
 No whole third-party guide or tier list was scraped or copied into this release. No real-world source approval for a production rating is claimed. Synthetic fixtures use obviously artificial IDs and values, not source endorsements. Source reviews are engineering provenance notes, not legal opinions or definitive licensing certifications.
+
+## Phase 5 source review
+
+Reviewed 2026-12-07: Bethesda Game Studios, *Fallout 76: World Pets Release Notes*, published 2026-12-01, https://fallout.bethesda.net/en-US/news/fallout-76-world-pets-release-notes . Official patch identifier 1.7.28.12 matches the baseline. `data/community-source-seed.json` records primary authority, publication/review dates, patch, methodology limitations, relevance, confidence for the source identity/version, and facts-and-links-only reuse (no redistribution license asserted). No independent gameplay testing or community rating source was established. No new mechanics, item compatibility, numeric assessments, ratings or trade transactions are claimed. Source acceptance is not acceptance of every possible mechanical inference.

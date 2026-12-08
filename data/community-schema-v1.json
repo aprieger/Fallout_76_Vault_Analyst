@@ -1,0 +1,6 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Vault Analyst local community event log v1",
+ "type":"object","additionalProperties":false,"required":["schemaVersion","events"],
+ "properties":{"schemaVersion":{"const":1},"events":{"type":"array","maxItems":10000,"items":{"type":"object","additionalProperties":false,"required":["event","previous","digest"],"properties":{"previous":{"type":"string","pattern":"^([a-f0-9]{64})?$"},"digest":{"type":"string","pattern":"^[a-f0-9]{64}$"},"event":{"type":"object","additionalProperties":false,"required":["action","actor","at","data"],"properties":{"action":{"enum":["source","source-review","submit","moderate","publish","restore","patch"]},"actor":{"type":"string","pattern":"^[a-zA-Z0-9][a-zA-Z0-9:._-]{0,127}$"},"at":{"type":"string","format":"date"},"data":{"type":"object"}}}}}}}
+}

@@ -1,36 +1,48 @@
-# Phase 4 manual GitHub integration
+# Integrating Phase 5 on Windows
 
-GitHub returned 403 on branch creation; no remote changes or PR were made. Use this ZIP as a complete source overlay, not a replacement Git repository. Verify current main against the supplied Phase 3 archive first; reconcile unrelated changes instead of overwriting them.
+Baseline: main commit `24171dc1989cd36fbc34faf42baa816a808e9b1b`. Do not overwrite local uncommitted work. Use a clean clone or feature branch, and inspect the diff. No private files should be staged.
 
-```bash
+If the feature branch is available remotely, use:
+
+```powershell
+Set-Location C:\Users\Aaron\Projects\Fallout_76_Vault_Analyst
+git status --short
 git fetch origin
-git switch main
-git pull --ff-only origin main
-git switch -c feature/inventory-optimization
+git switch --track origin/feature/community-platform
 ```
 
-Extract the ZIP into a temporary directory. Review CHANGED-FILES.md and copy the listed added/modified files into the existing repository root, preserving `.git` and all private local files. No files need removal. Then run:
+If integrating the ZIP manually, use the following instead, after verifying the clean working tree and baseline:
 
-```bash
+```powershell
+Set-Location C:\Users\Aaron\Projects\Fallout_76_Vault_Analyst
+git status --short
+git switch main
+git pull --ff-only
+git switch -c feature/community-platform
+$stage = Join-Path $env:TEMP ('vault-phase5-' + [guid]::NewGuid())
+Expand-Archive "$HOME\Downloads\Vault_Analyst_Phase5_v0.5.0.zip" -DestinationPath $stage
+robocopy (Join-Path $stage 'Vault_Analyst_Phase5_v0.5.0') (Get-Location).Path /E
+if ($LASTEXITCODE -ge 8) { throw 'Copy failed' }
+git status --short
+git diff --stat
+```
+
+Adjust archive path if necessary. Robocopy `/E` overlays files, never mirrors/deletes private files. If local branch already exists, inspect and switch to it instead of recreating it. If main has advanced, reconcile before overlaying. Then validate:
+
+```powershell
 npm ci
 npm run build
 npm test
-npm run coverage -- "path/to/itemsmod.ini"
-npm run evaluate -- "path/to/itemsmod.ini" --archetype full-health-ranged --archetype low-health-ranged --as-of 2026-12-07T20:00:00Z
-node validate-optimization.mjs "path/to/itemsmod.ini"
+$export = 'C:\private\itemsmod.ini' # replace with actual local path
+npm run coverage -- $export
+npm run evaluate -- $export --archetype full-health-ranged --archetype low-health-ranged
+node validate-optimization.mjs $export
+node validate-community.mjs
+New-Item -ItemType Directory -Force private | Out-Null
+npm run optimize -- $export private/workflow.private.json report
+npm run community -- private/community.private.json batch data/community-source-seed.json
+npm run community -- private/community.private.json coverage 2026-12-07
+node compare-community.mjs $export private/community.private.json 2026-12-07T20:00:00Z
 ```
 
-Expected representative export: 1095 records, 1679 quantities, 246/246 equipment matches, 541/541 effect matches, 245 REVIEW and 1 PROTECTED, zero scrap candidates. 85 tests. Actual environment used installed TypeScript 5.8.3, not locked 5.9.3. Verify using npm ci locally. Use PHASE4.md to exercise CLI with your own private state. Do not force-add private files. Review aggregate reports before sharing.
-
-```bash
-git status --short
-git diff --stat
-git diff --check
-git add .gitignore README.md DEVELOPMENT-REPORT.md INTEGRATE.md PHASE4.md CHANGED-FILES.md package.json package-lock.json coverage.mjs evaluate.mjs coverage-report.json evaluation-report.json cleanup-validation-report.json optimization.ts optimize.mjs state-store.mjs synthetic-checklist.ts optimization.test.mjs validate-optimization.mjs dist/optimization.js dist/synthetic-checklist.js
-git diff --cached --stat
-git diff --cached --check
-git commit -m "feat: add Phase 4 advisory inventory optimization workflow"
-git push -u origin feature/inventory-optimization
-```
-
-Create a PR targeting main after reviewing tests and staged changes. Do not merge automatically. If generated artifacts differ under locked TypeScript, review and stage only expected changes. No private inventory or state in archive. No Phase 5 work.
+Run batch once per new store. Inspect `git status --short`, `git diff`, and `git diff --cached`; stage only reviewed files from CHANGED-FILES.md. Never stage inventory, profiles, stores, credentials, or private reports. If manually integrating, commit and push your feature branch then open a pull request against main (no automatic merge). CI runs Linux and Windows. See PHASE5.md for schema, limits and usage; PHASE4.md for optimization operations.

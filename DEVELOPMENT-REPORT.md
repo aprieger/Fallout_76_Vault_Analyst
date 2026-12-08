@@ -98,3 +98,7 @@ The report evaluates all 246 equipment records with two example profiles (full-h
 ## Phase 3 exit criterion
 
 Transparent repeatable evaluations and safety scaffolding are working, with positive verified-*synthetic* decisions. The practical real-data rating objective is **not complete**: more patch verification, scoped and approved community ratings, numerical assessment methodology, and independent golden examples are needed before meaningful real inventory ratings can be trusted. Continue that work inside Phase 3. Do not start Phase 4.
+
+## Phase 5 development — v0.5.0
+
+Baseline GitHub main `24171dc1989cd36fbc34faf42baa816a808e9b1b` (Phase 4 merge), identical uploaded archive revision. Phase 5 adds local governed community events, review, publication, rating/trade aggregation, build exchange and opt-in evidence projection. See PHASE5.md for detailed implemented/deferred scope and policies. No public service/authentication. No real new game claims or numeric scores. Linux baseline build and 85 tests passed; final build and 143 tests passed (0 failed/skipped/cancelled); TypeScript 5.8.3 globally available, locked 5.9.3 npm ci unavailable due to registry DNS and missing offline cache. Windows/Linux matrix added, Windows not run locally. Aggregate real-inventory results in reports and root reports; input checksum unchanged, 9 optimization checks true. Real source registry initialized with one official source, no approved claims. Full Phase 5 acceptance remains partial (local foundation, limited catalog/rules projection, no deployed platform).

@@ -1,6 +1,6 @@
 {
   "context": {
-    "evaluatedAt": "2026-12-07T20:00:00Z",
+    "evaluatedAt": "2026-12-07T00:00:00.000Z",
     "gameVersion": "1.7.28.12",
     "importGameVersion": null
   },
@@ -9,6 +9,8 @@
   "importGameVersionAttribution": "unknown",
   "rulesetVersion": "0.3.0-provisional.1",
   "catalogRevision": "0.3.0-seed.1",
+  "mechanicsRevision": "0.3.0-mechanics.1",
+  "communityRevision": "unpublished",
   "inventoryRecords": 1095,
   "evaluatedEquipment": 246,
   "byCategory": {
@@ -89,6 +91,11 @@
   },
   "confidenceDistribution": {
     "zero/insufficient": 246
+  },
+  "communityEvidence": {
+    "applicableRatings": 0,
+    "applicableTradeSummaries": 0,
+    "conflicts": 0
   },
   "dimensionCoverage": {
     "combat": {

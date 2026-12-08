@@ -1,0 +1,25 @@
+{
+  "baseline": {
+    "executed": 85,
+    "passed": 85,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0
+  },
+  "phase5": {
+    "executed": 143,
+    "passed": 143,
+    "failed": 0,
+    "skipped": 0,
+    "cancelled": 0,
+    "new": 58
+  },
+  "environment": {
+    "os": "Linux",
+    "node": "22.16.0",
+    "compiler": "5.8.3 (global)",
+    "lockedCompiler": "5.9.3",
+    "npmCi": "failed: registry DNS; offline cache missing",
+    "windowsExecuted": false
+  }
+}
