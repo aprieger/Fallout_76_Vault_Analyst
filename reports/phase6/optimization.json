@@ -1,0 +1,215 @@
+{
+  "inventoryRecords": 1095,
+  "inventoryQuantity": 1679,
+  "equipmentMatched": 246,
+  "effectsMatched": 541,
+  "initial": {
+    "schemaVersion": 1,
+    "applicationVersion": "0.6.0",
+    "generatedAt": "2026-12-07T20:00:00.000Z",
+    "snapshotId": "redacted",
+    "catalogRevisions": [
+      "0.3.0-seed.1"
+    ],
+    "rulesetVersions": [
+      "0.3.0-provisional.1"
+    ],
+    "communityRevisions": [
+      "unpublished"
+    ],
+    "mechanicsRevisions": [
+      "0.3.0-mechanics.1"
+    ],
+    "gameVersions": [
+      "1.7.28.12"
+    ],
+    "importGameVersions": [
+      null
+    ],
+    "records": 246,
+    "characterScope": {
+      "characters": 1,
+      "selection": "all evaluated"
+    },
+    "automated": {
+      "KEEP": 0,
+      "TRADE": 0,
+      "REVIEW": 245,
+      "PROTECTED": 1,
+      "SCRAP_CANDIDATE": 0
+    },
+    "effective": {
+      "KEEP": 0,
+      "TRADE": 0,
+      "REVIEW": 245,
+      "PROTECTED": 1,
+      "SCRAP_CANDIDATE": 0
+    },
+    "reviewed": 0,
+    "protected": 1,
+    "overrides": 0,
+    "quantity": 246,
+    "unknownQuantityRecords": 0,
+    "weight": {
+      "knownSubtotal": 272.75450050085783,
+      "unknownRecords": 0
+    },
+    "stashWeight": {
+      "knownSubtotal": 817.8927501291037,
+      "unknownRecords": 0
+    },
+    "category": {
+      "armor": 105,
+      "chassis": 6,
+      "power_armor": 67,
+      "protective_apparel": 2,
+      "underarmor": 5,
+      "weapon": 61
+    },
+    "location": {
+      "stash": 246
+    },
+    "knownScores": 0,
+    "unknownScores": 1722,
+    "exclusionsByReason": {
+      "Additional inventory risk": 19,
+      "Collectible value unknown or low confidence": 246,
+      "Collection goals incomplete": 246,
+      "Compatibility unresolved or incompatible": 230,
+      "Confidence below minimum": 246,
+      "Current complete mechanics/identity not verified": 246,
+      "Explicit or hard protection": 1,
+      "Manual review required": 246,
+      "Named or unique item": 5,
+      "One or more dimension scores unknown": 246,
+      "Real-inventory scrap recommendations disabled": 246,
+      "Scrap eligibility not established": 2,
+      "Special mechanics or restrictions unresolved": 246,
+      "Trade value unknown or low confidence": 246
+    },
+    "compatibility": {
+      "unknown": 541
+    },
+    "checklists": [],
+    "warnings": [
+      "Production scrap disabled. All in-game actions are manual. Completion is user reported. Weight is not guaranteed freed."
+    ]
+  },
+  "afterWorkflow": {
+    "schemaVersion": 1,
+    "applicationVersion": "0.6.0",
+    "generatedAt": "2026-12-07T20:00:00.000Z",
+    "snapshotId": "redacted",
+    "catalogRevisions": [
+      "0.3.0-seed.1"
+    ],
+    "rulesetVersions": [
+      "0.3.0-provisional.1"
+    ],
+    "communityRevisions": [
+      "unpublished"
+    ],
+    "mechanicsRevisions": [
+      "0.3.0-mechanics.1"
+    ],
+    "gameVersions": [
+      "1.7.28.12"
+    ],
+    "importGameVersions": [
+      null
+    ],
+    "records": 246,
+    "characterScope": {
+      "characters": 1,
+      "selection": "all evaluated"
+    },
+    "automated": {
+      "KEEP": 0,
+      "TRADE": 0,
+      "REVIEW": 245,
+      "PROTECTED": 1,
+      "SCRAP_CANDIDATE": 0
+    },
+    "effective": {
+      "KEEP": 1,
+      "TRADE": 0,
+      "REVIEW": 243,
+      "PROTECTED": 2,
+      "SCRAP_CANDIDATE": 0
+    },
+    "reviewed": 3,
+    "protected": 2,
+    "overrides": 1,
+    "quantity": 246,
+    "unknownQuantityRecords": 0,
+    "weight": {
+      "knownSubtotal": 272.75450050085783,
+      "unknownRecords": 0
+    },
+    "stashWeight": {
+      "knownSubtotal": 817.8927501291037,
+      "unknownRecords": 0
+    },
+    "category": {
+      "armor": 105,
+      "chassis": 6,
+      "power_armor": 67,
+      "protective_apparel": 2,
+      "underarmor": 5,
+      "weapon": 61
+    },
+    "location": {
+      "stash": 246
+    },
+    "knownScores": 0,
+    "unknownScores": 1722,
+    "exclusionsByReason": {
+      "Additional inventory risk": 19,
+      "Collectible value unknown or low confidence": 246,
+      "Collection goals incomplete": 246,
+      "Compatibility unresolved or incompatible": 230,
+      "Confidence below minimum": 246,
+      "Current complete mechanics/identity not verified": 246,
+      "Explicit or hard protection": 1,
+      "Manual review required": 246,
+      "Named or unique item": 5,
+      "One or more dimension scores unknown": 246,
+      "Real-inventory scrap recommendations disabled": 246,
+      "Scrap eligibility not established": 2,
+      "Special mechanics or restrictions unresolved": 246,
+      "Trade value unknown or low confidence": 246
+    },
+    "compatibility": {
+      "unknown": 541
+    },
+    "checklists": [
+      {
+        "kind": "review",
+        "status": "requires-review",
+        "progress": {
+          "blocked": 1,
+          "completed": 1,
+          "reviewed": 1,
+          "skipped": 1
+        },
+        "blockedReasons": {
+          "Missing item, changed evidence or controls; explicit revalidation required": 1
+        }
+      }
+    ],
+    "warnings": [
+      "Production scrap disabled. All in-game actions are manual. Completion is user reported. Weight is not guaranteed freed."
+    ]
+  },
+  "checks": {
+    "protectionRoundTrip": true,
+    "overrideDistinction": true,
+    "bulkReview": true,
+    "confirmationBeforeCompletion": true,
+    "protectionBlocksConfirmation": true,
+    "productionScrapRejected": true,
+    "localStateRoundTrip": true,
+    "aggregatePrivacy": true,
+    "originalUnchanged": true
+  }
+}

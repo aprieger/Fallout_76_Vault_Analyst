@@ -99,3 +99,7 @@ node compare-community.mjs "C:\private\itemsmod.ini" community.private.json 2026
 ```
 
 The seed is an optional reviewed source reference, not a set of approved game claims. Do not re-import it into the same store. Keep all local stores, backups, request files, and inventory exports private. See `reports/` for aggregate regression and synthetic validation outputs.
+
+## Phase 6 graphical application (0.6.0)
+
+See [PHASE6.md](PHASE6.md) for Windows startup, user guide, architecture, validation, and outstanding limitations. Run `npm ci`, `npm run build`, `npm test`, then `npm start` and open http://127.0.0.1:4176/. This is a partial local MVP, not a public deployment.

@@ -102,3 +102,7 @@ Transparent repeatable evaluations and safety scaffolding are working, with posi
 ## Phase 5 development — v0.5.0
 
 Baseline GitHub main `24171dc1989cd36fbc34faf42baa816a808e9b1b` (Phase 4 merge), identical uploaded archive revision. Phase 5 adds local governed community events, review, publication, rating/trade aggregation, build exchange and opt-in evidence projection. See PHASE5.md for detailed implemented/deferred scope and policies. No public service/authentication. No real new game claims or numeric scores. Linux baseline build and 85 tests passed; final build and 143 tests passed (0 failed/skipped/cancelled); TypeScript 5.8.3 globally available, locked 5.9.3 npm ci unavailable due to registry DNS and missing offline cache. Windows/Linux matrix added, Windows not run locally. Aggregate real-inventory results in reports and root reports; input checksum unchanged, 9 optimization checks true. Real source registry initialized with one official source, no approved claims. Full Phase 5 acceptance remains partial (local foundation, limited catalog/rules projection, no deployed platform).
+
+## Phase 6
+
+See [PHASE6.md](PHASE6.md) for actual implementation scope, test results, architectural decisions and blockers. Aggregate regression outputs are in `reports/phase6/`. Earlier sections remain historical Phase 5 records.

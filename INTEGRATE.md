@@ -46,3 +46,7 @@ node compare-community.mjs $export private/community.private.json 2026-12-07T20:
 ```
 
 Run batch once per new store. Inspect `git status --short`, `git diff`, and `git diff --cached`; stage only reviewed files from CHANGED-FILES.md. Never stage inventory, profiles, stores, credentials, or private reports. If manually integrating, commit and push your feature branch then open a pull request against main (no automatic merge). CI runs Linux and Windows. See PHASE5.md for schema, limits and usage; PHASE4.md for optimization operations.
+
+## Phase 6 integration
+
+Extract the release into a separate folder first and follow [PHASE6.md](PHASE6.md). To integrate with Git, verify main is at the documented baseline, create `feature/graphical-application`, copy the changed files from the release (not private state), review `git diff`, run the build/tests and manual acceptance, then commit and push the feature branch and open a PR. Do not automatically merge. Preserve existing local private data.
