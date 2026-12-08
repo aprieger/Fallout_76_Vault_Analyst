@@ -1,0 +1,29 @@
+{
+  "before": {
+    "catalog": "0.3.0-seed.1",
+    "mechanics": "0.3.0-mechanics.1",
+    "ruleset": "0.3.0-provisional.1",
+    "community": "unpublished"
+  },
+  "after": {
+    "catalog": "0.3.0-seed.1",
+    "mechanics": "0.3.0-mechanics.1",
+    "ruleset": "0.3.0-provisional.1",
+    "community": "unpublished"
+  },
+  "records": 246,
+  "changedRecommendations": 0,
+  "changedCompatibility": 0,
+  "changedConfidence": 0,
+  "newlyKnownScores": 0,
+  "newlyUnknownScores": 0,
+  "newlyStaleEvidence": 0,
+  "changedCommunityEvidence": 0,
+  "changedIdentity": 0,
+  "itemsRequiringReview": 245,
+  "itemsWithChangedEvidence": 0,
+  "checklistsRequiringRevalidation": null,
+  "notes": [
+    "Aggregate only. Optional workflow comparison is read-only and uses the same two default build archetypes. No in-game actions."
+  ]
+}

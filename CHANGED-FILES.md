@@ -1,31 +1,39 @@
-# Phase 4 file manifest
+# Phase 5 changed files
 
-Compared with uploaded main ZIP.
+Compared with main `24171dc1989cd36fbc34faf42baa816a808e9b1b`.
 
-## Added
-- `CHANGED-FILES.md`
-- `PHASE4.md`
-- `cleanup-validation-report.json`
-- `dist/optimization.js`
-- `dist/synthetic-checklist.js`
-- `optimization.test.mjs`
-- `optimization.ts`
-- `optimize.mjs`
-- `state-store.mjs`
-- `synthetic-checklist.ts`
-- `validate-optimization.mjs`
+- Added: `.github/workflows/test.yml`
+- Updated: `CHANGED-FILES.md`
+- Updated: `DEVELOPMENT-REPORT.md`
+- Updated: `INTEGRATE.md`
+- Added: `PHASE5.md`
+- Updated: `README.md`
+- Updated: `SOURCE-VERIFICATION.md`
+- Updated: `cleanup-validation-report.json`
+- Added: `cli-regression.test.mjs`
+- Added: `community-cli.mjs`
+- Added: `community-evaluation.mjs`
+- Added: `community-store.mjs`
+- Added: `community.mjs`
+- Added: `community.test.mjs`
+- Added: `compare-community.mjs`
+- Added: `data/community-schema-v1.json`
+- Added: `data/community-source-seed.json`
+- Updated: `data/rulesets/CHANGELOG.md`
+- Updated: `dist/optimization.js`
+- Updated: `evaluate.mjs`
+- Updated: `evaluation-report.json`
+- Updated: `evaluation.ts`
+- Updated: `optimization.ts`
+- Updated: `optimize.mjs`
+- Updated: `package-lock.json`
+- Updated: `package.json`
+- Added: `reports/community-comparison.json`
+- Added: `reports/community-coverage.json`
+- Added: `reports/community-validation.json`
+- Added: `reports/optimization-aggregate.json`
+- Added: `reports/phase5-regression.json`
+- Added: `reports/test-results.json`
+- Added: `validate-community.mjs`
 
-## Modified
-- `.gitignore`
-- `DEVELOPMENT-REPORT.md`
-- `INTEGRATE.md`
-- `README.md`
-- `coverage-report.json`
-- `coverage.mjs`
-- `evaluate.mjs`
-- `evaluation-report.json`
-- `package-lock.json`
-- `package.json`
-
-## Removed
-None.
+Removed: None

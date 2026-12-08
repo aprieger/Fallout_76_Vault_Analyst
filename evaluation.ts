@@ -13,7 +13,7 @@ import type {EvaluationRuleset} from './rules.js';
 import {validateRuleset} from './rules.js';
 import {recommend,type Recommendation} from './recommendations.js';
 export interface EvaluationKnowledge {catalog:Equipment[]; legendary:Legendary[]; sources:Source[]; metadata:CatalogMetadata; compatibility:CompatibilityKnowledge; archetypes:ArchetypeKnowledge; synergies:SynergyKnowledge; ratings:RatingKnowledge; assessments:AssessmentKnowledge}
-export interface EvaluationContext {evaluatedAt:string; gameVersion:string|null; importGameVersion:string|null}
+export interface EvaluationContext {evaluatedAt:string; gameVersion:string|null; importGameVersion:string|null; platform?:'PC'|'Xbox'|'PlayStation'}
 export interface UserPreferences {protectedItemIds:string[]; desiredItemIds:string[]; desiredSetFamilies:string[]; collectionGoalsKnown:boolean}
 export const defaultUserPreferences:UserPreferences={protectedItemIds:[],desiredItemIds:[],desiredSetFamilies:[],collectionGoalsKnown:false};
 export interface KnowledgeObservation {recordId:string; domain:'equipment'|'effect'; identity:VerificationStamp; mechanics:VerificationStamp; identityFreshness:string; mechanicsFreshness:string}

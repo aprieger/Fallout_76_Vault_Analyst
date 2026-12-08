@@ -5,7 +5,7 @@
   "effectsMatched": 541,
   "initial": {
     "schemaVersion": 1,
-    "applicationVersion": "0.4.0",
+    "applicationVersion": "0.5.0",
     "generatedAt": "2026-12-07T20:00:00.000Z",
     "snapshotId": "redacted",
     "catalogRevisions": [
@@ -13,6 +13,12 @@
     ],
     "rulesetVersions": [
       "0.3.0-provisional.1"
+    ],
+    "communityRevisions": [
+      "unpublished"
+    ],
+    "mechanicsRevisions": [
+      "0.3.0-mechanics.1"
     ],
     "gameVersions": [
       "1.7.28.12"
@@ -91,7 +97,7 @@
   },
   "afterWorkflow": {
     "schemaVersion": 1,
-    "applicationVersion": "0.4.0",
+    "applicationVersion": "0.5.0",
     "generatedAt": "2026-12-07T20:00:00.000Z",
     "snapshotId": "redacted",
     "catalogRevisions": [
@@ -99,6 +105,12 @@
     ],
     "rulesetVersions": [
       "0.3.0-provisional.1"
+    ],
+    "communityRevisions": [
+      "unpublished"
+    ],
+    "mechanicsRevisions": [
+      "0.3.0-mechanics.1"
     ],
     "gameVersions": [
       "1.7.28.12"
