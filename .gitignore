@@ -14,3 +14,7 @@ preferences.local.json
 *.private.md
 *.private.json.lock
 *.private.json.*.tmp
+.env
+.env.*
+*.private.json.*.tmp
+__pycache__/

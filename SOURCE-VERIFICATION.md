@@ -34,3 +34,7 @@ No whole third-party guide or tier list was scraped or copied into this release.
 ## Phase 5 source review
 
 Reviewed 2026-12-07: Bethesda Game Studios, *Fallout 76: World Pets Release Notes*, published 2026-12-01, https://fallout.bethesda.net/en-US/news/fallout-76-world-pets-release-notes . Official patch identifier 1.7.28.12 matches the baseline. `data/community-source-seed.json` records primary authority, publication/review dates, patch, methodology limitations, relevance, confidence for the source identity/version, and facts-and-links-only reuse (no redistribution license asserted). No independent gameplay testing or community rating source was established. No new mechanics, item compatibility, numeric assessments, ratings or trade transactions are claimed. Source acceptance is not acceptance of every possible mechanical inference.
+
+## Phase 6
+
+No canonical mechanics or evidence changes were made. Existing target version 1.7.28.12 is retained, not inferred from the import. Current-patch verification remains incomplete.

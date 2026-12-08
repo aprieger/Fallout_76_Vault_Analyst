@@ -37,3 +37,29 @@ Compared with main `24171dc1989cd36fbc34faf42baa816a808e9b1b`.
 - Added: `validate-community.mjs`
 
 Removed: None
+
+## Phase 6 changed and added files
+
+- `.gitignore`
+- `CHANGED-FILES.md`
+- `DEVELOPMENT-REPORT.md`
+- `INTEGRATE.md`
+- `PHASE6.md`
+- `README.md`
+- `SOURCE-VERIFICATION.md`
+- `dist/optimization.js`
+- `optimization.ts`
+- `package-lock.json`
+- `package.json`
+- `reports/phase6/cleanup.json`
+- `reports/phase6/community.json`
+- `reports/phase6/coverage.json`
+- `reports/phase6/evaluation.json`
+- `reports/phase6/optimization.json`
+- `web/app.js`
+- `web/browser-check.py`
+- `web/index.html`
+- `web/server.mjs`
+- `web/service.mjs`
+- `web/service.test.mjs`
+- `web/style.css`
