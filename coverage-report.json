@@ -143,7 +143,6 @@
     }
   },
   "notes": [
-    "Armor category includes unresolved armor-flag records; not a confirmed regular-armor total.",
     "Matches identify provisional catalog records, not verified current mechanics.",
     "Only aggregate data is emitted."
   ]

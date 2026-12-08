@@ -1,3 +1,47 @@
+# Phase 4 development report — v0.4.0
+
+Status: implemented and locally tested CLI/library workflow, pending user integration/acceptance. No Phase 5 work. No production gameplay actions or scrap candidates. Canonical catalog and ruleset unchanged.
+
+## Baseline and regression
+
+Inspected uploaded main ZIP (Phase 3 v0.3.0) and remote main tree via read-only GitHub access. Feature branches canonical-game-knowledge and gear-intelligence-evaluation were listed. GitHub branch creation for feature/inventory-optimization returned HTTP 403; nothing pushed, no PR or merge. Local ZIP is the deliverable. npm ci --offline failed because TypeScript 5.9.3 was not cached; global TypeScript 5.8.3 / Node 22.16.0 used. Original build, semantic validation and 64 tests passed. Updated build and 85 tests passed (21 new). Re-run with locked dependencies locally.
+
+| Metric | Phase 3 | Phase 4 |
+|---|---:|---:|
+| Import records | 1095 | 1095 |
+| Total quantities | 1679 | 1679 |
+| Equipment matched | 246/246 | 246/246 |
+| Effects matched | 541/541 | 541/541 |
+| Ambiguous matches | 0 | 0 |
+| Missing declared slots | 0 | 0 |
+| Automated REVIEW | 245 | 245 |
+| Automated PROTECTED | 1 | 1 |
+| Automated KEEP/TRADE/SCRAP | 0/0/0 | 0/0/0 |
+| Numeric scores (two profiles) | 0 | 0 |
+| Unknown scores (two profiles) | 1722 | 1722 |
+| Unknown compatibility checks | 541 | 541 |
+
+See coverage-report.json, evaluation-report.json and cleanup-validation-report.json. All are aggregate only. The cleanup validation script exercised four items in a general-review checklist: one simulated user-completed, one reviewed, one blocked after user protection, one skipped. Three were marked reviewed in user state; one temporary KEEP override and one additional protection yielded effective KEEP 1, REVIEW 243, PROTECTED 2. Automated counts remained unchanged. Local state round trip and original export checksum checks passed. The test did not modify the inventory or perform an in-game action. Temporary state was deleted. Synthetic policy tests demonstrate the isolated eligible scrap lifecycle and rejection after protection/evidence changes; this harness is not a production feature.
+
+## Work package assessment
+
+A: baseline and remote inspection completed; branch write blocked. B/C/D: typed queue references, filters/sorts, independent user controls, notes/history and bulk partial-success/preview. E: real review lifecycle plus isolated synthetic scrap harness. F: aggregate JSON/Markdown and explicitly detailed outputs; no CSV. G: snapshot hash + row index, conservative candidate-only comparison; no automatic cross-snapshot transfer. H: local JSON schema validation, lock, atomic replace, CLI; no UI. I: conditional armor warning, explicit user patch attribution, exporter version distinction, unknown-compatibility reasons and evidence exclusions. Exporter-supplied game patch field is not part of the supported 3.02 schema. J: 21 added tests, baseline 64 retained. K: representative inventory regression passed.
+
+## Decisions and limitations
+
+- Bulk operations use deterministic partial success, duplicate IDs deduplicated; per-item statuses available in explicit detailed results. Invalid action rejects entire request before mutation.
+- State scoped to exact export bytes, not assumed owned-instance identity. Identical byte reimports are idempotent; changed export needs separate state file. Historical state is kept locally, no snapshot database or automatic migration.
+- Trade hold, favorite, collection and protection all act as preservation controls. Overrides allowed KEEP, TRADE, REVIEW only; protected rows cannot receive non-null overrides. Existing overrides can remain stored but masked by protection. Disposal intent is only a flag, never an eligibility signal.
+- Review checklist completion is a user-reported organizational milestone, not proof of disposal or independent verification. Production scrap checklist creation and overrides are rejected. Synthetic harness is isolated, in-memory, not persisted and not exposed by CLI.
+- Checklist evaluation fingerprint omits wall-clock evaluation timestamp itself but includes evaluation evidence, versions, context, item and controls. Changed evidence blocks; same revision can be explicitly revalidated. Revision changes require a new checklist. Read-only reports display current revalidation status but do not write it; mutating commands persist it. No automatic stale detection without reopening an export. No time-based certainty beyond Phase 3 knowledge freshness.
+- State validation checks schema/shape and scoped IDs; local JSON is not authenticated or tamper-proof. Lock serializes writers; after process crash stale locks may need manual removal after confirming no writer. Atomic rename tested here on Linux, not on Windows. A private file can be deleted manually; no account/authorization system. State stores sensitive evidence signatures and history, not encrypted. Back up privately.
+- Detailed exports require opt-in; default report redacts snapshot hash, names and IDs. Aggregate counts may still reveal broad inventory characteristics. Weight values are imported per-unit values times quantities, not guaranteed freed weight; unknown values excluded from subtotal and counted separately. No CSV, so no CSV formula injection surface added.
+- Current patch mechanics, community rating calibration, approved assessments and import game patch remain unverified. All real dimensions unknown. No knowledge facts fabricated. No real scrap eligibility enabled.
+- Browser/desktop UI, authentication, account data management, full import history, confirmed snapshots, CSV import/export, persistent evaluation history database, reliable owned-instance reconciliation, search/pagination/accessibility and original MVP requirements remain outstanding. Phase 4 final acceptance requires local user validation with locked dependencies and review of workflow fit. No claim that every original spec requirement is complete.
+
+See PHASE4.md, INTEGRATE.md, CHANGED-FILES.md and historical Phase 3 report below.
+
+---
 # Phase 3 development report — v0.3.0
 
 **Status:** implemented and locally tested provisional framework; not production-ready gear ratings, not a complete Phase 3 data-verification sign-off. No Phase 4 work. Target catalog `0.3.0-seed.1`, mechanics `0.3.0-mechanics.1`, ruleset `0.3.0-provisional.1`.
