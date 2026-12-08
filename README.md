@@ -1,6 +1,6 @@
-# Vault Analyst v0.3.0 — Phase 3 gear intelligence (provisional)
+# Vault Analyst v0.4.0 — Phase 4 inventory optimization (provisional)
 
-A local TypeScript library and CLI for importing Fallout 76 Invent-O-Matic-Extractor 3.02 JSON exports, matching equipment and effects, and producing deterministic, explainable evaluations. **Read-only, advisory, no game process interaction.** Phase 4 is not included. No real inventory scrap candidates can be produced by the production evaluator.
+A local TypeScript library and CLI for importing Fallout 76 Invent-O-Matic-Extractor 3.02 JSON exports, matching equipment and effects, and producing deterministic, explainable evaluations. **Read-only, advisory, no game process interaction.** Phase 4 adds a local, advisory cleanup workflow. No real inventory scrap candidates can be produced by the production evaluator.
 
 ## Getting started
 
@@ -58,7 +58,7 @@ if (item) {
 
 Use a unique stable profile ID per profile. `characterId: null` means all characters; a non-null `characterId` is the exact normalized character identifier in this local import. Profile IDs, protected import-scoped item IDs, and desired **canonical** item IDs are distinct. `collectionGoalsKnown: true` means the supplied desired item/family lists are complete for the stated collection objective, not that the game has no other collectible items.
 
-For the CLI, `--profiles /private/profiles.json` takes an array of full `BuildProfile` records; alternatively repeat `--archetype ID`. `--preferences /private/preferences.json` accepts `{protectedItemIds: [], desiredItemIds: [], desiredSetFamilies: [], collectionGoalsKnown: false}`. For protected per-row IDs use the same import ID as the caller. The aggregate CLI uses `evaluation-` followed by the SHA-256 of the input bytes, and the normalized row ID appends its row index. This prevents a protection ID from silently carrying over to a changed export; the checksum and row IDs are never emitted by aggregate diagnostics. In the library, choose a unique import ID and never reuse it after an export changes. Persisted identity reconciliation is not part of this release.
+For the CLI, `--profiles /private/profiles.json` takes an array of full `BuildProfile` records; alternatively repeat `--archetype ID`. `--preferences /private/preferences.json` accepts `{protectedItemIds: [], desiredItemIds: [], desiredSetFamilies: [], collectionGoalsKnown: false}`. For protected per-row IDs use the same import ID as the caller. The aggregate CLI uses `evaluation-` followed by the SHA-256 of the input bytes, and the normalized row ID appends its row index. This prevents a protection ID from silently carrying over to a changed export; the checksum and row IDs are never emitted by aggregate diagnostics. In the library, choose a unique import ID and never reuse it after an export changes. Phase 4 stores snapshot-scoped decisions; cross-snapshot reconciliation only proposes manual review candidates.
 
 Available archetype IDs: `general-purpose`, `full-health-ranged`, `low-health-ranged`, `vats-critical`, `heavy-gunner`, `power-armor`, `melee`, `stealth`, `commando`, `rifleman`, `shotgun`.
 
@@ -73,3 +73,14 @@ Build fit is a limited equal-weight explicit category/tag/requested-effect prefe
 Production `recommend()` and `evaluateItem()` never emit `SCRAP_CANDIDATE`. The separately named `evaluateSyntheticPolicy()` exists only to test all-low fixture policy and requires a synthetic ruleset. Never use it with real items. There is no action execution, game memory access or mod-learning guarantee.
 
 See `DEVELOPMENT-REPORT.md`, `SOURCE-VERIFICATION.md`, `INTEGRATE.md` and `data/rulesets/CHANGELOG.md` for results, decisions, remaining work and the manual GitHub workflow.
+
+## Phase 4: local optimization
+
+Run `npm run optimize -- <export.ini> <state.private.json> <command> [request.private.json]`. Use a separate state file for each distinct export; create its parent directory first. State files, detailed requests and exports are private and must not be committed. A report is aggregate by default. Set `detailed: true` only when you intend to see or export private item details. See [PHASE4.md](PHASE4.md) for the complete request schema, examples, policy, lifecycle, persistence, reporting, versioning and limitations.
+
+```bash
+npm run optimize -- /path/to/itemsmod.ini /path/to/workflow.private.json report
+node validate-optimization.mjs /path/to/itemsmod.ini
+```
+
+Validation above is tailored to the representative 1,095-record export. It never modifies it and prints only aggregate results. The existing evaluator continues to produce no real scrap candidates. General-review checklist confirmations are organizational only, never disposal eligibility. See the Phase 4 development report and integration instructions.

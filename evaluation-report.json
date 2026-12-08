@@ -4,6 +4,9 @@
     "gameVersion": "1.7.28.12",
     "importGameVersion": null
   },
+  "exporterVersion": "3.02",
+  "exporterGameVersion": null,
+  "importGameVersionAttribution": "unknown",
   "rulesetVersion": "0.3.0-provisional.1",
   "catalogRevision": "0.3.0-seed.1",
   "inventoryRecords": 1095,
@@ -39,6 +42,26 @@
   "declaredMissingEffectSlots": 0,
   "compatibility": {
     "unknown": 541
+  },
+  "unknownCompatibilityReasons": {
+    "Category/slot match alone does not establish current item-specific compatibility.": 529,
+    "Named item or special restriction requires explicit item-specific eligibility.": 12
+  },
+  "incompleteEvidenceReasons": {
+    "Additional inventory risk": 19,
+    "Collectible value unknown or low confidence": 246,
+    "Collection goals incomplete": 246,
+    "Compatibility unresolved or incompatible": 230,
+    "Confidence below minimum": 246,
+    "Current complete mechanics/identity not verified": 246,
+    "Explicit or hard protection": 1,
+    "Manual review required": 246,
+    "Named or unique item": 5,
+    "One or more dimension scores unknown": 246,
+    "Real-inventory scrap recommendations disabled": 246,
+    "Scrap eligibility not established": 2,
+    "Special mechanics or restrictions unresolved": 246,
+    "Trade value unknown or low confidence": 246
   },
   "compatibilityConflicts": 0,
   "requiresReview": 245,

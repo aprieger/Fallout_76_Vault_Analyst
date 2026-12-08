@@ -10,3 +10,7 @@ private/
 profiles.local.json
 preferences.local.json
 *.ini
+*.zip
+*.private.md
+*.private.json.lock
+*.private.json.*.tmp
