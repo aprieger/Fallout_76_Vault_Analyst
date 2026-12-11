@@ -2,6 +2,12 @@
 
 A local TypeScript library and CLI for importing Fallout 76 Invent-O-Matic-Extractor 3.02 JSON exports, matching equipment and effects, and producing deterministic, explainable evaluations. **Read-only, advisory, no game process interaction.** Phase 4 adds a local, advisory cleanup workflow. No real inventory scrap candidates can be produced by the production evaluator.
 
+## Phase 7.1 foundation (development snapshot)
+
+See [PHASE7.1.md](PHASE7.1.md) for the implementation and acceptance report, and [PHASE7.0.1.md](PHASE7.0.1.md) for the technical specification. Phase 7.1 adds optional unrated V2 intelligence, structured configuration observations, synthetic-tested scoring/mechanical infrastructure and pure versioned-run contracts. Existing Phase 6 application, CLI, protections and legacy recommendation policy are retained. No production mechanical ratings, SELL, SCRIP or scrap candidates are activated.
+
+Run `npm run build`, `npm test`, or `npm run test:foundation` after installing locked dependencies. Data JSON files are pinned by `data/knowledge-release.json`; intentional future data updates must update the reviewed manifest. No automatic state migration is performed.
+
 ## Getting started
 
 Node.js 22 LTS is recommended. No runtime dependencies. TypeScript is a development dependency locked to 5.9.3.

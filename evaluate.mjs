@@ -1,3 +1,4 @@
+import {evaluateItems} from './dist/snapshot-evaluation.js';
 import {readFileSync,statSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {catalog,legendary,sources,metadata} from './dist/catalog.js';
@@ -19,7 +20,7 @@ function main(){
  const context={evaluatedAt:opts.asOf,gameVersion:opts.gameVersion,importGameVersion:opts.importGameVersion,...(opts.platform===undefined?{}:{platform:opts.platform})};const engine=evaluatorForStore(opts.communityStore,context);
  const bytes=readFileSync(file);const importId='evaluation-'+createHash('sha256').update(bytes).digest('hex');const inventory=parseInventory(bytes.toString('utf8'),engine.knowledge.catalog,importId,engine.knowledge.legendary);const equipment=inventory.items.filter(i=>[4,8].includes(i.stats.filterFlag)||i.category==='protective_apparel');
  const tally=values=>{const m=new Map();for(const v of values)m.set(v,(m.get(v)??0)+1);return Object.fromEntries([...m.entries()].sort((a,b)=>String(a[0])<String(b[0])?-1:1));};
- const evaluated=equipment.map(item=>engine.evaluateItem(item,profiles,prefs,context));
+ const evaluated=evaluateItems(equipment,profiles,prefs,context,engine);
  const recs=['KEEP','TRADE','REVIEW','SCRAP_CANDIDATE','PROTECTED'];const byRecommendation=Object.fromEntries(recs.map(r=>[r,evaluated.filter(x=>x.recommendation===r).length]));
  const scores=evaluated.flatMap(e=>[e.combat,e.trade,e.collectibility,e.utility,e.setContribution,...Object.values(e.buildCompatibility)]);
  const compat=evaluated.flatMap(e=>e.compatibility);const effects=evaluated.flatMap(e=>e.effectObservations);

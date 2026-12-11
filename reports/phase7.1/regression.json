@@ -1,0 +1,39 @@
+{
+  "baselineCommit": "d53db284b8bacee0ccbefae2f86f46ff3a6a457a",
+  "runtime": {
+    "os": "Linux",
+    "node": "22.16.0",
+    "npm": "10.9.2",
+    "typescript": "5.8.3",
+    "lockedTypeScript": "5.9.3",
+    "lockedInstall": "blocked: ENOTCACHED"
+  },
+  "baseline": {
+    "build": "passed",
+    "tests": 147,
+    "passed": 147,
+    "failed": 0
+  },
+  "updated": {
+    "build": "passed",
+    "tests": 177,
+    "passed": 177,
+    "failed": 0,
+    "newSyntheticTests": 30
+  },
+  "privateAggregateComparison": {
+    "asOf": "2026-12-11T00:00:00Z",
+    "byteForByteIdentical": true,
+    "inventoryRecords": 1095,
+    "evaluatedEquipment": 246,
+    "effectOccurrences": 541,
+    "unresolvedEffects": 0,
+    "review": 245,
+    "protected": 1,
+    "scrapCandidates": 0
+  },
+  "windows": "not run",
+  "browser": "not run",
+  "productionRatingsAdded": 0,
+  "githubWrite": "blocked: HTTP 403"
+}

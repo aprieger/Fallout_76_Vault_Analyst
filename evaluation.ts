@@ -1,3 +1,6 @@
+import {resolveConfiguration} from './configuration.js';
+import type {Configuration,IntelligenceV2} from './intelligence-types.js';
+import {foundationIntelligence} from './intelligence.js';
 import type {Item} from './importer.js';
 import type {Equipment,Legendary,Source,CatalogMetadata,VerificationStamp} from './knowledge.js';
 import {validateKnowledge,validateMetadata,freshness,isTimestamp,uniqueStrings,isObject,unitNumber,normalize,nonempty} from './knowledge.js';
@@ -18,6 +21,8 @@ export interface UserPreferences {protectedItemIds:string[]; desiredItemIds:stri
 export const defaultUserPreferences:UserPreferences={protectedItemIds:[],desiredItemIds:[],desiredSetFamilies:[],collectionGoalsKnown:false};
 export interface KnowledgeObservation {recordId:string; domain:'equipment'|'effect'; identity:VerificationStamp; mechanics:VerificationStamp; identityFreshness:string; mechanicsFreshness:string}
 export interface ItemEvaluation {
+ intelligence?:IntelligenceV2;
+ resolvedConfiguration?:Configuration;
  itemId:string; rulesetVersion:string; catalogRevision:string; mechanicsRevision:string; versions:Record<string,string>; evaluatedAt:string; context:EvaluationContext;
  combat:DimensionScore; buildCompatibility:Record<string,DimensionScore>; trade:DimensionScore; collectibility:DimensionScore; utility:DimensionScore; setContribution:DimensionScore;
  recommendation:Recommendation; recommendationReasons:string[]; recommendationRuleId:string; warnings:string[]; confidence:number; scrapBlockers:string[];
@@ -89,6 +94,8 @@ export function createEvaluationEngine(knowledge:EvaluationKnowledge,rules:Evalu
   const safety={protectionReasons:protection,identityResolved,effectsResolved,compatibilityResolved,currentKnowledge,flagsKnown,namedOrUnique,specialMechanicsResolved,desiredCollection,collectionGoalsKnown:prefs.collectionGoalsKnown,scrapAllowed:flag('scrapAllowed')===true,tradable:flag('isTradable')===true,otherRisk,confidence,reviewReasons:review};
   const policy=recommend({safety,combat,trade,collectibility,utility,setContribution,builds:Object.values(buildCompatibility)},r);
   warnings.push('Advisory only. Real-inventory scrap recommendations disabled. Scrapping does not guarantee mod learning or rewards.');
-  return structuredClone({itemId:item.id,rulesetVersion:r.version,catalogRevision:r.catalogRevision,mechanicsRevision:r.mechanicsRevision,versions,evaluatedAt:context.evaluatedAt,context,combat,buildCompatibility,trade,collectibility,utility,setContribution,recommendation:policy.recommendation,recommendationReasons:policy.reasons,recommendationRuleId:policy.ruleId,warnings:[...new Set(warnings)],confidence,scrapBlockers:policy.scrapBlockers,sourceEvidence:k.sources.filter(s=>evidence.has(s.id)).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0),knowledgeObservations:observations,compatibility:compatible,equipmentObservation:equipment?{id:equipment.id,name:equipment.name,category:equipment.category,tags:equipment.tags,family:equipment.family,slot:equipment.slot,unique:equipment.unique,restrictions:equipment.restrictions,specialMechanics:equipment.specialMechanics,setBonus:equipment.setBonus}:null,equipmentMatch:{status:item.match?.status??'unmatched',canonicalId:equipment?.id??null,confidence:matchConfidence(item.match),method:item.match?.method??null,candidates:item.match?.candidates??[]},effectObservations,buildObservations,communityRatings,assessmentIssues,profileSnapshots:active,preferenceSnapshot:prefs,reviewReasons:[...new Set(review)],protectionReasons:protection});
+  const legacy:ItemEvaluation={itemId:item.id,rulesetVersion:r.version,catalogRevision:r.catalogRevision,mechanicsRevision:r.mechanicsRevision,versions,evaluatedAt:context.evaluatedAt,context,combat,buildCompatibility,trade,collectibility,utility,setContribution,recommendation:policy.recommendation,recommendationReasons:policy.reasons,recommendationRuleId:policy.ruleId,warnings:[...new Set(warnings)],confidence,scrapBlockers:policy.scrapBlockers,sourceEvidence:k.sources.filter(s=>evidence.has(s.id)).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0),knowledgeObservations:observations,compatibility:compatible,equipmentObservation:equipment?{id:equipment.id,name:equipment.name,category:equipment.category,tags:equipment.tags,family:equipment.family,slot:equipment.slot,unique:equipment.unique,restrictions:equipment.restrictions,specialMechanics:equipment.specialMechanics,setBonus:equipment.setBonus}:null,equipmentMatch:{status:item.match?.status??'unmatched',canonicalId:equipment?.id??null,confidence:matchConfidence(item.match),method:item.match?.method??null,candidates:item.match?.candidates??[]},effectObservations,buildObservations,communityRatings,assessmentIssues,profileSnapshots:active,preferenceSnapshot:prefs,reviewReasons:[...new Set(review)],protectionReasons:protection};
+  const resolvedConfiguration=resolveConfiguration(item);
+  return structuredClone({...legacy,resolvedConfiguration,intelligence:foundationIntelligence(item,legacy,resolvedConfiguration)});
  }};
 }

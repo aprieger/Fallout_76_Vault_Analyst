@@ -1,0 +1,17 @@
+/** Phase 7.1 contracts. No production game facts are implied. */
+export type Status='verified'|'partial'|'provisional'|'conflicting'|'stale'|'unknown'|'not_applicable';
+export type ConfidenceBand='high'|'moderate'|'low'|'unknown';
+export type Grade='S'|'A'|'B'|'C'|'D';
+export const units=['damage','resistance','seconds','attacks_per_second','ap','count','pct_points','ratio','weight','distance','special_points'] as const;
+export type Unit=typeof units[number];
+export interface Claim<T>{id:string;subjectId:string;property:string;value:T;unit:Unit|null;scopeId:string;gameVersion:string;verifiedAt:string|null;status:Status;sourceIds:string[];lineageIds:string[];methodologyId:string;rationale:string;reviewStatus:'pending'|'approved'|'rejected';dependencyIds:string[]}
+export interface ObservedStat{key:string;value:number|null;unit:Unit;origin:'canonical_base'|'installed_mod'|'export_display'|'derived';adjustmentState:'unmodified'|'modified'|'character_adjusted'|'unknown';evidenceIds:string[];rawCardIndex:number|null}
+export interface Configuration{itemId:string;equipmentId:string|null;level:number|null;variantId:string|null;fireMode:'automatic'|'semi-automatic'|'other'|null;installedModIds:string[]|null;effects:{slot:1|2|3|4;effectId:string|null}[];intrinsicMechanicIds:string[]|null;stats:ObservedStat[];unresolved:string[];fingerprint:string|null}
+export interface ScoreRange{minimum:number;maximum:number}
+export interface GradeAssessment{grade:Grade|null;score:number|null;scoreRange:ScoreRange|null;status:Status;confidenceBand:ConfidenceBand;coverage:number|null;contextId:string;methodologyId:string;evidenceIds:string[];sourceIds:string[];ruleIds:string[];reasons:string[];assumptions:string[];missingKnowledge:string[]}
+export interface ValueAssessment{level:'very_high'|'high'|'moderate'|'low'|'unknown'|'not_applicable';status:Status;confidenceBand:ConfidenceBand;contextId:string;evidenceIds:string[];sourceIds:string[];ruleIds:string[];reasons:string[];blockers:string[]}
+export interface ActionFinding{action:'KEEP'|'TRADE'|'SELL'|'SCRIP'|'SCRAP_CANDIDATE';status:'eligible'|'blocked'|'unknown'|'shadow';reasonCodes:string[];evidenceIds:string[]}
+export interface SetFinding{family:string;requiredSlotIds:string[];ownedSlotIds:string[];missingSlotIds:string[];candidateItemIds:string[];marginalContribution:'essential'|'useful'|'redundant'|'unknown';assumptions:string[];evidenceIds:string[]}
+export interface ComparisonFinding{contextId:string;groupId:string;relation:'best_owned'|'alternative'|'outperformed'|'unknown';comparatorIds:string[];advantages:string[];tradeoffs:string[];evidenceIds:string[]}
+export interface UpgradeFinding{replacementEffectIds:string[];replacementModIds:string[];legalEligibility:boolean|null;current:GradeAssessment;projected:GradeAssessment;resources:Record<string,number>|null;tradeRestrictionChange:string|null;reasons:string[]}
+export interface IntelligenceV2{schemaVersion:2;basePotential:GradeAssessment;configuration:GradeAssessment;builds:Record<string,GradeAssessment>;scenarios:Record<string,GradeAssessment>;effectContributions:{slot:number;effectId:string|null;contextId:string;marginalScoreRange:ScoreRange|null;fit:GradeAssessment;synergyIds:string[]}[];trade:ValueAssessment;collectibility:ValueAssessment;utility:GradeAssessment;crafting:ValueAssessment;setContribution:SetFinding|null;comparison:ComparisonFinding|null;upgrades:UpgradeFinding[];actionEligibility:ActionFinding[]}

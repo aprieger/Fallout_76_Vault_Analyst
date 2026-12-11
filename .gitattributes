@@ -1,0 +1,2 @@
+# Knowledge release hashes pin exact LF JSON bytes across Windows/Linux checkouts.
+data/**/*.json text eol=lf

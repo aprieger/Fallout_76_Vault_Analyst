@@ -5,14 +5,15 @@
   "type": "module",
   "scripts": {
     "build": "node generate-data.mjs && tsc && node validate-data.mjs",
-    "test": "node --test test.mjs knowledge.test.mjs evaluation.test.mjs optimization.test.mjs community.test.mjs cli-regression.test.mjs web/service.test.mjs",
+    "test": "node --test test.mjs knowledge.test.mjs evaluation.test.mjs optimization.test.mjs community.test.mjs cli-regression.test.mjs web/service.test.mjs phase7-foundation.test.mjs",
     "import": "node cli.mjs",
     "coverage": "node coverage.mjs",
     "evaluate": "node evaluate.mjs",
     "optimize": "node optimize.mjs",
     "community": "node community-cli.mjs",
     "start": "node web/server.mjs",
-    "dev": "node --watch web/server.mjs"
+    "dev": "node --watch web/server.mjs",
+    "test:foundation": "node --test phase7-foundation.test.mjs"
   },
   "devDependencies": {
     "typescript": "^5.8.3"

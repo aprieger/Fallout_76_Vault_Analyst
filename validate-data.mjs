@@ -1,3 +1,5 @@
+import {loadRelease} from './release-manifest.mjs';
+loadRelease();
 import {catalog,legendary,sources,metadata} from './dist/catalog.js';
 import {compatibility,archetypes,synergies,ratings,assessments,ruleset} from './dist/gear-data.js';
 import {validateEvaluationKnowledge} from './dist/evaluation.js';

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vault Analyst Phase 7.1 disabled production methodology",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "revision", "status", "productionScoringEnabled", "productionScrapEnabled", "sellMode", "scripMode", "gradeThresholds", "benchmarks", "scenarios", "mechanics"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "revision": {"const": "7.1-foundation.1"},
+    "status": {"const": "provisional"},
+    "productionScoringEnabled": {"const": false},
+    "productionScrapEnabled": {"const": false},
+    "sellMode": {"const": "shadow"},
+    "scripMode": {"const": "shadow"},
+    "gradeThresholds": {"const": {"S":90,"A":75,"B":60,"C":40,"D":0}},
+    "benchmarks": {"type": "array", "maxItems": 0},
+    "scenarios": {"type": "array", "maxItems": 0},
+    "mechanics": {"type": "array", "maxItems": 0}
+  }
+}

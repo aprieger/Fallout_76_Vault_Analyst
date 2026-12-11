@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "revision": "7.1-foundation.1",
+  "ruleset": "rulesets/0.3.0-provisional.1",
+  "hashes": {
+    "equipment": "a38e8682ce9907e75f4374e5be285847284331575c8b1abb39109ac6b4e9375b",
+    "effects": "a6b2f0d298256331acc469eccb0aad1bc750528dbccc09e51ec16fefcf965155",
+    "sources": "5781d06be0266a5af87c2ff01c40f25ec79b1c406a66881db4f5b88683bfd743",
+    "metadata": "d7df88ef5b61bbf8b8de28de76523870b2866763c40ea13fdef014455b4e238c",
+    "compatibility": "83d9055d832436aae7fc8d6dc8faef4197e81cce32d6b4246b66f15fa591249f",
+    "build-archetypes": "2ba64edf9d5a6d7b34dd24918cf72255dcbef182d21f148cb54b21f2927bfee5",
+    "synergies": "9138a04f1ee5978bed044603807950a8935b0e3e48e741b08f7e446122103166",
+    "community-ratings": "3cb7ebcd72ca5ecd5d00ae5eae41d8556db79a385afe2f0dd3ec703bef9d78e6",
+    "assessments": "5a67a2a6c187468c8505bc69c5c4a6393a6a164124ecdc680c644106e6d17f9d",
+    "foundation-methodology": "3e50cc385311422cc439d9a2f508c76306e08bf7105e1df246b8627259033e60",
+    "rulesets/0.3.0-provisional.1": "25d741563a98dc056e28d21d317960a2f65e18226281d963711ea5ed48c8e790"
+  }
+}

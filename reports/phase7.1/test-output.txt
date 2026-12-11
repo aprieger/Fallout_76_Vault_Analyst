@@ -1,0 +1,1076 @@
+
+> vault-analyst-ingestion@0.6.0 test
+> node --test test.mjs knowledge.test.mjs evaluation.test.mjs optimization.test.mjs community.test.mjs cli-regression.test.mjs web/service.test.mjs phase7-foundation.test.mjs
+
+TAP version 13
+# Subtest: optimization CLI direct subprocess with absolute path and spaces emits JSON
+ok 1 - optimization CLI direct subprocess with absolute path and spaces emits JSON
+  ---
+  duration_ms: 102.518543
+  type: 'test'
+  ...
+# Subtest: optimization CLI relative entry point and new file report
+ok 2 - optimization CLI relative entry point and new file report
+  ---
+  duration_ms: 160.2957
+  type: 'test'
+  ...
+# Subtest: optimization CLI invalid arguments return nonzero and no accidental output
+ok 3 - optimization CLI invalid arguments return nonzero and no accidental output
+  ---
+  duration_ms: 140.273563
+  type: 'test'
+  ...
+# Subtest: importing optimization and community CLI modules is inert
+ok 4 - importing optimization and community CLI modules is inert
+  ---
+  duration_ms: 131.352237
+  type: 'test'
+  ...
+# Subtest: community CLI help, source seed, paths containing spaces and invalid command
+ok 5 - community CLI help, source seed, paths containing spaces and invalid command
+  ---
+  duration_ms: 261.759594
+  type: 'test'
+  ...
+# Subtest: evaluation CLI opt-in empty knowledge and compare output preserve privacy
+ok 6 - evaluation CLI opt-in empty knowledge and compare output preserve privacy
+  ---
+  duration_ms: 277.370394
+  type: 'test'
+  ...
+# Subtest: source registry preserves reviewed metadata and distinct lifecycle
+ok 7 - source registry preserves reviewed metadata and distinct lifecycle
+  ---
+  duration_ms: 4.221482
+  type: 'test'
+  ...
+# Subtest: source rejects malformed publication dates and unlicensed reuse
+ok 8 - source rejects malformed publication dates and unlicensed reuse
+  ---
+  duration_ms: 0.786943
+  type: 'test'
+  ...
+# Subtest: source rejects credentials, non-HTTPS links and query parameters
+ok 9 - source rejects credentials, non-HTTPS links and query parameters
+  ---
+  duration_ms: 0.27947
+  type: 'test'
+  ...
+# Subtest: duplicate source ID cannot overwrite the original
+ok 10 - duplicate source ID cannot overwrite the original
+  ---
+  duration_ms: 0.761124
+  type: 'test'
+  ...
+# Subtest: submission creation retains original rationale and metadata
+ok 11 - submission creation retains original rationale and metadata
+  ---
+  duration_ms: 1.287494
+  type: 'test'
+  ...
+# Subtest: invalid and unknown canonical references rejected
+ok 12 - invalid and unknown canonical references rejected
+  ---
+  duration_ms: 1.373503
+  type: 'test'
+  ...
+# Subtest: canonical armor ID containing spaces is accepted without mixing categories
+ok 13 - canonical armor ID containing spaces is accepted without mixing categories
+  ---
+  duration_ms: 0.868785
+  type: 'test'
+  ...
+# Subtest: effect category, star, archetype, subtype and config validation
+ok 14 - effect category, star, archetype, subtype and config validation
+  ---
+  duration_ms: 1.895708
+  type: 'test'
+  ...
+# Subtest: duplicate submission content cannot be counted twice under new ID
+ok 15 - duplicate submission content cannot be counted twice under new ID
+  ---
+  duration_ms: 0.949917
+  type: 'test'
+  ...
+# Subtest: private fields and unsafe nested payloads are rejected
+ok 16 - private fields and unsafe nested payloads are rejected
+  ---
+  duration_ms: 0.899331
+  type: 'test'
+  ...
+# Subtest: structured compatibility and assessment proposals require explicit scope and method
+ok 17 - structured compatibility and assessment proposals require explicit scope and method
+  ---
+  duration_ms: 1.07176
+  type: 'test'
+  ...
+# Subtest: invalid moderation transitions and self-approval fail
+ok 18 - invalid moderation transitions and self-approval fail
+  ---
+  duration_ms: 0.96522
+  type: 'test'
+  ...
+# Subtest: pending source cannot support approval
+ok 19 - pending source cannot support approval
+  ---
+  duration_ms: 0.687834
+  type: 'test'
+  ...
+# Subtest: approval alone does not publish
+ok 20 - approval alone does not publish
+  ---
+  duration_ms: 26.407419
+  type: 'test'
+  ...
+# Subtest: rejected and withdrawn records cannot publish
+ok 21 - rejected and withdrawn records cannot publish
+  ---
+  duration_ms: 26.097984
+  type: 'test'
+  ...
+# Subtest: changes requested followed by new reviewed revision preserves history
+ok 22 - changes requested followed by new reviewed revision preserves history
+  ---
+  duration_ms: 1.723579
+  type: 'test'
+  ...
+# Subtest: stale preview digest cannot publish changed content
+ok 23 - stale preview digest cannot publish changed content
+  ---
+  duration_ms: 15.604661
+  type: 'test'
+  ...
+# Subtest: two independent unanimous approved ratings yield qualitative tier only
+ok 24 - two independent unanimous approved ratings yield qualitative tier only
+  ---
+  duration_ms: 44.236522
+  type: 'test'
+  ...
+# Subtest: one rating is insufficient even if its confidence is high
+ok 25 - one rating is insufficient even if its confidence is high
+  ---
+  duration_ms: 40.426018
+  type: 'test'
+  ...
+# Subtest: scope and build context isolation
+ok 26 - scope and build context isolation
+  ---
+  duration_ms: 25.358994
+  type: 'test'
+  ...
+# Subtest: conflicting tiers and methodologies remain visible, no numeric score
+ok 27 - conflicting tiers and methodologies remain visible, no numeric score
+  ---
+  duration_ms: 81.838317
+  type: 'test'
+  ...
+# Subtest: duplicate or derivative sources are not independent samples
+ok 28 - duplicate or derivative sources are not independent samples
+  ---
+  duration_ms: 14.371689
+  type: 'test'
+  ...
+# Subtest: same public source URL cannot be relabelled as independent
+ok 29 - same public source URL cannot be relabelled as independent
+  ---
+  duration_ms: 16.70244
+  type: 'test'
+  ...
+# Subtest: source freshness, source revocation, and submission dispute remove eligibility
+ok 30 - source freshness, source revocation, and submission dispute remove eligibility
+  ---
+  duration_ms: 36.334371
+  type: 'test'
+  ...
+# Subtest: superseded and revoked knowledge cannot be resurrected by restoring revision
+ok 31 - superseded and revoked knowledge cannot be resurrected by restoring revision
+  ---
+  duration_ms: 58.797205
+  type: 'test'
+  ...
+# Subtest: historical date replay retains original approved context
+ok 32 - historical date replay retains original approved context
+  ---
+  duration_ms: 37.933674
+  type: 'test'
+  ...
+# Subtest: patch marks scoped approved sources and submissions stale
+ok 33 - patch marks scoped approved sources and submissions stale
+  ---
+  duration_ms: 25.539575
+  type: 'test'
+  ...
+# Subtest: trade summaries isolate PC, Xbox and observation kinds
+ok 34 - trade summaries isolate PC, Xbox and observation kinds
+  ---
+  duration_ms: 22.354441
+  type: 'test'
+  ...
+# Subtest: trade rejects real-money medium and invalid configuration
+ok 35 - trade rejects real-money medium and invalid configuration
+  ---
+  duration_ms: 0.454643
+  type: 'test'
+  ...
+# Subtest: trade observation date interval excludes observations outside scope
+ok 36 - trade observation date interval excludes observations outside scope
+  ---
+  duration_ms: 16.117882
+  type: 'test'
+  ...
+# Subtest: shared profile strips private fields and does not copy local profile name
+ok 37 - shared profile strips private fields and does not copy local profile name
+  ---
+  duration_ms: 0.429836
+  type: 'test'
+  ...
+# Subtest: invalid shared build archetype, effect and extra field rejected
+ok 38 - invalid shared build archetype, effect and extra field rejected
+  ---
+  duration_ms: 0.575675
+  type: 'test'
+  ...
+# Subtest: adopt is inactive by default, explicit activation and no overwrite
+ok 39 - adopt is inactive by default, explicit activation and no overwrite
+  ---
+  duration_ms: 0.670438
+  type: 'test'
+  ...
+# Subtest: build export/import envelope validates patch and imports as pending
+ok 40 - build export/import envelope validates patch and imports as pending
+  ---
+  duration_ms: 1.19776
+  type: 'test'
+  ...
+# Subtest: approved build browse via publication, then dispute makes it unavailable
+ok 41 - approved build browse via publication, then dispute makes it unavailable
+  ---
+  duration_ms: 44.675271
+  type: 'test'
+  ...
+# Subtest: alias preview detects existing collision and blocks publication
+ok 42 - alias preview detects existing collision and blocks publication
+  ---
+  duration_ms: 24.369087
+  type: 'test'
+  ...
+# Subtest: alias preview detects prefix shadowing against another item
+ok 43 - alias preview detects prefix shadowing against another item
+  ---
+  duration_ms: 9.218267
+  type: 'test'
+  ...
+# Subtest: approved alias publishes a separate catalog revision and preserves canonical IDs
+ok 44 - approved alias publishes a separate catalog revision and preserves canonical IDs
+  ---
+  duration_ms: 58.280589
+  type: 'test'
+  ...
+# Subtest: disputed alias no longer affects matching or restores old unsafe change
+ok 45 - disputed alias no longer affects matching or restores old unsafe change
+  ---
+  duration_ms: 39.654759
+  type: 'test'
+  ...
+# Subtest: ruleset publication permits conservative thresholds but refuses scrap controls
+ok 46 - ruleset publication permits conservative thresholds but refuses scrap controls
+  ---
+  duration_ms: 25.353957
+  type: 'test'
+  ...
+# Subtest: canonical conflicts block publication and deferred mechanical claims do not become facts
+ok 47 - canonical conflicts block publication and deferred mechanical claims do not become facts
+  ---
+  duration_ms: 18.919771
+  type: 'test'
+  ...
+# Subtest: published community ratings alter explanations, not numeric scores or confidence
+ok 48 - published community ratings alter explanations, not numeric scores or confidence
+  ---
+  duration_ms: 33.599984
+  type: 'test'
+  ...
+# Subtest: unpublished pending or rejected knowledge does not alter existing evaluation
+ok 49 - unpublished pending or rejected knowledge does not alter existing evaluation
+  ---
+  duration_ms: 102.43062
+  type: 'test'
+  ...
+# Subtest: disputed published rating remains visible as ineligible
+ok 50 - disputed published rating remains visible as ineligible
+  ---
+  duration_ms: 37.278229
+  type: 'test'
+  ...
+# Subtest: community disagreement never overrides favorite/hard protection
+ok 51 - community disagreement never overrides favorite/hard protection
+  ---
+  duration_ms: 26.006987
+  type: 'test'
+  ...
+# Subtest: trade advisory evidence is platform scoped and nonnumeric
+ok 52 - trade advisory evidence is platform scoped and nonnumeric
+  ---
+  duration_ms: 58.485541
+  type: 'test'
+  ...
+# Subtest: community revision changes invalidate a previously confirmed review checklist
+ok 53 - community revision changes invalidate a previously confirmed review checklist
+  ---
+  duration_ms: 32.368529
+  type: 'test'
+  ...
+# Subtest: audit chain rejects altered event, reordering, unsupported schema
+ok 54 - audit chain rejects altered event, reordering, unsupported schema
+  ---
+  duration_ms: 0.371077
+  type: 'test'
+  ...
+# Subtest: local store round trip and validated non-overwriting backup
+ok 55 - local store round trip and validated non-overwriting backup
+  ---
+  duration_ms: 3.33492
+  type: 'test'
+  ...
+# Subtest: corrupt state, lock contention, invalid batch and unsafe suffix fail closed
+ok 56 - corrupt state, lock contention, invalid batch and unsafe suffix fail closed
+  ---
+  duration_ms: 2.026444
+  type: 'test'
+  ...
+# Subtest: event order and unsupported future attribution rejected
+ok 57 - event order and unsupported future attribution rejected
+  ---
+  duration_ms: 0.271498
+  type: 'test'
+  ...
+# Subtest: coverage report contains aggregates not contributor or source identifiers
+ok 58 - coverage report contains aggregates not contributor or source identifiers
+  ---
+  duration_ms: 15.537189
+  type: 'test'
+  ...
+# Subtest: Phase 3 knowledge and versions validate
+ok 59 - Phase 3 knowledge and versions validate
+  ---
+  duration_ms: 9.591037
+  type: 'test'
+  ...
+# Subtest: invalid raw record, mechanics, stamp, source reference, version and ruleset reject
+ok 60 - invalid raw record, mechanics, stamp, source reference, version and ruleset reject
+  ---
+  duration_ms: 9.87877
+  type: 'test'
+  ...
+# Subtest: known Phase 3 identity and historical wording fixes
+ok 61 - known Phase 3 identity and historical wording fixes
+  ---
+  duration_ms: 0.243666
+  type: 'test'
+  ...
+# Subtest: current patch fact only partial, not whole-mechanic certification
+ok 62 - current patch fact only partial, not whole-mechanic certification
+  ---
+  duration_ms: 0.343055
+  type: 'test'
+  ...
+# Subtest: compatibility explicit allow, deny, unknown and conflict
+ok 63 - compatibility explicit allow, deny, unknown and conflict
+  ---
+  duration_ms: 0.97856
+  type: 'test'
+  ...
+# Subtest: armor and PA compatibility remain separate; weapon subtype restrictions
+ok 64 - armor and PA compatibility remain separate; weapon subtype restrictions
+  ---
+  duration_ms: 0.723907
+  type: 'test'
+  ...
+# Subtest: named item requires explicit specific-item compatibility and stale allow is unknown
+ok 65 - named item requires explicit specific-item compatibility and stale allow is unknown
+  ---
+  duration_ms: 0.408504
+  type: 'test'
+  ...
+# Subtest: compatibility validation rejects unknown references
+ok 66 - compatibility validation rejects unknown references
+  ---
+  duration_ms: 0.15337
+  type: 'test'
+  ...
+# Subtest: deterministic full result; profiles change without mutation
+ok 67 - deterministic full result; profiles change without mutation
+  ---
+  duration_ms: 9.190016
+  type: 'test'
+  ...
+# Subtest: engine snapshot isolated from later inputs and returned result mutation
+ok 68 - engine snapshot isolated from later inputs and returned result mutation
+  ---
+  duration_ms: 5.278349
+  type: 'test'
+  ...
+# Subtest: profiles scoped to selected character and active state
+ok 69 - profiles scoped to selected character and active state
+  ---
+  duration_ms: 4.740562
+  type: 'test'
+  ...
+# Subtest: unknown configuration and fire mode stay null
+ok 70 - unknown configuration and fire mode stay null
+  ---
+  duration_ms: 4.820722
+  type: 'test'
+  ...
+# Subtest: complete synthetic independent assessment dimensions and trade decision
+ok 71 - complete synthetic independent assessment dimensions and trade decision
+  ---
+  duration_ms: 10.760344
+  type: 'test'
+  ...
+# Subtest: desired collection and unknown collection goals distinct
+ok 72 - desired collection and unknown collection goals distinct
+  ---
+  duration_ms: 6.254315
+  type: 'test'
+  ...
+# Subtest: stale or conflicting assessments force review
+ok 73 - stale or conflicting assessments force review
+  ---
+  duration_ms: 8.199257
+  type: 'test'
+  ...
+# Subtest: one through four legendary slots retain all evidence
+ok 74 - one through four legendary slots retain all evidence
+  ---
+  duration_ms: 16.723362
+  type: 'test'
+  ...
+# Subtest: unknown/ambiguous item, effect, missing or duplicate star go to review
+ok 75 - unknown/ambiguous item, effect, missing or duplicate star go to review
+  ---
+  duration_ms: 7.546617
+  type: 'test'
+  ...
+# Subtest: all explicit and imported hard protection flags take precedence
+ok 76 - all explicit and imported hard protection flags take precedence
+  ---
+  duration_ms: 6.96955
+  type: 'test'
+  ...
+# Subtest: low match confidence, missing safety flags, old/unknown patch cannot classify KEEP
+ok 77 - low match confidence, missing safety flags, old/unknown patch cannot classify KEEP
+  ---
+  duration_ms: 6.442688
+  type: 'test'
+  ...
+# Subtest: invalid context, preference and version rejected
+ok 78 - invalid context, preference and version rejected
+  ---
+  duration_ms: 4.561963
+  type: 'test'
+  ...
+# Subtest: community tiers never imply numeric score; missing, pending, stale, low and conflict
+ok 79 - community tiers never imply numeric score; missing, pending, stale, low and conflict
+  ---
+  duration_ms: 0.644158
+  type: 'test'
+  ...
+# Subtest: rating methodology required and source permission/reference validated
+ok 80 - rating methodology required and source permission/reference validated
+  ---
+  duration_ms: 0.501212
+  type: 'test'
+  ...
+# Subtest: conflicting scoped community data moves recommendation to review; rating not combat
+ok 81 - conflicting scoped community data moves recommendation to review; rating not combat
+  ---
+  duration_ms: 4.118226
+  type: 'test'
+  ...
+# Subtest: synthetic all-low gate allows test candidate; production path always refuses
+ok 82 - synthetic all-low gate allows test candidate; production path always refuses
+  ---
+  duration_ms: 0.23284
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: protectionReasons
+ok 83 - synthetic hard scrap gate: protectionReasons
+  ---
+  duration_ms: 0.094171
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: identityResolved
+ok 84 - synthetic hard scrap gate: identityResolved
+  ---
+  duration_ms: 0.061373
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: effectsResolved
+ok 85 - synthetic hard scrap gate: effectsResolved
+  ---
+  duration_ms: 0.054472
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: compatibilityResolved
+ok 86 - synthetic hard scrap gate: compatibilityResolved
+  ---
+  duration_ms: 0.056976
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: currentKnowledge
+ok 87 - synthetic hard scrap gate: currentKnowledge
+  ---
+  duration_ms: 0.076906
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: flagsKnown
+ok 88 - synthetic hard scrap gate: flagsKnown
+  ---
+  duration_ms: 0.10652
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: namedOrUnique
+ok 89 - synthetic hard scrap gate: namedOrUnique
+  ---
+  duration_ms: 0.174522
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: specialMechanicsResolved
+ok 90 - synthetic hard scrap gate: specialMechanicsResolved
+  ---
+  duration_ms: 0.134703
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: desiredCollection
+ok 91 - synthetic hard scrap gate: desiredCollection
+  ---
+  duration_ms: 0.078007
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: collectionGoalsKnown
+ok 92 - synthetic hard scrap gate: collectionGoalsKnown
+  ---
+  duration_ms: 0.047612
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: scrapAllowed
+ok 93 - synthetic hard scrap gate: scrapAllowed
+  ---
+  duration_ms: 0.045698
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: otherRisk
+ok 94 - synthetic hard scrap gate: otherRisk
+  ---
+  duration_ms: 0.04634
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: confidence
+ok 95 - synthetic hard scrap gate: confidence
+  ---
+  duration_ms: 0.342004
+  type: 'test'
+  ...
+# Subtest: synthetic hard scrap gate: reviewReasons
+ok 96 - synthetic hard scrap gate: reviewReasons
+  ---
+  duration_ms: 0.050957
+  type: 'test'
+  ...
+# Subtest: synthetic score safety gate: combat
+ok 97 - synthetic score safety gate: combat
+  ---
+  duration_ms: 0.350817
+  type: 'test'
+  ...
+# Subtest: synthetic score safety gate: trade
+ok 98 - synthetic score safety gate: trade
+  ---
+  duration_ms: 0.084837
+  type: 'test'
+  ...
+# Subtest: synthetic score safety gate: collectibility
+ok 99 - synthetic score safety gate: collectibility
+  ---
+  duration_ms: 0.054101
+  type: 'test'
+  ...
+# Subtest: synthetic score safety gate: utility
+ok 100 - synthetic score safety gate: utility
+  ---
+  duration_ms: 0.054391
+  type: 'test'
+  ...
+# Subtest: synthetic score safety gate: setContribution
+ok 101 - synthetic score safety gate: setContribution
+  ---
+  duration_ms: 0.059018
+  type: 'test'
+  ...
+# Subtest: build score and missing selected builds block scrap
+ok 102 - build score and missing selected builds block scrap
+  ---
+  duration_ms: 0.116425
+  type: 'test'
+  ...
+# Subtest: actual seed engine cannot issue scrap even with synthetic ruleset and user assertions
+ok 103 - actual seed engine cannot issue scrap even with synthetic ruleset and user assertions
+  ---
+  duration_ms: 6.532774
+  type: 'test'
+  ...
+# Subtest: assessment does not extrapolate to another item level or ruleset
+ok 104 - assessment does not extrapolate to another item level or ruleset
+  ---
+  duration_ms: 4.597787
+  type: 'test'
+  ...
+# Subtest: vendor capability flags are not mistaken for a listed item; actual listing triggers review
+ok 105 - vendor capability flags are not mistaken for a listed item; actual listing triggers review
+  ---
+  duration_ms: 4.823706
+  type: 'test'
+  ...
+# Subtest: invalid numeric dimension scores cannot pass synthetic scrap gate
+ok 106 - invalid numeric dimension scores cannot pass synthetic scrap gate
+  ---
+  duration_ms: 0.248303
+  type: 'test'
+  ...
+# Subtest: official broad rule does not certify full mechanics
+ok 107 - official broad rule does not certify full mechanics
+  ---
+  duration_ms: 0.459791
+  type: 'test'
+  ...
+# Subtest: catalog validation
+ok 108 - catalog validation
+  ---
+  duration_ms: 8.209333
+  type: 'test'
+  ...
+# Subtest: duplicate IDs, alias conflicts, invalid sources and categories
+ok 109 - duplicate IDs, alias conflicts, invalid sources and categories
+  ---
+  duration_ms: 3.501139
+  type: 'test'
+  ...
+# Subtest: invalid stars, compatibility, regex
+ok 110 - invalid stars, compatibility, regex
+  ---
+  duration_ms: 1.998932
+  type: 'test'
+  ...
+# Subtest: exact name, prefix, alias, condition marker
+ok 111 - exact name, prefix, alias, condition marker
+  ---
+  duration_ms: 1.196898
+  type: 'test'
+  ...
+# Subtest: plasma configurations and distinct enclave variant
+ok 112 - plasma configurations and distinct enclave variant
+  ---
+  duration_ms: 0.583236
+  type: 'test'
+  ...
+# Subtest: armor, slot, PA, underarmor, apparel
+ok 113 - armor, slot, PA, underarmor, apparel
+  ---
+  duration_ms: 1.924011
+  type: 'test'
+  ...
+# Subtest: named weapon not collapsed; renamed equipment not guessed
+ok 114 - named weapon not collapsed; renamed equipment not guessed
+  ---
+  duration_ms: 0.404768
+  type: 'test'
+  ...
+# Subtest: ambiguous matching and unknown
+ok 115 - ambiguous matching and unknown
+  ---
+  duration_ms: 0.255864
+  type: 'test'
+  ...
+# Subtest: legendary description with slot, category, tags, variable values
+ok 116 - legendary description with slot, category, tags, variable values
+  ---
+  duration_ms: 2.278563
+  type: 'test'
+  ...
+# Subtest: ambiguous effects cannot resolve
+ok 117 - ambiguous effects cannot resolve
+  ---
+  duration_ms: 0.347472
+  type: 'test'
+  ...
+# Subtest: four-star importer and protection
+ok 118 - four-star importer and protection
+  ---
+  duration_ms: 3.345125
+  type: 'test'
+  ...
+# Subtest: queue categories and hard protection
+ok 119 - queue categories and hard protection
+  ---
+  duration_ms: 1.740495
+  type: 'test'
+  ...
+# Subtest: deterministic queue order and filters
+ok 120 - deterministic queue order and filters
+  ---
+  duration_ms: 0.580361
+  type: 'test'
+  ...
+# Subtest: protect, note, unprotect and original automated result
+ok 121 - protect, note, unprotect and original automated result
+  ---
+  duration_ms: 1.066502
+  type: 'test'
+  ...
+# Subtest: hard protection survives clearing user flag
+ok 122 - hard protection survives clearing user flag
+  ---
+  duration_ms: 0.338668
+  type: 'test'
+  ...
+# Subtest: favorite protects
+ok 123 - favorite protects
+  ---
+  duration_ms: 0.205018
+  type: 'test'
+  ...
+# Subtest: collection protects
+ok 124 - collection protects
+  ---
+  duration_ms: 0.190055
+  type: 'test'
+  ...
+# Subtest: tradeHold protects
+ok 125 - tradeHold protects
+  ---
+  duration_ms: 0.198238
+  type: 'test'
+  ...
+# Subtest: override and undo are independent
+ok 126 - override and undo are independent
+  ---
+  duration_ms: 0.514913
+  type: 'test'
+  ...
+# Subtest: invalid and scrap overrides rejected
+ok 127 - invalid and scrap overrides rejected
+  ---
+  duration_ms: 0.61258
+  type: 'test'
+  ...
+# Subtest: bulk partial, duplicate, missing, preview and idempotence
+ok 128 - bulk partial, duplicate, missing, preview and idempotence
+  ---
+  duration_ms: 0.515875
+  type: 'test'
+  ...
+# Subtest: review checklist lifecycle, explicit confirmation before completion
+ok 129 - review checklist lifecycle, explicit confirmation before completion
+  ---
+  duration_ms: 1.079982
+  type: 'test'
+  ...
+# Subtest: checklist removal and skip
+ok 130 - checklist removal and skip
+  ---
+  duration_ms: 0.456195
+  type: 'test'
+  ...
+# Subtest: protection added after confirmation blocks entry
+ok 131 - protection added after confirmation blocks entry
+  ---
+  duration_ms: 1.099121
+  type: 'test'
+  ...
+# Subtest: changed evaluation requires revalidation
+ok 132 - changed evaluation requires revalidation
+  ---
+  duration_ms: 0.309676
+  type: 'test'
+  ...
+# Subtest: ruleset revision requires new checklist
+ok 133 - ruleset revision requires new checklist
+  ---
+  duration_ms: 0.287912
+  type: 'test'
+  ...
+# Subtest: production scrap checklist and forged scrap result are blocked
+ok 134 - production scrap checklist and forged scrap result are blocked
+  ---
+  duration_ms: 0.168694
+  type: 'test'
+  ...
+# Subtest: snapshot isolation and ambiguous duplicate reconciliation
+ok 135 - snapshot isolation and ambiguous duplicate reconciliation
+  ---
+  duration_ms: 0.253872
+  type: 'test'
+  ...
+# Subtest: report aggregate privacy, unknown weights and explicit detailed report
+ok 136 - report aggregate privacy, unknown weights and explicit detailed report
+  ---
+  duration_ms: 0.912561
+  type: 'test'
+  ...
+# Subtest: persisted state validation and round trip
+ok 137 - persisted state validation and round trip
+  ---
+  duration_ms: 5.702005
+  type: 'test'
+  ...
+# Subtest: isolated verified synthetic policy scrap checklist lifecycle
+ok 138 - isolated verified synthetic policy scrap checklist lifecycle
+  ---
+  duration_ms: 0.507222
+  type: 'test'
+  ...
+# Subtest: synthetic checklist rechecks protection and stale evidence
+ok 139 - synthetic checklist rechecks protection and stale evidence
+  ---
+  duration_ms: 0.295564
+  type: 'test'
+  ...
+# Subtest: synthetic worked example and incomplete score interval
+ok 140 - synthetic worked example and incomplete score interval
+  ---
+  duration_ms: 2.178572
+  type: 'test'
+  ...
+# Subtest: grade boundary 0
+ok 141 - grade boundary 0
+  ---
+  duration_ms: 0.138528
+  type: 'test'
+  ...
+# Subtest: grade boundary 39.99
+ok 142 - grade boundary 39.99
+  ---
+  duration_ms: 0.10682
+  type: 'test'
+  ...
+# Subtest: grade boundary 40
+ok 143 - grade boundary 40
+  ---
+  duration_ms: 0.125008
+  type: 'test'
+  ...
+# Subtest: grade boundary 59.99
+ok 144 - grade boundary 59.99
+  ---
+  duration_ms: 0.078628
+  type: 'test'
+  ...
+# Subtest: grade boundary 60
+ok 145 - grade boundary 60
+  ---
+  duration_ms: 0.10644
+  type: 'test'
+  ...
+# Subtest: grade boundary 74.99
+ok 146 - grade boundary 74.99
+  ---
+  duration_ms: 0.092669
+  type: 'test'
+  ...
+# Subtest: grade boundary 75
+ok 147 - grade boundary 75
+  ---
+  duration_ms: 0.092418
+  type: 'test'
+  ...
+# Subtest: grade boundary 89.99
+ok 148 - grade boundary 89.99
+  ---
+  duration_ms: 0.284517
+  type: 'test'
+  ...
+# Subtest: grade boundary 90
+ok 149 - grade boundary 90
+  ---
+  duration_ms: 0.348844
+  type: 'test'
+  ...
+# Subtest: grade boundary 100
+ok 150 - grade boundary 100
+  ---
+  duration_ms: 0.112208
+  type: 'test'
+  ...
+# Subtest: missing critical blocks same-grade bounds; approved noncritical bounds can grade without point
+ok 151 - missing critical blocks same-grade bounds; approved noncritical bounds can grade without point
+  ---
+  duration_ms: 0.326591
+  type: 'test'
+  ...
+# Subtest: unknown is not zero, no criteria supported
+ok 152 - unknown is not zero, no criteria supported
+  ---
+  duration_ms: 0.18617
+  type: 'test'
+  ...
+# Subtest: nonapplicable criterion renormalizes only when explicit
+ok 153 - nonapplicable criterion renormalizes only when explicit
+  ---
+  duration_ms: 0.135042
+  type: 'test'
+  ...
+# Subtest: stale/conflicting evidence cannot yield definitive grade
+ok 154 - stale/conflicting evidence cannot yield definitive grade
+  ---
+  duration_ms: 0.147462
+  type: 'test'
+  ...
+# Subtest: invalid weights, ranges, duplicate IDs and unverified context reject or abstain
+ok 155 - invalid weights, ranges, duplicate IDs and unverified context reject or abstain
+  ---
+  duration_ms: 0.609806
+  type: 'test'
+  ...
+# Subtest: benchmark normalization monotonic, clamped and unit/scoped
+ok 156 - benchmark normalization monotonic, clamped and unit/scoped
+  ---
+  duration_ms: 0.287051
+  type: 'test'
+  ...
+# Subtest: three valued boolean truth table
+ok 157 - three valued boolean truth table
+  ---
+  duration_ms: 0.440732
+  type: 'test'
+  ...
+# Subtest: unsafe condition operators, keys, types and depth reject
+ok 158 - unsafe condition operators, keys, types and depth reject
+  ---
+  duration_ms: 0.362705
+  type: 'test'
+  ...
+# Subtest: verified synthetic stages, condition, cap and unknown activation
+ok 159 - verified synthetic stages, condition, cap and unknown activation
+  ---
+  duration_ms: 3.091875
+  type: 'test'
+  ...
+# Subtest: unknown adjustment and displayed stats never receive modifiers
+ok 160 - unknown adjustment and displayed stats never receive modifiers
+  ---
+  duration_ms: 0.422665
+  type: 'test'
+  ...
+# Subtest: stale, pending, missing evidence and dependencies block calculation
+ok 161 - stale, pending, missing evidence and dependencies block calculation
+  ---
+  duration_ms: 0.476045
+  type: 'test'
+  ...
+# Subtest: mechanical validation rejects cycles, invalid refs, units, duplicate rules and ambiguous replacement
+ok 162 - mechanical validation rejects cycles, invalid refs, units, duplicate rules and ambiguous replacement
+  ---
+  duration_ms: 0.787863
+  type: 'test'
+  ...
+# Subtest: stacking sum plus explicit limit, exclusivity conflict
+ok 163 - stacking sum plus explicit limit, exclusivity conflict
+  ---
+  duration_ms: 0.404497
+  type: 'test'
+  ...
+# Subtest: configuration preserves four slots, provenance, and unknown modifiers
+ok 164 - configuration preserves four slots, provenance, and unknown modifiers
+  ---
+  duration_ms: 0.529185
+  type: 'test'
+  ...
+# Subtest: synthetic import to V2 run: legacy safety, unknown values and no actionable disposal
+ok 165 - synthetic import to V2 run: legacy safety, unknown values and no actionable disposal
+  ---
+  duration_ms: 19.014964
+  type: 'test'
+  ...
+# Subtest: run fingerprints reproducible across IDs and unordered items, sensitive to evaluation time
+ok 166 - run fingerprints reproducible across IDs and unordered items, sensitive to evaluation time
+  ---
+  duration_ms: 176.201474
+  type: 'test'
+  ...
+# Subtest: release manifest pins existing datasets and no production scoring
+ok 167 - release manifest pins existing datasets and no production scoring
+  ---
+  duration_ms: 4.515964
+  type: 'test'
+  ...
+# Subtest: explicit compatibility exception only supersedes documented current general rule
+ok 168 - explicit compatibility exception only supersedes documented current general rule
+  ---
+  duration_ms: 0.723858
+  type: 'test'
+  ...
+# Subtest: base evidence must match the asserted numeric value and statistic
+ok 169 - base evidence must match the asserted numeric value and statistic
+  ---
+  duration_ms: 0.172669
+  type: 'test'
+  ...
+# Subtest: four slots, characters, privacy, distinct row identity
+ok 170 - four slots, characters, privacy, distinct row identity
+  ---
+  duration_ms: 5.362786
+  type: 'test'
+  ...
+# Subtest: invalid rows retained and protected items safe
+ok 171 - invalid rows retained and protected items safe
+  ---
+  duration_ms: 3.232106
+  type: 'test'
+  ...
+# Subtest: unsupported and malformed exports rejected
+ok 172 - unsupported and malformed exports rejected
+  ---
+  duration_ms: 0.259449
+  type: 'test'
+  ...
+# Subtest: missing and duplicate slots flagged
+ok 173 - missing and duplicate slots flagged
+  ---
+  duration_ms: 3.040347
+  type: 'test'
+  ...
+# Subtest: preview cancellation and malformed input do not persist
+ok 174 - preview cancellation and malformed input do not persist
+  ---
+  duration_ms: 25.105303
+  type: 'test'
+  ...
+# Subtest: confirmation, deduplication, restart and aggregate privacy
+ok 175 - confirmation, deduplication, restart and aggregate privacy
+  ---
+  duration_ms: 32.684709
+  type: 'test'
+  ...
+# Subtest: review and protection persisted; scrap override rejected
+ok 176 - review and protection persisted; scrap override rejected
+  ---
+  duration_ms: 14.311899
+  type: 'test'
+  ...
+# Subtest: review checklist and build profile creation
+ok 177 - review checklist and build profile creation
+  ---
+  duration_ms: 12.532917
+  type: 'test'
+  ...
+1..177
+# tests 177
+# suites 0
+# pass 177
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1149.802875

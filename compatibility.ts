@@ -7,6 +7,7 @@ export interface CompatibilityRule {
   star: 1 | 2 | 3 | 4 | null; outcome: 'compatible' | 'incompatible';
   scope: 'all-items-in-category' | 'specific-item' | 'historical-reference';
   verification: VerificationStamp; reason: string;
+  supersedesRuleIds?: string[];
 }
 export interface CompatibilityKnowledge {revision: string; rules: CompatibilityRule[]}
 export interface CompatibilityFinding {
@@ -33,6 +34,13 @@ export function validateCompatibility(v: unknown, items: Equipment[], effects: L
     out.push(...validateStamp(r.verification,sources,'compatibility/'+r.id));
     if(r.scope==='historical-reference'&&isObject(r.verification)&&r.verification.status==='verified')out.push('Historical rule cannot assert current compatibility: '+r.id);
   }
+  if(Array.isArray(v.rules))for(const r of v.rules){
+    if(!isObject(r)||r.supersedesRuleIds===undefined)continue;
+    if(!uniqueStrings(r.supersedesRuleIds)||!r.supersedesRuleIds.length||r.scope!=='specific-item'||r.effectId===null||r.star===null){out.push('Invalid explicit compatibility exception');continue;}
+    for(const target of r.supersedesRuleIds){const g=v.rules.find(x=>isObject(x)&&x.id===target);const item=typeof r.equipmentId==='string'?itemMap.get(r.equipmentId):undefined;
+      if(!g||g.scope!=='all-items-in-category'||g.outcome===r.outcome||!item||g.category!==item.category||(g.effectId!==null&&g.effectId!==r.effectId)||(g.star!==null&&g.star!==r.star)||(g.equipmentSlot!==null&&g.equipmentSlot!==item.slot)||!Array.isArray(g.requiredTags)||!g.requiredTags.every((t:unknown)=>typeof t==='string'&&item.tags.includes(t)))out.push('Invalid compatibility exception target: '+target);
+    }
+  }
   return out;
 }
 /** Catalog contradictions are not a claim that a legacy or unusual game item is impossible. */
@@ -53,7 +61,10 @@ export function checkCompatibility(item: Equipment | undefined, effect: Legendar
   }
   base.catalogStatus='compatible';
   if(effect.status==='retired'||effect.status==='legacy'){base.reasons.push('Retired or legacy effect; current eligibility unknown.');return base;}
-  const live=matched.filter(r=>r.scope!=='historical-reference'&&freshness(r.verification,context.gameVersion,context.evaluatedAt,context.maxAgeDays)==='current');
+  const current=matched.filter(r=>r.scope!=='historical-reference'&&freshness(r.verification,context.gameVersion,context.evaluatedAt,context.maxAgeDays)==='current');
+  const suppressed=new Set(current.filter(r=>r.scope==='specific-item'&&r.effectId===effect.id&&r.star===slot).flatMap(r=>r.supersedesRuleIds??[]));
+  const live=current.filter(r=>!(r.scope==='all-items-in-category'&&suppressed.has(r.id)));
+  if(current.length!==live.length)base.reasons.push('Explicit current item-specific exception supersedes listed category rules.');
   if(new Set(live.map(r=>r.outcome)).size>1){base.conflict=true;base.reasons.push('Current compatibility rules conflict; manual review required.');return base;}
   if(live.some(r=>r.outcome==='incompatible')){base.status='incompatible';base.confidence=1;return base;}
   if(item.unique||item.specialMechanics.length||item.restrictions?.length){
