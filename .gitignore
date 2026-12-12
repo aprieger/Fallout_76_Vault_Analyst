@@ -18,3 +18,7 @@ preferences.local.json
 .env.*
 *.private.json.*.tmp
 __pycache__/
+knowledge-cache/
+external-tools/
+*.esm
+*.ba2

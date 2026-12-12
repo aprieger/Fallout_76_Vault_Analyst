@@ -19,7 +19,8 @@
     "test:knowledge": "node --test phase7-knowledge.test.mjs",
     "test:weapons": "node --test phase7-weapons.test.mjs",
     "weapon:coverage": "node weapon-coverage.mjs",
-    "weapon:observe": "node weapon-observe.mjs"
+    "weapon:observe": "node weapon-observe.mjs",
+    "game:data": "node game-data.mjs"
   },
   "devDependencies": {
     "typescript": "^5.8.3"

@@ -121,3 +121,7 @@ See [PHASE7.3.md](PHASE7.3.md) for implementation, Windows verification and outs
 ### Phase 7.3.2 observational weapon evidence
 
 Run `npm run weapon:observe -- FILE` for aggregate displayed statistics, parsed advertised legendary parameters and narrow hypothetical conditional examples. This output is not production scoring, clean base stats, or verified DPS. See `PHASE7.3.2.md`. Treat inventory-specific aggregate output as private if sharing externally.
+
+### Phase 7.3.3 experimental game data acquisition
+
+`npm run game:data -- --help` exposes the optional Python 3.10+ static-file acquisition CLI. See [local extraction workflow](tools/game-data/README.md) and [Phase 7.3.3 report](PHASE7.3.3.md). Raw data stays in ignored `knowledge-cache/`. Neither extraction nor external CSV import grants mechanical approval or changes active scoring.

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "productionEligible": false,
+  "policy": "No automatic downloads or execution; no third-party source has passed full source audit. Null revisions are deliberately unpinned and not executable dependencies.",
+  "sources": [
+    {
+      "id": "bethesda-world-pets",
+      "url": "https://bethesda.net/en-US/news/fallout-76-world-pets-release-notes",
+      "role": "publisher evidence",
+      "revision": "2026-12-01",
+      "status": "reference only"
+    },
+    {
+      "id": "fo76-data",
+      "url": "https://deucebucket.github.io/fo76-data/",
+      "role": "research cross-check",
+      "revision": null,
+      "status": "reuse and version unverified"
+    },
+    {
+      "id": "fo76dm",
+      "url": "https://github.com/arquxx/fo76datamineTOOL",
+      "role": "optional extraction comparison",
+      "revision": null,
+      "status": "README interface inspected; full source audit and live test pending",
+      "license": "MIT (visible LICENSE and pyproject; pinned revision not verified)",
+      "dependencies": [
+        "Python >=3.10",
+        "click >=8.0",
+        "Pillow >=9.2",
+        "tomli for Python <3.11"
+      ],
+      "declaredPackageVersion": "0.1.0"
+    },
+    {
+      "id": "fo76-dumps",
+      "url": "https://github.com/fwdekker/fo76-dumps",
+      "role": "secondary record extraction",
+      "revision": null,
+      "status": "README inspected; Bethesda owns dump contents"
+    },
+    {
+      "id": "f76damage",
+      "url": "https://github.com/SergeyVorobiev/F76Damage",
+      "role": "formula and CSV reference",
+      "revision": null,
+      "status": "GPL-3.0; no code copied"
+    },
+    {
+      "id": "f76rdamagecalc",
+      "url": "https://github.com/SergeyVorobiev/F76RDamageCalc",
+      "role": "calculation comparison",
+      "revision": null,
+      "status": "license not established; same author as F76Damage"
+    }
+  ]
+}
