@@ -1,8 +1,12 @@
-# Vault Analyst v0.5.0 — Phase 5 governed community knowledge (local foundation)
+# Vault Analyst v0.6.0 — Phase 7.3.4 development preview
 
 A local TypeScript library and CLI for importing Fallout 76 Invent-O-Matic-Extractor 3.02 JSON exports, matching equipment and effects, and producing deterministic, explainable evaluations. **Read-only, advisory, no game process interaction.** Phase 4 adds a local, advisory cleanup workflow. No real inventory scrap candidates can be produced by the production evaluator.
 
-## Phase 7.1 foundation (development snapshot)
+## Current development checkpoint
+
+Start with [ROADMAP.md](ROADMAP.md) and [HANDOFF.md](HANDOFF.md). Live game extraction and curve linkage are validated against 1.7.28.16 observations; production weapon grades remain 0/61. The next deliverable is a real mechanical vertical slice, not additional general acquisition infrastructure. Current audit evidence is in `reports/handoff/`.
+
+## Phase 7.1 foundation (historical development snapshot)
 
 See [PHASE7.1.md](PHASE7.1.md) for the implementation and acceptance report, and [PHASE7.0.1.md](PHASE7.0.1.md) for the technical specification. Phase 7.1 adds optional unrated V2 intelligence, structured configuration observations, synthetic-tested scoring/mechanical infrastructure and pure versioned-run contracts. Existing Phase 6 application, CLI, protections and legacy recommendation policy are retained. No production mechanical ratings, SELL, SCRIP or scrap candidates are activated.
 
@@ -125,3 +129,7 @@ Run `npm run weapon:observe -- FILE` for aggregate displayed statistics, parsed 
 ### Phase 7.3.3 experimental game data acquisition
 
 `npm run game:data -- --help` exposes the optional Python 3.10+ static-file acquisition CLI. See [local extraction workflow](tools/game-data/README.md) and [Phase 7.3.3 report](PHASE7.3.3.md). Raw data stays in ignored `knowledge-cache/`. Neither extraction nor external CSV import grants mechanical approval or changes active scoring.
+
+### Phase 7.3.4 curve linkage
+
+See [curve normalization](tools/game-data/CURVES.md). The supplied archive contains the native record-limit fix and curve module. Run `py -3 -m unittest discover -s tools/game-data -v` on Windows (20 tests at this checkpoint). Python remains optional for the TypeScript runtime.

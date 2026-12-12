@@ -2,6 +2,10 @@
 
 Requires Python 3.10+ (standard library only). This is a read-only static file scanner, not an approved FO76 mechanical decoder. It does not connect to the game, launch third-party tools, or update active knowledge. Use only with files you are entitled to inspect. Keep game data local; do not publish raw records or extracted copyrighted content. All outputs are research-only and new files; no overwrite. Stop on format errors. Raw fields may contain unreleased material; no need to share them.
 
+## Current checkpoint
+
+Live extraction succeeded for all seven initial record types on observed client 1.7.28.16 after the retained-record limit fix. See [HANDOFF.md](../../HANDOFF.md), [ROADMAP.md](../../ROADMAP.md) and [CURVES.md](CURVES.md). Existing snapshots should be reused. B.A.E. was used manually for Startup.ba2 curves; update overrides remain unverified. The instructions below are for reproducing acquisition when needed, not a requirement to repeat it now.
+
 ## First Windows run
 From repository root, close the game and ensure Steam is not updating. Use your installed executable version, not a guessed patch. In PowerShell:
 
@@ -15,7 +19,7 @@ py -3 tools/game-data/acquire.py summary "knowledge-cache\weap-$version.json" --
 
 Share the **summary JSON only** initially. Do not upload the ESM or full extraction. If it fails, send the error (redact personal paths). Use new output names if rerunning. If Python launcher is unavailable, use an installed Python 3.10+ executable. The version is user-supplied provenance, not a publisher-approved patch assertion. ESM content hash is checked before and after reading. Executable hash is not captured; no localization BA2 is read yet. A successful scan proves structural parsing only, not mechanical interpretation.
 
-After WEAP succeeds, repeat with `--types OMOD` and different output names, then KYWD, MGEF, PERK, CURV, PROJ, AMMO, EXPL, ENCH, COBJ as relevant. CURV records alone may not contain external curve files; BA2 extraction is not implemented. The scanner handles 24-byte headers, nested groups, zlib compression and extended subrecords; real version compatibility remains unverified. Large selected payloads are rejected rather than silently truncated. Snapshot counts include all scanned records; selected records include flags, FormIDs, editor IDs, ordered subrecords and payload hashes. No guessed field offsets, units or game-specific formulas are applied.
+After WEAP succeeds, repeat with `--types OMOD` and different output names, then KYWD, MGEF, PERK, CURV, PROJ, AMMO, EXPL, ENCH, COBJ as relevant. CURV records alone may not contain external curve files; BA2 extraction is not implemented. The scanner handles 24-byte headers, nested groups, zlib compression and extended subrecords; structural compatibility is demonstrated for the seven selected record types on the supplied live snapshot; other versions/types and mechanical interpretation remain unverified. Large selected payloads are rejected rather than silently truncated. Snapshot counts include all scanned records; selected records include flags, FormIDs, editor IDs, ordered subrecords and payload hashes. No guessed field offsets, units or game-specific formulas are applied.
 
 ## Local inspection and change tracking
 
@@ -38,4 +42,4 @@ py -3 tools/game-data/acquire.py map knowledge-cache\external-weap.json --output
 Header names above are an example, not a verified fo76dm schema. No third-party executable or data is bundled. Source revisions are provenance assertions, not authenticated attestations. CSV numeric values remain strings until unit-specific validation. Compare results with native record identities and independent controlled measurements before promotion. Existing knowledge release publication is unchanged. A checksum detects accidental modification but does not authenticate a snapshot.
 
 ## Tests
-`py -3 -m unittest discover -s tools/game-data -v` and the existing `npm run build`, `npm test`. Synthetic fixtures only for parser tests. No proprietary data is included in fixtures.
+`py -3 -m unittest discover -s tools/game-data -v` and the existing `npm run build`, `npm test`. Automated tests use synthetic fixtures; the supplied real snapshots and archive were also validated locally during handoff. No proprietary data is included in fixtures.

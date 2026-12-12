@@ -1,0 +1,55 @@
+# Next-chat handoff — Vault Analyst
+
+Read **ROADMAP.md** first. Resume Phase 7.3.4 mechanical interpretation, not acquisition infrastructure. User wants real weapon evaluation and measurable progress. Current app is a stable preview, not a graded release.
+
+## Baseline
+
+- User-supplied `Fallout_76_Vault_Analyst-main(6).zip` is the working authority, SHA-256 `b2be744d30eea6b5f1310fe4129859d8594c2530284ed289db63fa4f58a24c5c`. Reconstructed source tree `4897abc0038e5088b5c259e004adc6f8415e768f` (local reconstruction, not asserted remote commit). GitHub: https://github.com/aprieger/Fallout_76_Vault_Analyst. Windows target. No remote check/push during handoff. Handoff ZIP/patch adds documentation, aggregate revalidation logs and CI Python test coverage; no scoring or data release changes.
+- Latest hotfix and curve normalization files already present, byte-identical to prior increments. Do not reapply old patches. `package.json` remains 0.6.0; active knowledge release `7.2-knowledge.1` unchanged, unconfirmed current patch, 0 usable claims/models/benchmarks, production scoring false.
+- 290/290 Node + 20/20 Python tests; Linux build and pinned release validation passed, Node 22.16.0, global tsc 5.8.3. Locked TypeScript 5.9.3 not used in this run; native Windows full current validation still needed. Windows Python 3.12.3 initial 14 tests passed and subsequent live ESM/curve extraction succeeded; 20-test suite not yet verified on Windows. Legacy aggregate output byte-identical to prior fixed-time report. No state migration, no live game modification.
+- Baseline cohort: 1095 inventory records, quantity 1679, 246 gear, 541 effect occurrences, 61 weapon records, 27 distinct weapon IDs, 150 matched occurrences/44 effects, two fourth-star weapon effects. 0/61 definitive and 0 provisional configuration ranges, 0/150 verified weapon compatibility, 621 gap keys/324 critical. Full legacy recommendations 245 REVIEW / 1 PROTECTED. Weapon subset 61 REVIEW; all SCRAP/SELL/SCRIP blocked. Original private export SHA-256 `2efe7385623db4455825f970aa8deb6a1fecd25d6d8a87e7c8051e59cbc4fb24`.
+
+## What to load in the next chat
+
+Use the consolidated repository archive from this handoff or current GitHub main after verifying changes. The following previously uploaded datasets are required for actual mechanical interpretation. They are not bundled into the repository. If not available in the new chat, attach them again, or explicitly use accessible project files. Do not ask the user to re-extract files already available. The local Windows copies are in `knowledge-cache/`. The raw data and source hashes are not independently authenticated by the game publisher; use them as local observations only.
+
+| File | Contents |
+|---|---|
+| `weap-1.7.28.16.json` | 1,612 weapon records |
+| `omod-1.7.28.16.json` | 13,274 modification records |
+| `kywd-1.7.28.16.json` | 11,115 keywords |
+| `curv-1.7.28.16.json` | 3,903 curve definitions |
+| `mgef-1.7.28.16.json` | 3,313 magic effects |
+| `ench-1.7.28.16.json` | 1,183 enchantments |
+| `perk-1.7.28.16.json` | 2,040 perks |
+| `curves-1.7.28.16.zip` | 4,327 JSON files from Startup.ba2 (4,326 numerical tables, 98,718 points) |
+| `itemsmod.ini` | Original fixed cohort, private, not committed |
+
+All seven snapshots loaded using actual `acquire.load`, identical ESM source SHA-256 `d60b875c08cf37f4afcc6bb698581b2b1d475806e0e0de227a4bbe796af039ed`, same observed version and master counts, complete selected records and unique FormIDs across snapshots. 36,440 total selected; 5,819,973 scanned. Curve ZIP resolved 3,843/3,903 curve records, 1,059 weapon CVT0 links, 39 non-increasing tables, 53 unresolved path records and 7 no-path. No interpolation assumed. Exact file/snapshot hashes in `reports/handoff/acquisition.json`. Archive overrides remain unverified. Earlier chat's candidate FormID mappings and numerical examples are research leads, not reviewed claims; re-derive from source before relying on them.
+
+## Code to reuse
+
+- `tools/game-data/acquire.py`: read-only ESM structural scan, snapshot validation, CSV import, diff, index, select, candidate map. `normalize_curves.py`: exact-point lookup and path linking. `source-lock.json`: existing external sources, null revisions are not pinned; full audit unavailable. `CURVES.md` and `README.md`: usage. B.A.E. was used manually for Startup.ba2; no integrated BA2 parser. Consider audited FO76-specific schema (xEdit, esm-parser, fo76utils, fo76dm) and existing external exporters, not new generic infrastructure. F76Damage/F76RDamageCalc share author, not independent sources.
+- `weapon-card-evidence.ts`, `weapon-observe.mjs`: aggregate observed card data, research only. `weapon-coverage.mjs`: actual cohort scoreboard, `--gaps`/`--worklist` existing. `configuration.ts`: unknown installed mods/variant/stat-adjustment state; observed SingleFire not assumed semiauto.
+- `weapon-models.ts`, `mechanics.ts`, `scoring.ts`, `weapon-evaluation.ts`, `weapon-analysis.ts`: candidate cycle math and synthetic-only exact-reference path, explicit compatibility/benchmark/context checks. Current real `weaponUnknowns` intentionally abstains. `knowledge-claims.ts`, `knowledge-release.mjs`, manifest and review stores: approved evidence contract; preserve synthetic isolation and current production gates. `evaluation.ts`, `snapshot-evaluation.ts`: existing real pipeline. Do not rewrite these wholesale.
+- `PHASE7.0.1.md` approved spec; `PHASE7.2.md`, `PHASE7.3.md` outstanding acceptance. Earlier reports are historical, not current status. `ROADMAP.md` controls current execution priorities and measured targets.
+
+## Windows verification
+
+From repository root, after backing up private state and using a separate branch/worktree, run:
+
+```powershell
+npm ci
+npm run build
+npm test
+py -3 -m unittest discover -s tools/game-data -v
+npm run knowledge:release -- status
+npm run weapon:coverage -- "D:\Games\Steam\steamapps\common\Fallout76\Data\itemsmod.ini" --as-of 2026-12-12T18:00:00Z
+```
+
+If the inventory file has changed, keep the old original cohort for acceptance and report the new one separately. Re-run the fixed-time aggregate legacy check with the original export: `node evaluate.mjs FILE --as-of 2026-12-12T06:18:00Z`. Do not commit private files, raw snapshots or curve archives. Review existing checklist signatures after any scoring change.
+
+## Copy-paste prompt for next development chat
+
+> Continue Vault Analyst Phase 7.3.4 from this consolidated baseline. Read ROADMAP.md and HANDOFF.md and inspect the source before coding. Use the seven actual ESM snapshots, curve ZIP and original inventory, not generic community stats. The next deliverable is a narrow real mechanical vertical slice for one observable weapon configuration and legendary comparison, with actual numeric output, verified field definitions, provenance, relevant archive overrides, compatibility and independent validation; proceed to a real reviewed grade as soon as evidence permits. Prefer existing external schemas/tools and existing TypeScript scoring contracts. Do not create another research worklist or infrastructure phase. Keep unsupported grades unknown, preserve production protections (SCRAP disabled, SELL/SCRIP shadow-only), and do not start armor or UI work. Re-run regressions and report before/after definitive coverage on the original 61 weapons, provisional/reference-only outputs separately, concrete blockers and smallest next action. Update ROADMAP.md checkpoint table. Deliver complete updated ZIP, incremental patch and concise report. If a required external schema or measurement is unavailable, do the supported portion and specify the exact missing evidence rather than fabricate or claim completion.
+

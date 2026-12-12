@@ -110,3 +110,7 @@ See [PHASE6.md](PHASE6.md) for actual implementation scope, test results, archit
 ## Phase 7.3 engineering preview
 
 See [PHASE7.3.md](PHASE7.3.md) and `reports/phase7.3/` for the exact baseline, implementation, 270 passing tests, actual inventory coverage and remaining release blockers. This is a partial evidence-gated preview, not production scoring approval.
+
+## Current checkpoint — 2026-12-12, Phase 7.3.4 handoff
+
+See [HANDOFF.md](HANDOFF.md) and [ROADMAP.md](ROADMAP.md) for the current authoritative execution status. The supplied main(6) archive includes both acquisition hotfixes and the curve normalizer. Revalidated Linux build, 290 Node and 20 Python tests, actual seven snapshots, curve linkage and byte-identical legacy evaluation. 0/61 production weapon grades. Active knowledge unchanged; full external source audit, exact patch/override review, real mechanical vertical slice and Windows acceptance remain outstanding. No GitHub updates performed. Historical sections above remain unchanged.
