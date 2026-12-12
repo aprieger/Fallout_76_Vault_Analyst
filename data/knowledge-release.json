@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 1,
-  "revision": "7.1-foundation.1",
+  "schemaVersion": 2,
+  "revision": "7.2-knowledge.1",
   "ruleset": "rulesets/0.3.0-provisional.1",
   "hashes": {
     "equipment": "a38e8682ce9907e75f4374e5be285847284331575c8b1abb39109ac6b4e9375b",
@@ -13,6 +13,14 @@
     "community-ratings": "3cb7ebcd72ca5ecd5d00ae5eae41d8556db79a385afe2f0dd3ec703bef9d78e6",
     "assessments": "5a67a2a6c187468c8505bc69c5c4a6393a6a164124ecdc680c644106e6d17f9d",
     "foundation-methodology": "3e50cc385311422cc439d9a2f508c76306e08bf7105e1df246b8627259033e60",
-    "rulesets/0.3.0-provisional.1": "25d741563a98dc056e28d21d317960a2f65e18226281d963711ea5ed48c8e790"
-  }
+    "rulesets/0.3.0-provisional.1": "25d741563a98dc056e28d21d317960a2f65e18226281d963711ea5ed48c8e790",
+    "knowledge-sources": "6a02d16211e0d1a89ea04d530488272688ab3ad7841de61c875d3fe009ad7d2f",
+    "claims": "cba3a18e0a8738513f1c7a0a518f16a1ae51cc9136daba705aa7404f6081b97b",
+    "research-candidates": "eec5c6eddebe4f9ec1ba11d676ab3d18a6533df4c2e4cbf1beccd554a251e7bb",
+    "mechanics": "8d51d828279ca2ec752d878476022efe05ff8e9d1cc2bb7a8fa6b62278646547",
+    "benchmarks": "2f021d8539ea833aa98ab5f7689ca17bc36995da356722d3fb3d4bb9e9e50044",
+    "scenarios": "8e4db2ceaedd8c06a129efa64e84184854e27ba0f4d91b2d9df65e0a0c9447fa"
+  },
+  "predecessor": "7.1-foundation.1",
+  "publishedAt": "2026-12-11T17:17:08Z"
 }

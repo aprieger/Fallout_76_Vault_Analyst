@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "revision": "7.2-scenarios.1",
+  "records": [
+    {
+      "id": "scenario:exploration",
+      "status": "provisional",
+      "purpose": "Proposed exploration context from Phase 7.0.1; assumptions and role weights not calibrated.",
+      "assumptions": [],
+      "evidenceIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "scenario:events",
+      "status": "provisional",
+      "purpose": "Proposed events context from Phase 7.0.1; assumptions and role weights not calibrated.",
+      "assumptions": [],
+      "evidenceIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "scenario:bosses",
+      "status": "provisional",
+      "purpose": "Proposed bosses context from Phase 7.0.1; assumptions and role weights not calibrated.",
+      "assumptions": [],
+      "evidenceIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "scenario:raids",
+      "status": "provisional",
+      "purpose": "Proposed raids context from Phase 7.0.1; assumptions and role weights not calibrated.",
+      "assumptions": [],
+      "evidenceIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "scenario:daily-ops",
+      "status": "provisional",
+      "purpose": "Proposed daily-ops context from Phase 7.0.1; assumptions and role weights not calibrated.",
+      "assumptions": [],
+      "evidenceIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "scenario:infestations",
+      "status": "provisional",
+      "purpose": "Proposed infestations context from Phase 7.0.1; assumptions and role weights not calibrated.",
+      "assumptions": [],
+      "evidenceIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "scenario:support",
+      "status": "provisional",
+      "purpose": "Proposed support context from Phase 7.0.1; assumptions and role weights not calibrated.",
+      "assumptions": [],
+      "evidenceIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "scenario:xp",
+      "status": "provisional",
+      "purpose": "Proposed xp context from Phase 7.0.1; assumptions and role weights not calibrated.",
+      "assumptions": [],
+      "evidenceIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "scenario:gathering",
+      "status": "provisional",
+      "purpose": "Proposed gathering context from Phase 7.0.1; assumptions and role weights not calibrated.",
+      "assumptions": [],
+      "evidenceIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    }
+  ]
+}

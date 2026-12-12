@@ -1,0 +1,1820 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 7.2 assembled knowledge bundle",
+  "description": "Structural schema. Runtime validators enforce references, scope, evidence, dates, lineage, conditions, semantics and publication gates.",
+  "type": "object",
+  "properties": {
+    "sources": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "publicationAsOf": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "maxAgeDays": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "patch": {
+          "$ref": "#/$defs/patch"
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          },
+          "maxItems": 10000
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "revision",
+        "publicationAsOf",
+        "maxAgeDays",
+        "patch",
+        "records"
+      ],
+      "additionalProperties": false
+    },
+    "claims": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scopes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/scope"
+          },
+          "maxItems": 10000
+        },
+        "methodologies": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/method"
+          },
+          "maxItems": 10000
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reviewed"
+          },
+          "maxItems": 10000
+        },
+        "historicalRecords": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reviewed"
+          },
+          "maxItems": 10000
+        },
+        "resolutions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/resolution"
+          },
+          "maxItems": 10000
+        },
+        "compatibilityExceptions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/exception"
+          },
+          "maxItems": 10000
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "revision",
+        "scopes",
+        "methodologies",
+        "records",
+        "historicalRecords",
+        "resolutions",
+        "compatibilityExceptions"
+      ],
+      "additionalProperties": false
+    },
+    "candidates": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reviewed"
+          },
+          "maxItems": 10000
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "revision",
+        "records"
+      ],
+      "additionalProperties": false
+    },
+    "mechanics": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/model"
+          },
+          "maxItems": 10000
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "revision",
+        "records"
+      ],
+      "additionalProperties": false
+    },
+    "scenarios": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/scenario"
+          },
+          "maxItems": 10000
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "revision",
+        "records"
+      ],
+      "additionalProperties": false
+    },
+    "benchmarks": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reference"
+          },
+          "maxItems": 10000
+        },
+        "records": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/benchmark"
+          },
+          "maxItems": 10000
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "revision",
+        "references",
+        "records"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "sources",
+    "claims",
+    "candidates",
+    "mechanics",
+    "scenarios",
+    "benchmarks"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "reviewed": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subjectId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "property": {
+          "type": "string",
+          "minLength": 1
+        },
+        "value": {
+          "type": [
+            "number",
+            "boolean",
+            "string",
+            "null"
+          ]
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "enum": [
+                "damage",
+                "resistance",
+                "seconds",
+                "attacks_per_second",
+                "ap",
+                "count",
+                "pct_points",
+                "ratio",
+                "weight",
+                "distance",
+                "special_points"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "verifiedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "partial",
+            "provisional",
+            "conflicting",
+            "stale",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "lineageIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "methodologyId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewStatus": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "dependencyIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "reviewerId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "subjectId",
+        "property",
+        "value",
+        "unit",
+        "scopeId",
+        "gameVersion",
+        "verifiedAt",
+        "status",
+        "sourceIds",
+        "lineageIds",
+        "methodologyId",
+        "rationale",
+        "reviewStatus",
+        "dependencyIds",
+        "reviewerId",
+        "reviewedAt"
+      ],
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lineageId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "patch_notes",
+            "controlled_test",
+            "permitted_game_data",
+            "community_reference",
+            "community_opinion"
+          ]
+        },
+        "gameVersion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "retrievedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "reviewerId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewStatus": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "reuse": {
+          "enum": [
+            "facts-and-links-only",
+            "licensed",
+            "permission-required",
+            "unresolved"
+          ]
+        },
+        "methodology": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "synthetic": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "url",
+        "title",
+        "lineageId",
+        "kind",
+        "gameVersion",
+        "publishedAt",
+        "retrievedAt",
+        "reviewerId",
+        "reviewedAt",
+        "reviewStatus",
+        "reuse",
+        "methodology",
+        "rationale",
+        "synthetic"
+      ],
+      "additionalProperties": false
+    },
+    "patch": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "confirmed",
+            "unconfirmed"
+          ]
+        },
+        "gameVersion": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "lastKnownVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lastKnownReleaseAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "latestUpdateAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "confirmedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "status",
+        "gameVersion",
+        "lastKnownVersion",
+        "lastKnownReleaseAt",
+        "latestUpdateAt",
+        "confirmedAt",
+        "sourceIds",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "enum": [
+            "weapon",
+            "armor",
+            "power_armor",
+            "underarmor",
+            "chassis",
+            "protective_apparel"
+          ]
+        },
+        "equipmentId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "effectId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "star": {
+          "anyOf": [
+            {
+              "enum": [
+                1,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "equipmentSlot": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "requiredTags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "levelMin": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "levelMax": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "variantId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "contextId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "referenceId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "roleId": {
+          "anyOf": [
+            {
+              "enum": [
+                "general-ranged",
+                "vats-ranged",
+                "free-aim-heavy",
+                "melee",
+                "explosive",
+                "regular-armor",
+                "power-armor",
+                "specialized-utility"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "category",
+        "equipmentId",
+        "effectId",
+        "star",
+        "equipmentSlot",
+        "requiredTags",
+        "levelMin",
+        "levelMax",
+        "variantId",
+        "contextId",
+        "referenceId",
+        "roleId"
+      ],
+      "additionalProperties": false
+    },
+    "method": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "approved",
+            "provisional"
+          ]
+        },
+        "properties": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "minimumIndependentSources": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "stageIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "statUnits": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "damage",
+              "resistance",
+              "seconds",
+              "attacks_per_second",
+              "ap",
+              "count",
+              "pct_points",
+              "ratio",
+              "weight",
+              "distance",
+              "special_points"
+            ]
+          }
+        },
+        "reviewerId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "properties",
+        "minimumIndependentSources",
+        "stageIds",
+        "statUnits",
+        "reviewerId",
+        "reviewedAt",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "resolution": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "selectedClaimId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "supersededClaimIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "reviewerId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "selectedClaimId",
+        "supersededClaimIds",
+        "sourceIds",
+        "reviewerId",
+        "reviewedAt",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "exception": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "specificClaimId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "generalClaimIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "reviewerId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "specificClaimId",
+        "generalClaimIds",
+        "sourceIds",
+        "reviewerId",
+        "reviewedAt",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "scenario": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "provisional",
+            "verified"
+          ]
+        },
+        "purpose": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "reviewerId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewedAt": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "purpose",
+        "assumptions",
+        "evidenceIds",
+        "reviewerId",
+        "reviewedAt"
+      ],
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "equipmentId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "variantId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "installedModIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "effects": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "slot": {
+                "enum": [
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              },
+              "effectId": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "slot",
+              "effectId"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 10000
+        },
+        "intrinsicMechanicIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "legalityClaimId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "equipmentId",
+        "level",
+        "variantId",
+        "installedModIds",
+        "effects",
+        "intrinsicMechanicIds",
+        "legalityClaimId",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    "benchmark": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contextId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "methodologyId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "metric": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unit": {
+          "enum": [
+            "damage",
+            "resistance",
+            "seconds",
+            "attacks_per_second",
+            "ap",
+            "count",
+            "pct_points",
+            "ratio",
+            "weight",
+            "distance",
+            "special_points"
+          ]
+        },
+        "lower": {
+          "type": "number"
+        },
+        "upper": {
+          "type": "number"
+        },
+        "direction": {
+          "enum": [
+            "higher",
+            "lower"
+          ]
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "partial",
+            "provisional",
+            "conflicting",
+            "stale",
+            "unknown",
+            "not_applicable"
+          ]
+        },
+        "category": {
+          "enum": [
+            "weapon",
+            "armor",
+            "power_armor",
+            "underarmor",
+            "chassis",
+            "protective_apparel"
+          ]
+        },
+        "roleId": {
+          "enum": [
+            "general-ranged",
+            "vats-ranged",
+            "free-aim-heavy",
+            "melee",
+            "explosive",
+            "regular-armor",
+            "power-armor",
+            "specialized-utility"
+          ]
+        },
+        "levelMin": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "levelMax": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "equipmentSlot": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scenarioId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lowerReferenceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "upperReferenceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lowerClaimId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "upperClaimId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewerId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "contextId",
+        "methodologyId",
+        "gameVersion",
+        "metric",
+        "unit",
+        "lower",
+        "upper",
+        "direction",
+        "evidenceIds",
+        "status",
+        "category",
+        "roleId",
+        "levelMin",
+        "levelMax",
+        "equipmentSlot",
+        "scenarioId",
+        "lowerReferenceId",
+        "upperReferenceId",
+        "lowerClaimId",
+        "upperClaimId",
+        "rationale",
+        "reviewerId",
+        "reviewedAt"
+      ],
+      "additionalProperties": false
+    },
+    "condition": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "enum": [
+                "all",
+                "any"
+              ]
+            },
+            "children": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/condition"
+              },
+              "maxItems": 10000
+            }
+          },
+          "required": [
+            "op",
+            "children"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "enum": [
+                "not"
+              ]
+            },
+            "child": {
+              "$ref": "#/$defs/condition"
+            }
+          },
+          "required": [
+            "op",
+            "child"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "enum": [
+                "eq"
+              ]
+            },
+            "key": {
+              "enum": [
+                "healthBand",
+                "vats",
+                "targetStatus",
+                "targetType",
+                "weaponMode",
+                "durability",
+                "capsBand",
+                "team",
+                "mutationState",
+                "ghoulState",
+                "stacks"
+              ]
+            },
+            "value": {
+              "type": [
+                "string",
+                "number",
+                "boolean"
+              ]
+            }
+          },
+          "required": [
+            "op",
+            "key",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "enum": [
+                "gte",
+                "lte"
+              ]
+            },
+            "key": {
+              "enum": [
+                "healthBand",
+                "vats",
+                "targetStatus",
+                "targetType",
+                "weaponMode",
+                "durability",
+                "capsBand",
+                "team",
+                "mutationState",
+                "ghoulState",
+                "stacks"
+              ]
+            },
+            "value": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "op",
+            "key",
+            "value"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "enum": [
+                "hasTag"
+              ]
+            },
+            "tag": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "op",
+            "tag"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "rule": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "subjectId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "targetStat": {
+          "type": "string",
+          "minLength": 1
+        },
+        "conditionId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "parameterClaimId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "operation": {
+          "enum": [
+            "add",
+            "multiply",
+            "replace",
+            "cap_min",
+            "cap_max"
+          ]
+        },
+        "stageId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stackingGroup": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stackingPolicy": {
+          "enum": [
+            "sum",
+            "product",
+            "max",
+            "exclusive",
+            "custom_verified"
+          ]
+        },
+        "limitClaimId": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidenceIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        }
+      },
+      "required": [
+        "id",
+        "subjectId",
+        "targetStat",
+        "conditionId",
+        "parameterClaimId",
+        "operation",
+        "stageId",
+        "stackingGroup",
+        "stackingPolicy",
+        "limitClaimId",
+        "evidenceIds"
+      ],
+      "additionalProperties": false
+    },
+    "model": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scopeId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "methodologyId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stageIds": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10000
+        },
+        "statUnits": {
+          "type": "object",
+          "additionalProperties": {
+            "enum": [
+              "damage",
+              "resistance",
+              "seconds",
+              "attacks_per_second",
+              "ap",
+              "count",
+              "pct_points",
+              "ratio",
+              "weight",
+              "distance",
+              "special_points"
+            ]
+          }
+        },
+        "conditions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "condition": {
+                "$ref": "#/$defs/condition"
+              }
+            },
+            "required": [
+              "id",
+              "condition"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 10000
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "subjectId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "property": {
+                "type": "string",
+                "minLength": 1
+              },
+              "value": {
+                "type": "number"
+              },
+              "unit": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "damage",
+                      "resistance",
+                      "seconds",
+                      "attacks_per_second",
+                      "ap",
+                      "count",
+                      "pct_points",
+                      "ratio",
+                      "weight",
+                      "distance",
+                      "special_points"
+                    ]
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "scopeId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "gameVersion": {
+                "type": "string",
+                "minLength": 1
+              },
+              "verifiedAt": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "status": {
+                "enum": [
+                  "verified",
+                  "partial",
+                  "provisional",
+                  "conflicting",
+                  "stale",
+                  "unknown",
+                  "not_applicable"
+                ]
+              },
+              "sourceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "maxItems": 10000
+              },
+              "lineageIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "maxItems": 10000
+              },
+              "methodologyId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reviewStatus": {
+                "enum": [
+                  "pending",
+                  "approved",
+                  "rejected"
+                ]
+              },
+              "dependencyIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "maxItems": 10000
+              }
+            },
+            "required": [
+              "id",
+              "subjectId",
+              "property",
+              "value",
+              "unit",
+              "scopeId",
+              "gameVersion",
+              "verifiedAt",
+              "status",
+              "sourceIds",
+              "lineageIds",
+              "methodologyId",
+              "rationale",
+              "reviewStatus",
+              "dependencyIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 10000
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "subjectId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "targetStat": {
+                "type": "string",
+                "minLength": 1
+              },
+              "conditionId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "parameterClaimId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operation": {
+                "enum": [
+                  "add",
+                  "multiply",
+                  "replace",
+                  "cap_min",
+                  "cap_max"
+                ]
+              },
+              "stageId": {
+                "type": "string",
+                "minLength": 1
+              },
+              "stackingGroup": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "stackingPolicy": {
+                "enum": [
+                  "sum",
+                  "product",
+                  "max",
+                  "exclusive",
+                  "custom_verified"
+                ]
+              },
+              "limitClaimId": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "evidenceIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "maxItems": 10000
+              }
+            },
+            "required": [
+              "id",
+              "subjectId",
+              "targetStat",
+              "conditionId",
+              "parameterClaimId",
+              "operation",
+              "stageId",
+              "stackingGroup",
+              "stackingPolicy",
+              "limitClaimId",
+              "evidenceIds"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 10000
+        },
+        "reviewerId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "revision",
+        "gameVersion",
+        "scopeId",
+        "methodologyId",
+        "stageIds",
+        "statUnits",
+        "conditions",
+        "claims",
+        "rules",
+        "reviewerId",
+        "reviewedAt",
+        "rationale"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

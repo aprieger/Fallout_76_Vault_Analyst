@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Knowledge release manifest v2",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 2
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ruleset": {
+      "type": "string",
+      "pattern": "^rulesets/[a-zA-Z0-9][a-zA-Z0-9.-]*$"
+    },
+    "hashes": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9./-]*$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "minProperties": 17,
+      "maxProperties": 17
+    },
+    "predecessor": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9.-]*$"
+    },
+    "publishedAt": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "revision",
+    "ruleset",
+    "hashes",
+    "predecessor",
+    "publishedAt"
+  ],
+  "additionalProperties": false
+}

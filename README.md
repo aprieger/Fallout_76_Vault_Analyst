@@ -109,3 +109,7 @@ The seed is an optional reviewed source reference, not a set of approved game cl
 ## Phase 6 graphical application (0.6.0)
 
 See [PHASE6.md](PHASE6.md) for Windows startup, user guide, architecture, validation, and outstanding limitations. Run `npm ci`, `npm run build`, `npm test`, then `npm start` and open http://127.0.0.1:4176/. This is a partial local MVP, not a public deployment.
+
+### Phase 7.2 knowledge foundation
+
+See [PHASE7.2.md](PHASE7.2.md) for release status, review contract, Windows commands and outstanding live-patch evidence gate. After building, `npm run test:knowledge` runs synthetic knowledge tests; `npm run knowledge:release -- status` describes the checked-in release; `npm run knowledge:gaps -- --input PATH --aggregate` reports research priorities without imported item identities. Explicit private release publication and rollback are documented separately. Pending claims do not change legacy evaluations or enable production scoring.

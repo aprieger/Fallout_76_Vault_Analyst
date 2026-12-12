@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-11T17:17:08Z",
+  "patchStatus": "unconfirmed",
+  "gameVersion": null,
+  "inventoryRecords": 1095,
+  "evaluatedEquipment": 246,
+  "matchedEquipment": 246,
+  "effectOccurrences": 541,
+  "matchedEffects": 541,
+  "distinctMatchedEffects": 105,
+  "fourStarOccurrences": 12,
+  "conventionalEquipment": 233,
+  "definitiveConfigurationGrades": 0,
+  "gradeCoverage": 0,
+  "byCategory": {
+    "armor": {
+      "records": 105,
+      "matchedEquipment": 105,
+      "effectOccurrences": 244,
+      "matchedEffects": 244,
+      "fourStarOccurrences": 5,
+      "definitiveConfigurationGrades": 0,
+      "conventionalCombatApplicable": 105
+    },
+    "chassis": {
+      "records": 6,
+      "matchedEquipment": 6,
+      "effectOccurrences": 0,
+      "matchedEffects": 0,
+      "fourStarOccurrences": 0,
+      "definitiveConfigurationGrades": 0,
+      "conventionalCombatApplicable": 0
+    },
+    "power_armor": {
+      "records": 67,
+      "matchedEquipment": 67,
+      "effectOccurrences": 147,
+      "matchedEffects": 147,
+      "fourStarOccurrences": 5,
+      "definitiveConfigurationGrades": 0,
+      "conventionalCombatApplicable": 67
+    },
+    "protective_apparel": {
+      "records": 2,
+      "matchedEquipment": 2,
+      "effectOccurrences": 0,
+      "matchedEffects": 0,
+      "fourStarOccurrences": 0,
+      "definitiveConfigurationGrades": 0,
+      "conventionalCombatApplicable": 0
+    },
+    "underarmor": {
+      "records": 5,
+      "matchedEquipment": 5,
+      "effectOccurrences": 0,
+      "matchedEffects": 0,
+      "fourStarOccurrences": 0,
+      "definitiveConfigurationGrades": 0,
+      "conventionalCombatApplicable": 0
+    },
+    "weapon": {
+      "records": 61,
+      "matchedEquipment": 61,
+      "effectOccurrences": 150,
+      "matchedEffects": 150,
+      "fourStarOccurrences": 2,
+      "definitiveConfigurationGrades": 0,
+      "conventionalCombatApplicable": 61
+    }
+  },
+  "distinctGapCount": 2358,
+  "criticalGapCount": 1213,
+  "relatedPendingClaims": 10,
+  "researchFrequency": [
+    {
+      "effectId": "effect:r:1:unyielding",
+      "category": "armor",
+      "slot": 1,
+      "occurrences": 18,
+      "distinctItemCount": 18
+    },
+    {
+      "effectId": "effect:a:1:mutants",
+      "category": "armor",
+      "slot": 1,
+      "occurrences": 15,
+      "distinctItemCount": 15
+    },
+    {
+      "effectId": "effect:a:1:vanguards",
+      "category": "power_armor",
+      "slot": 1,
+      "occurrences": 15,
+      "distinctItemCount": 15
+    },
+    {
+      "effectId": "effect:a:1:mutants",
+      "category": "power_armor",
+      "slot": 1,
+      "occurrences": 14,
+      "distinctItemCount": 14
+    },
+    {
+      "effectId": "effect:a:1:vanguards",
+      "category": "armor",
+      "slot": 1,
+      "occurrences": 14,
+      "distinctItemCount": 14
+    },
+    {
+      "effectId": "effect:a:1:overeaters",
+      "category": "power_armor",
+      "slot": 1,
+      "occurrences": 13,
+      "distinctItemCount": 13
+    },
+    {
+      "effectId": "effect:a:1:bolstering",
+      "category": "armor",
+      "slot": 1,
+      "occurrences": 10,
+      "distinctItemCount": 10
+    },
+    {
+      "effectId": "effect:a:1:overeaters",
+      "category": "armor",
+      "slot": 1,
+      "occurrences": 10,
+      "distinctItemCount": 10
+    },
+    {
+      "effectId": "effect:a:2:hardy",
+      "category": "armor",
+      "slot": 2,
+      "occurrences": 10,
+      "distinctItemCount": 10
+    },
+    {
+      "effectId": "effect:a:1:heavyweight",
+      "category": "armor",
+      "slot": 1,
+      "occurrences": 9,
+      "distinctItemCount": 9
+    },
+    {
+      "effectId": "effect:w:1:two-shot",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 9,
+      "distinctItemCount": 9
+    },
+    {
+      "effectId": "effect:w:2:vital",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 9,
+      "distinctItemCount": 9
+    },
+    {
+      "effectId": "effect:w:2:crippling",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 8,
+      "distinctItemCount": 8
+    },
+    {
+      "effectId": "effect:w:1:juggernauts",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 7,
+      "distinctItemCount": 7
+    },
+    {
+      "effectId": "effect:w:1:quad",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 7,
+      "distinctItemCount": 7
+    },
+    {
+      "effectId": "effect:w:2:last-shot",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 7,
+      "distinctItemCount": 7
+    },
+    {
+      "effectId": "effect:w:2:rapid",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 7,
+      "distinctItemCount": 7
+    },
+    {
+      "effectId": "effect:a:1:bolstering",
+      "category": "power_armor",
+      "slot": 1,
+      "occurrences": 6,
+      "distinctItemCount": 6
+    },
+    {
+      "effectId": "effect:a:2:agility",
+      "category": "power_armor",
+      "slot": 2,
+      "occurrences": 6,
+      "distinctItemCount": 6
+    },
+    {
+      "effectId": "effect:a:2:endurance",
+      "category": "armor",
+      "slot": 2,
+      "occurrences": 6,
+      "distinctItemCount": 6
+    }
+  ],
+  "notes": [
+    "Aggregate only: canonical catalog IDs and counts, no raw export rows, character names or instance IDs.",
+    "Severity first, then stable key. Newly evaluable item count is unknown until a reviewed criterion/dependency graph exists; frequency is a separate research-priority signal, not grade coverage.",
+    "Prerequisites are research tasks, not automatically satisfied game claims. No positive/negative quality judgment is implied by a missing claim.",
+    "All production V2 grades disabled; SELL/SCRIP shadow-only and production scrap disabled.",
+    "Summary includes first 20 frequency rows; full aggregate gap report distributed separately."
+  ],
+  "releaseRevision": "7.2-knowledge.1",
+  "manifestHash": "6672db8bc37266e524d6e7c9c9d8b31ee13cc3b3d6bb9a1d5fb712a7e37872a2"
+}

@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "revision": "7.2-candidates.1",
+  "records": [
+    {
+      "id": "claim:world-pets:bloodied:full_bonus_health_pct:20261201",
+      "subjectId": "effect:w:1:bloodied",
+      "property": "full_bonus_health_pct",
+      "value": 20,
+      "unit": "pct_points",
+      "scopeId": "scope:weapon:1:bloodied:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher identifies 20% HP as the point of maximum bonus; magnitude and full health curve remain unverified.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:world-pets:rapid:charge_time_reduction_applies:20261201",
+      "subjectId": "effect:w:2:rapid",
+      "property": "charge_time_reduction_applies",
+      "value": true,
+      "unit": null,
+      "scopeId": "scope:weapon:2:rapid:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher describes an effect on charge time for charging weapons; magnitude and timing convention unknown.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:world-pets:icemens:frozen_target_damage_bonus_pct:20261201",
+      "subjectId": "effect:w:4:icemens",
+      "property": "frozen_target_damage_bonus_pct",
+      "value": 50,
+      "unit": "pct_points",
+      "scopeId": "scope:weapon:4:icemens:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher states the conditional bonus against frozen targets; stacking, duration and realized DPS unknown.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:world-pets:cryologists:cryo_damage_bonus_pct:20261201",
+      "subjectId": "effect:w:2:cryologists",
+      "property": "cryo_damage_bonus_pct",
+      "value": 30,
+      "unit": "pct_points",
+      "scopeId": "scope:weapon:2:cryologists:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher announces a 30% bonus to the corresponding damage type; damage channels and stacking still require verification.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:world-pets:pyro-technicians:fire_damage_bonus_pct:20261201",
+      "subjectId": "effect:w:2:pyro-technicians",
+      "property": "fire_damage_bonus_pct",
+      "value": 30,
+      "unit": "pct_points",
+      "scopeId": "scope:weapon:2:pyro-technicians:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher announces a 30% bonus to the corresponding damage type; damage channels and stacking still require verification.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:world-pets:poisoners:poison_damage_bonus_pct:20261201",
+      "subjectId": "effect:w:2:poisoners",
+      "property": "poison_damage_bonus_pct",
+      "value": 30,
+      "unit": "pct_points",
+      "scopeId": "scope:weapon:2:poisoners:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher announces a 30% bonus to the corresponding damage type; damage channels and stacking still require verification.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:world-pets:hazmat:radiation_damage_bonus_pct:20261201",
+      "subjectId": "effect:w:2:hazmat",
+      "property": "radiation_damage_bonus_pct",
+      "value": 30,
+      "unit": "pct_points",
+      "scopeId": "scope:weapon:2:hazmat:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher announces a 30% bonus to the corresponding damage type; radiation mapping follows provisional catalog and needs live confirmation.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:world-pets:icemens:compatibility:20261201",
+      "subjectId": "effect:w:4:icemens",
+      "property": "compatibility",
+      "value": true,
+      "unit": null,
+      "scopeId": "scope:weapon:4:icemens:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher describes broad weapon availability. Named-item, existing-roll and other specific exceptions still require review; no legality or scrap inference.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:world-pets:cryologists:compatibility:20261201",
+      "subjectId": "effect:w:2:cryologists",
+      "property": "compatibility",
+      "value": true,
+      "unit": null,
+      "scopeId": "scope:weapon:2:cryologists:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher describes broad weapon availability. Named-item, existing-roll and other specific exceptions still require review; no legality or scrap inference.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:world-pets:pyro-technicians:compatibility:20261201",
+      "subjectId": "effect:w:2:pyro-technicians",
+      "property": "compatibility",
+      "value": true,
+      "unit": null,
+      "scopeId": "scope:weapon:2:pyro-technicians:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher describes broad weapon availability. Named-item, existing-roll and other specific exceptions still require review; no legality or scrap inference.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:world-pets:poisoners:compatibility:20261201",
+      "subjectId": "effect:w:2:poisoners",
+      "property": "compatibility",
+      "value": true,
+      "unit": null,
+      "scopeId": "scope:weapon:2:poisoners:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher describes broad weapon availability. Named-item, existing-roll and other specific exceptions still require review; no legality or scrap inference.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:world-pets:hazmat:compatibility:20261201",
+      "subjectId": "effect:w:2:hazmat",
+      "property": "compatibility",
+      "value": true,
+      "unit": null,
+      "scopeId": "scope:weapon:2:hazmat:patch-fact",
+      "gameVersion": "1.7.28.12",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch"
+      ],
+      "lineageIds": [
+        "bethesda-world-pets-2026-12-01"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Publisher describes broad weapon availability. Named-item, existing-roll and other specific exceptions still require review; no legality or scrap inference.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:patch66-backwoods:mutants:damage_reduction_cap_fraction",
+      "subjectId": "effect:a:1:mutants",
+      "property": "damage_reduction_cap_fraction",
+      "value": 0.05,
+      "unit": "ratio",
+      "scopeId": "scope:armor:1:mutants:historical-patch-fact",
+      "gameVersion": "1.7.23.30",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch66-backwoods"
+      ],
+      "lineageIds": [
+        "bethesda-patch66-backwoods"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "March patch announced mutation-dependent reduction capped at 5%; slope and PA behavior require separate tests.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:patch66-backwoods:vanguards:damage_reduction_cap_fraction",
+      "subjectId": "effect:a:1:vanguards",
+      "property": "damage_reduction_cap_fraction",
+      "value": 0.1,
+      "unit": "ratio",
+      "scopeId": "scope:armor:1:vanguards:historical-patch-fact",
+      "gameVersion": "1.7.23.30",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch66-backwoods"
+      ],
+      "lineageIds": [
+        "bethesda-patch66-backwoods"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "March patch announced a maximum-HP dependent reduction cap; curve and current applicability unresolved.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:patch66-backwoods:vanguards:full_bonus_max_health_count",
+      "subjectId": "effect:a:1:vanguards",
+      "property": "full_bonus_max_health_count",
+      "value": 1000,
+      "unit": "count",
+      "scopeId": "scope:armor:1:vanguards:historical-patch-fact",
+      "gameVersion": "1.7.23.30",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch66-backwoods"
+      ],
+      "lineageIds": [
+        "bethesda-patch66-backwoods"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Historical example uses 1000 maximum HP for full reduction; not a verified current health curve.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:patch66-backwoods:bolstering:damage_reduction_cap_fraction",
+      "subjectId": "effect:a:1:bolstering",
+      "property": "damage_reduction_cap_fraction",
+      "value": 0.1,
+      "unit": "ratio",
+      "scopeId": "scope:armor:1:bolstering:historical-patch-fact",
+      "gameVersion": "1.7.23.30",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch66-backwoods"
+      ],
+      "lineageIds": [
+        "bethesda-patch66-backwoods"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Historical low-HP reduction cap, not a permanent reduction or complete formula.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:patch66-backwoods:bolstering:full_bonus_health_pct",
+      "subjectId": "effect:a:1:bolstering",
+      "property": "full_bonus_health_pct",
+      "value": 5,
+      "unit": "pct_points",
+      "scopeId": "scope:armor:1:bolstering:historical-patch-fact",
+      "gameVersion": "1.7.23.30",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch66-backwoods"
+      ],
+      "lineageIds": [
+        "bethesda-patch66-backwoods"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Historical full-bonus health threshold; no stacking or interpolation asserted.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:patch66-backwoods:overeaters:max_health_bonus_cap",
+      "subjectId": "effect:a:1:overeaters",
+      "property": "max_health_bonus_cap",
+      "value": 40,
+      "unit": "count",
+      "scopeId": "scope:armor:1:overeaters:historical-patch-fact",
+      "gameVersion": "1.7.23.30",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch66-backwoods"
+      ],
+      "lineageIds": [
+        "bethesda-patch66-backwoods"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "Historical per-piece maximum HP increase; activation curve and PA applicability require verification.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:patch70-slasher:unyielding:full_bonus_health_pct",
+      "subjectId": "effect:r:1:unyielding",
+      "property": "full_bonus_health_pct",
+      "value": 20,
+      "unit": "pct_points",
+      "scopeId": "scope:armor:1:unyielding:historical-patch-fact",
+      "gameVersion": "1.7.26.13",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch70-slasher"
+      ],
+      "lineageIds": [
+        "bethesda-patch70-slasher"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "September patch made the maximum-effect health boundary inclusive; magnitude not asserted.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    },
+    {
+      "id": "claim:patch70-slasher:unyielding:health_threshold_inclusive",
+      "subjectId": "effect:r:1:unyielding",
+      "property": "health_threshold_inclusive",
+      "value": true,
+      "unit": null,
+      "scopeId": "scope:armor:1:unyielding:historical-patch-fact",
+      "gameVersion": "1.7.26.13",
+      "verifiedAt": null,
+      "status": "provisional",
+      "sourceIds": [
+        "patch70-slasher"
+      ],
+      "lineageIds": [
+        "bethesda-patch70-slasher"
+      ],
+      "methodologyId": "patch-fact-extraction-v1",
+      "rationale": "September patch changed boundary inclusion; other thresholds and live behavior must be reviewed.",
+      "reviewStatus": "pending",
+      "dependencyIds": [],
+      "reviewerId": null,
+      "reviewedAt": null
+    }
+  ]
+}
