@@ -1,0 +1,2319 @@
+{
+  "schemaVersion": 1,
+  "productionEligible": false,
+  "grade": null,
+  "importGameVersion": null,
+  "records": 61,
+  "baseObservations": [
+    {
+      "equipmentId": "weapon:10mm-pistol",
+      "level": 45,
+      "fireMode": "single-fire",
+      "records": 2,
+      "damage": {
+        "count": 2,
+        "min": 75.07499694824219,
+        "max": 75.07499694824219
+      },
+      "rate": {
+        "count": 2,
+        "min": 43,
+        "max": 43
+      },
+      "capacity": {
+        "count": 2,
+        "min": 12,
+        "max": 48
+      },
+      "ap": {
+        "count": 2,
+        "min": 15,
+        "max": 15
+      },
+      "range": {
+        "count": 2,
+        "min": 119,
+        "max": 119
+      },
+      "accuracy": {
+        "count": 2,
+        "min": 82,
+        "max": 82
+      }
+    },
+    {
+      "equipmentId": "weapon:10mm-submachine-gun",
+      "level": 50,
+      "fireMode": "automatic",
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 55.40099716186523,
+        "max": 55.40099716186523
+      },
+      "rate": {
+        "count": 1,
+        "min": 82,
+        "max": 82
+      },
+      "capacity": {
+        "count": 1,
+        "min": 30,
+        "max": 30
+      },
+      "ap": {
+        "count": 1,
+        "min": 13,
+        "max": 13
+      },
+      "range": {
+        "count": 1,
+        "min": 90,
+        "max": 90
+      },
+      "accuracy": {
+        "count": 1,
+        "min": 85,
+        "max": 85
+      }
+    },
+    {
+      "equipmentId": "weapon:44-pistol",
+      "level": 45,
+      "fireMode": "single-fire",
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 254.7824859619141,
+        "max": 254.7824859619141
+      },
+      "rate": {
+        "count": 1,
+        "min": 6,
+        "max": 6
+      },
+      "capacity": {
+        "count": 1,
+        "min": 6,
+        "max": 6
+      },
+      "ap": {
+        "count": 1,
+        "min": 18,
+        "max": 18
+      },
+      "range": {
+        "count": 1,
+        "min": 105,
+        "max": 105
+      },
+      "accuracy": {
+        "count": 1,
+        "min": 62,
+        "max": 62
+      }
+    },
+    {
+      "equipmentId": "weapon:all-rise",
+      "level": 50,
+      "fireMode": null,
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 830.614990234375,
+        "max": 830.614990234375
+      },
+      "rate": {
+        "count": 0,
+        "min": null,
+        "max": null
+      },
+      "capacity": {
+        "count": 0,
+        "min": null,
+        "max": null
+      },
+      "ap": {
+        "count": 1,
+        "min": 52,
+        "max": 52
+      },
+      "range": {
+        "count": 0,
+        "min": null,
+        "max": null
+      },
+      "accuracy": {
+        "count": 0,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "equipmentId": "weapon:auto-grenade-launcher",
+      "level": 50,
+      "fireMode": "automatic",
+      "records": 3,
+      "damage": {
+        "count": 3,
+        "min": 251.9400024414062,
+        "max": 251.9400024414062
+      },
+      "rate": {
+        "count": 3,
+        "min": 16,
+        "max": 20
+      },
+      "capacity": {
+        "count": 3,
+        "min": 12,
+        "max": 12
+      },
+      "ap": {
+        "count": 3,
+        "min": 18,
+        "max": 18
+      },
+      "range": {
+        "count": 3,
+        "min": 219,
+        "max": 219
+      },
+      "accuracy": {
+        "count": 3,
+        "min": 69,
+        "max": 72
+      }
+    },
+    {
+      "equipmentId": "weapon:broadsider",
+      "level": 45,
+      "fireMode": "single-fire",
+      "records": 3,
+      "damage": {
+        "count": 3,
+        "min": 706.8599853515625,
+        "max": 1096.672485351562
+      },
+      "rate": {
+        "count": 3,
+        "min": 3,
+        "max": 20
+      },
+      "capacity": {
+        "count": 3,
+        "min": 1,
+        "max": 4
+      },
+      "ap": {
+        "count": 3,
+        "min": 18,
+        "max": 18
+      },
+      "range": {
+        "count": 3,
+        "min": 206,
+        "max": 206
+      },
+      "accuracy": {
+        "count": 3,
+        "min": 45,
+        "max": 60
+      }
+    },
+    {
+      "equipmentId": "weapon:bunker-buster",
+      "level": 50,
+      "fireMode": "single-fire",
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 1277.0625,
+        "max": 1277.0625
+      },
+      "rate": {
+        "count": 1,
+        "min": 7,
+        "max": 7
+      },
+      "capacity": {
+        "count": 1,
+        "min": 3,
+        "max": 3
+      },
+      "ap": {
+        "count": 1,
+        "min": 38,
+        "max": 38
+      },
+      "range": {
+        "count": 1,
+        "min": 245,
+        "max": 245
+      },
+      "accuracy": {
+        "count": 1,
+        "min": 45,
+        "max": 45
+      }
+    },
+    {
+      "equipmentId": "weapon:combat-shotgun",
+      "level": 50,
+      "fireMode": "single-fire",
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 325.9949951171875,
+        "max": 325.9949951171875
+      },
+      "rate": {
+        "count": 1,
+        "min": 20,
+        "max": 20
+      },
+      "capacity": {
+        "count": 1,
+        "min": 8,
+        "max": 8
+      },
+      "ap": {
+        "count": 1,
+        "min": 18,
+        "max": 18
+      },
+      "range": {
+        "count": 1,
+        "min": 95,
+        "max": 95
+      },
+      "accuracy": {
+        "count": 1,
+        "min": 44,
+        "max": 44
+      }
+    },
+    {
+      "equipmentId": "weapon:cryolator",
+      "level": 45,
+      "fireMode": "automatic",
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 49.39999771118164,
+        "max": 49.39999771118164
+      },
+      "rate": {
+        "count": 1,
+        "min": 91,
+        "max": 91
+      },
+      "capacity": {
+        "count": 1,
+        "min": 60,
+        "max": 60
+      },
+      "ap": {
+        "count": 1,
+        "min": 10,
+        "max": 10
+      },
+      "range": {
+        "count": 1,
+        "min": 62,
+        "max": 62
+      },
+      "accuracy": {
+        "count": 1,
+        "min": 86,
+        "max": 86
+      }
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "level": 45,
+      "fireMode": "single-fire",
+      "records": 5,
+      "damage": {
+        "count": 5,
+        "min": 302.1000061035156,
+        "max": 451.1625061035156
+      },
+      "rate": {
+        "count": 5,
+        "min": 25,
+        "max": 25
+      },
+      "capacity": {
+        "count": 5,
+        "min": 2,
+        "max": 8
+      },
+      "ap": {
+        "count": 5,
+        "min": 26,
+        "max": 26
+      },
+      "range": {
+        "count": 5,
+        "min": 67,
+        "max": 67
+      },
+      "accuracy": {
+        "count": 5,
+        "min": 44,
+        "max": 44
+      }
+    },
+    {
+      "equipmentId": "weapon:drill",
+      "level": 50,
+      "fireMode": null,
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 33.20000076293945,
+        "max": 33.20000076293945
+      },
+      "rate": {
+        "count": 0,
+        "min": null,
+        "max": null
+      },
+      "capacity": {
+        "count": 0,
+        "min": null,
+        "max": null
+      },
+      "ap": {
+        "count": 1,
+        "min": 8,
+        "max": 8
+      },
+      "range": {
+        "count": 0,
+        "min": null,
+        "max": null
+      },
+      "accuracy": {
+        "count": 0,
+        "min": null,
+        "max": null
+      }
+    },
+    {
+      "equipmentId": "weapon:flamer",
+      "level": 50,
+      "fireMode": "automatic",
+      "records": 2,
+      "damage": {
+        "count": 2,
+        "min": 159.8999938964844,
+        "max": 159.8999938964844
+      },
+      "rate": {
+        "count": 2,
+        "min": 91,
+        "max": 91
+      },
+      "capacity": {
+        "count": 2,
+        "min": 100,
+        "max": 400
+      },
+      "ap": {
+        "count": 2,
+        "min": 10,
+        "max": 10
+      },
+      "range": {
+        "count": 2,
+        "min": 62,
+        "max": 62
+      },
+      "accuracy": {
+        "count": 2,
+        "min": 86,
+        "max": 86
+      }
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "fireMode": "automatic",
+      "records": 5,
+      "damage": {
+        "count": 5,
+        "min": 22.75,
+        "max": 22.75
+      },
+      "rate": {
+        "count": 5,
+        "min": 182,
+        "max": 227
+      },
+      "capacity": {
+        "count": 5,
+        "min": 500,
+        "max": 2000
+      },
+      "ap": {
+        "count": 5,
+        "min": 8,
+        "max": 8
+      },
+      "range": {
+        "count": 5,
+        "min": 198,
+        "max": 198
+      },
+      "accuracy": {
+        "count": 5,
+        "min": 89,
+        "max": 90
+      }
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "level": 50,
+      "fireMode": "automatic",
+      "records": 4,
+      "damage": {
+        "count": 4,
+        "min": 50.91799926757812,
+        "max": 55.72000122070312
+      },
+      "rate": {
+        "count": 4,
+        "min": 91,
+        "max": 114
+      },
+      "capacity": {
+        "count": 4,
+        "min": 500,
+        "max": 500
+      },
+      "ap": {
+        "count": 4,
+        "min": 9,
+        "max": 14
+      },
+      "range": {
+        "count": 4,
+        "min": 169,
+        "max": 169
+      },
+      "accuracy": {
+        "count": 4,
+        "min": 86,
+        "max": 87
+      }
+    },
+    {
+      "equipmentId": "weapon:gauss-rifle",
+      "level": 45,
+      "fireMode": "other",
+      "records": 2,
+      "damage": {
+        "count": 2,
+        "min": 134.9985046386719,
+        "max": 134.9985046386719
+      },
+      "rate": {
+        "count": 2,
+        "min": 67,
+        "max": 67
+      },
+      "capacity": {
+        "count": 2,
+        "min": 15,
+        "max": 60
+      },
+      "ap": {
+        "count": 2,
+        "min": 36,
+        "max": 36
+      },
+      "range": {
+        "count": 2,
+        "min": 386,
+        "max": 386
+      },
+      "accuracy": {
+        "count": 2,
+        "min": 45,
+        "max": 45
+      }
+    },
+    {
+      "equipmentId": "weapon:hunting-rifle",
+      "level": 50,
+      "fireMode": "single-fire",
+      "records": 3,
+      "damage": {
+        "count": 3,
+        "min": 333.4499816894531,
+        "max": 333.4499816894531
+      },
+      "rate": {
+        "count": 3,
+        "min": 3,
+        "max": 4
+      },
+      "capacity": {
+        "count": 3,
+        "min": 5,
+        "max": 5
+      },
+      "ap": {
+        "count": 3,
+        "min": 28,
+        "max": 28
+      },
+      "range": {
+        "count": 3,
+        "min": 245,
+        "max": 245
+      },
+      "accuracy": {
+        "count": 3,
+        "min": 76,
+        "max": 77
+      }
+    },
+    {
+      "equipmentId": "weapon:laser-gun",
+      "level": 45,
+      "fireMode": "single-fire",
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 68.479995727539,
+        "max": 68.479995727539
+      },
+      "rate": {
+        "count": 1,
+        "min": 40,
+        "max": 40
+      },
+      "capacity": {
+        "count": 1,
+        "min": 20,
+        "max": 20
+      },
+      "ap": {
+        "count": 1,
+        "min": 16,
+        "max": 16
+      },
+      "range": {
+        "count": 1,
+        "min": 145,
+        "max": 145
+      },
+      "accuracy": {
+        "count": 1,
+        "min": 86,
+        "max": 86
+      }
+    },
+    {
+      "equipmentId": "weapon:lever-action-rifle",
+      "level": 45,
+      "fireMode": "single-fire",
+      "records": 2,
+      "damage": {
+        "count": 2,
+        "min": 207.4799957275391,
+        "max": 207.4799957275391
+      },
+      "rate": {
+        "count": 2,
+        "min": 5,
+        "max": 6
+      },
+      "capacity": {
+        "count": 2,
+        "min": 6,
+        "max": 6
+      },
+      "ap": {
+        "count": 2,
+        "min": 26,
+        "max": 26
+      },
+      "range": {
+        "count": 2,
+        "min": 219,
+        "max": 219
+      },
+      "accuracy": {
+        "count": 2,
+        "min": 78,
+        "max": 78
+      }
+    },
+    {
+      "equipmentId": "weapon:light-machine-gun",
+      "level": 50,
+      "fireMode": "automatic",
+      "records": 2,
+      "damage": {
+        "count": 2,
+        "min": 42.30000305175781,
+        "max": 42.30000305175781
+      },
+      "rate": {
+        "count": 2,
+        "min": 122,
+        "max": 122
+      },
+      "capacity": {
+        "count": 2,
+        "min": 100,
+        "max": 100
+      },
+      "ap": {
+        "count": 2,
+        "min": 10,
+        "max": 10
+      },
+      "range": {
+        "count": 2,
+        "min": 224,
+        "max": 224
+      },
+      "accuracy": {
+        "count": 2,
+        "min": 85,
+        "max": 85
+      }
+    },
+    {
+      "equipmentId": "weapon:minigun",
+      "level": 45,
+      "fireMode": "automatic",
+      "records": 2,
+      "damage": {
+        "count": 2,
+        "min": 25.22999954223633,
+        "max": 41.54249954223633
+      },
+      "rate": {
+        "count": 2,
+        "min": 182,
+        "max": 227
+      },
+      "capacity": {
+        "count": 2,
+        "min": 500,
+        "max": 500
+      },
+      "ap": {
+        "count": 2,
+        "min": 8,
+        "max": 8
+      },
+      "range": {
+        "count": 2,
+        "min": 241,
+        "max": 241
+      },
+      "accuracy": {
+        "count": 2,
+        "min": 88,
+        "max": 89
+      }
+    },
+    {
+      "equipmentId": "weapon:missile-launcher",
+      "level": 50,
+      "fireMode": "single-fire",
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 1641.9375,
+        "max": 1641.9375
+      },
+      "rate": {
+        "count": 1,
+        "min": 3,
+        "max": 3
+      },
+      "capacity": {
+        "count": 1,
+        "min": 1,
+        "max": 1
+      },
+      "ap": {
+        "count": 1,
+        "min": 25,
+        "max": 25
+      },
+      "range": {
+        "count": 1,
+        "min": 245,
+        "max": 245
+      },
+      "accuracy": {
+        "count": 1,
+        "min": 44,
+        "max": 44
+      }
+    },
+    {
+      "equipmentId": "weapon:plasma-gun",
+      "level": 45,
+      "fireMode": "single-fire",
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 94.83599853515625,
+        "max": 94.83599853515625
+      },
+      "rate": {
+        "count": 1,
+        "min": 33,
+        "max": 33
+      },
+      "capacity": {
+        "count": 1,
+        "min": 18,
+        "max": 18
+      },
+      "ap": {
+        "count": 1,
+        "min": 16,
+        "max": 16
+      },
+      "range": {
+        "count": 1,
+        "min": 88,
+        "max": 88
+      },
+      "accuracy": {
+        "count": 1,
+        "min": 86,
+        "max": 86
+      }
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "fireMode": "single-fire",
+      "records": 4,
+      "damage": {
+        "count": 4,
+        "min": 171.8550109863281,
+        "max": 268.04248046875
+      },
+      "rate": {
+        "count": 4,
+        "min": 25,
+        "max": 25
+      },
+      "capacity": {
+        "count": 4,
+        "min": 16,
+        "max": 16
+      },
+      "ap": {
+        "count": 4,
+        "min": 17,
+        "max": 17
+      },
+      "range": {
+        "count": 4,
+        "min": 159,
+        "max": 159
+      },
+      "accuracy": {
+        "count": 4,
+        "min": 73,
+        "max": 79
+      }
+    },
+    {
+      "equipmentId": "weapon:submachine-gun",
+      "level": 45,
+      "fireMode": "automatic",
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 62.39999771118164,
+        "max": 62.39999771118164
+      },
+      "rate": {
+        "count": 1,
+        "min": 75,
+        "max": 75
+      },
+      "capacity": {
+        "count": 1,
+        "min": 50,
+        "max": 50
+      },
+      "ap": {
+        "count": 1,
+        "min": 15,
+        "max": 15
+      },
+      "range": {
+        "count": 1,
+        "min": 183,
+        "max": 183
+      },
+      "accuracy": {
+        "count": 1,
+        "min": 84,
+        "max": 84
+      }
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "fireMode": "single-fire",
+      "records": 6,
+      "damage": {
+        "count": 6,
+        "min": 131.8899993896484,
+        "max": 230.8074951171875
+      },
+      "rate": {
+        "count": 6,
+        "min": 20,
+        "max": 20
+      },
+      "capacity": {
+        "count": 6,
+        "min": 15,
+        "max": 15
+      },
+      "ap": {
+        "count": 6,
+        "min": 17,
+        "max": 17
+      },
+      "range": {
+        "count": 6,
+        "min": 186,
+        "max": 186
+      },
+      "accuracy": {
+        "count": 6,
+        "min": 84,
+        "max": 87
+      }
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "level": 45,
+      "fireMode": "automatic",
+      "records": 4,
+      "damage": {
+        "count": 4,
+        "min": 30.10199928283691,
+        "max": 30.10199928283691
+      },
+      "rate": {
+        "count": 4,
+        "min": 182,
+        "max": 182
+      },
+      "capacity": {
+        "count": 4,
+        "min": 500,
+        "max": 2000
+      },
+      "ap": {
+        "count": 4,
+        "min": 14,
+        "max": 14
+      },
+      "range": {
+        "count": 4,
+        "min": 298,
+        "max": 298
+      },
+      "accuracy": {
+        "count": 4,
+        "min": 90,
+        "max": 90
+      }
+    },
+    {
+      "equipmentId": "weapon:ultracite-laser-gun",
+      "level": 50,
+      "fireMode": "single-fire",
+      "records": 1,
+      "damage": {
+        "count": 1,
+        "min": 156.8175048828125,
+        "max": 156.8175048828125
+      },
+      "rate": {
+        "count": 1,
+        "min": 40,
+        "max": 40
+      },
+      "capacity": {
+        "count": 1,
+        "min": 20,
+        "max": 20
+      },
+      "ap": {
+        "count": 1,
+        "min": 14,
+        "max": 14
+      },
+      "range": {
+        "count": 1,
+        "min": 152,
+        "max": 152
+      },
+      "accuracy": {
+        "count": 1,
+        "min": 82,
+        "max": 82
+      }
+    }
+  ],
+  "effects": [
+    {
+      "effectId": "effect:w:1:anti-armor",
+      "occurrences": 5,
+      "observations": [
+        {
+          "parameters": {
+            "armorPenetrationPct": 50
+          },
+          "count": 5,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:aristocrats",
+      "occurrences": 5,
+      "observations": [
+        {
+          "parameters": {
+            "maximumDamagePct": 50,
+            "displayedCurrentDamagePct": 50
+          },
+          "count": 5,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:bloodied",
+      "occurrences": 5,
+      "observations": [
+        {
+          "parameters": {
+            "maximumDamagePct": 130,
+            "displayedCurrentDamagePct": 89
+          },
+          "count": 5,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:executioners",
+      "occurrences": 4,
+      "observations": [
+        {
+          "parameters": {
+            "damagePct": 50,
+            "targetHealthBelowPct": 40
+          },
+          "count": 4,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "provisional",
+              "metric": "advertised_damage_bonus",
+              "value": 0,
+              "unit": "pct_points",
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "provisional",
+              "metric": "advertised_damage_bonus",
+              "value": 50,
+              "unit": "pct_points",
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:ferals",
+      "occurrences": 1,
+      "observations": [
+        {
+          "parameters": null,
+          "count": 1,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:furious",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "damagePerStackPct": 5,
+            "additionalMaxStacks": 9
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:gourmands",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "maximumDamagePct": 40,
+            "displayedCurrentDamagePct": 0
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:hunters",
+      "occurrences": 1,
+      "observations": [
+        {
+          "parameters": {
+            "animalDamagePct": 50
+          },
+          "count": 1,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:instigating",
+      "occurrences": 6,
+      "observations": [
+        {
+          "parameters": {
+            "damagePct": 50,
+            "targetHealthAbovePct": 60
+          },
+          "count": 6,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "provisional",
+              "metric": "advertised_damage_bonus",
+              "value": 50,
+              "unit": "pct_points",
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "provisional",
+              "metric": "advertised_damage_bonus",
+              "value": 0,
+              "unit": "pct_points",
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:juggernauts",
+      "occurrences": 7,
+      "observations": [
+        {
+          "parameters": {
+            "maximumDamagePct": 100,
+            "displayedCurrentDamagePct": 14
+          },
+          "count": 7,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:junkies",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "maximumDamagePct": 100,
+            "displayedCurrentDamagePct": 0
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:mutants",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "maximumDamagePct": 50,
+            "displayedCurrentDamagePct": 5
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:quad",
+      "occurrences": 7,
+      "observations": [
+        {
+          "parameters": {
+            "capacityBonusPct": 300
+          },
+          "count": 7,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:stalkers",
+      "occurrences": 1,
+      "observations": [
+        {
+          "parameters": {
+            "sneakDamagePct": 100
+          },
+          "count": 1,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "provisional",
+              "metric": "advertised_sneak_damage_bonus",
+              "value": 0,
+              "unit": "pct_points",
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "provisional",
+              "metric": "advertised_sneak_damage_bonus",
+              "value": 100,
+              "unit": "pct_points",
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:two-shot",
+      "occurrences": 9,
+      "observations": [
+        {
+          "parameters": {
+            "additionalProjectiles": 1,
+            "damageBonusPct": 75
+          },
+          "count": 9,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:1:vampires",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "healPct": 2,
+            "durationSeconds": 2
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:2:bashers",
+      "occurrences": 4,
+      "observations": [
+        {
+          "parameters": {
+            "bashDamagePct": 50
+          },
+          "count": 4,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:2:crippling",
+      "occurrences": 8,
+      "observations": [
+        {
+          "parameters": {
+            "limbDamagePct": 50
+          },
+          "count": 8,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:2:explosive",
+      "occurrences": 5,
+      "observations": [
+        {
+          "parameters": {
+            "explosionWeaponDamagePct": 20
+          },
+          "count": 5,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:2:heavy-hitters",
+      "occurrences": 1,
+      "observations": [
+        {
+          "parameters": {
+            "powerAttackDamagePct": 40
+          },
+          "count": 1,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:2:hitmans",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "aimingDamagePct": 25
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "provisional",
+              "metric": "advertised_aim_damage_bonus",
+              "value": 25,
+              "unit": "pct_points",
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "provisional",
+              "metric": "advertised_aim_damage_bonus",
+              "value": 25,
+              "unit": "pct_points",
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:2:inertial",
+      "occurrences": 3,
+      "observations": [
+        {
+          "parameters": {
+            "apOnKill": 15
+          },
+          "count": 3,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:2:last-shot",
+      "occurrences": 7,
+      "observations": [
+        {
+          "parameters": {
+            "activationChancePct": 25,
+            "damageBonusPct": 100
+          },
+          "count": 7,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "provisional",
+              "metric": "advertised_expected_final_round_bonus",
+              "value": 0,
+              "unit": "pct_points",
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "provisional",
+              "metric": "advertised_expected_final_round_bonus",
+              "value": 25,
+              "unit": "pct_points",
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:2:rapid",
+      "occurrences": 7,
+      "observations": [
+        {
+          "parameters": {
+            "weaponSpeedPct": 25
+          },
+          "count": 7,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:2:steady",
+      "occurrences": 1,
+      "observations": [
+        {
+          "parameters": {
+            "stationaryMeleeDamagePct": 25
+          },
+          "count": 1,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:2:v-a-t-s-enhanced",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "vatsHitChanceBonusPct": 50
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:2:vital",
+      "occurrences": 9,
+      "observations": [
+        {
+          "parameters": {
+            "criticalDamagePct": 50
+          },
+          "count": 9,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "provisional",
+              "metric": "advertised_critical_damage_bonus",
+              "value": 0,
+              "unit": "pct_points",
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "provisional",
+              "metric": "advertised_critical_damage_bonus",
+              "value": 50,
+              "unit": "pct_points",
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:agility",
+      "occurrences": 1,
+      "observations": [
+        {
+          "parameters": {
+            "specialPoints": 3
+          },
+          "count": 1,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:charisma",
+      "occurrences": 3,
+      "observations": [
+        {
+          "parameters": {
+            "specialPoints": 3
+          },
+          "count": 3,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:defenders",
+      "occurrences": 1,
+      "observations": [
+        {
+          "parameters": {
+            "autoBlockChancePct": 40
+          },
+          "count": 1,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:durability",
+      "occurrences": 3,
+      "observations": [
+        {
+          "parameters": {
+            "breakSlowerPct": 50
+          },
+          "count": 3,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:ghosts",
+      "occurrences": 4,
+      "observations": [
+        {
+          "parameters": {
+            "activationChancePct": 10,
+            "durationSeconds": 2
+          },
+          "count": 4,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:glowing",
+      "occurrences": 1,
+      "observations": [
+        {
+          "parameters": null,
+          "count": 1,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:intelligence",
+      "occurrences": 4,
+      "observations": [
+        {
+          "parameters": {
+            "specialPoints": 3
+          },
+          "count": 4,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:lightweight",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "weightReductionPct": 90
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:luck",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "specialPoints": 3
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:lucky",
+      "occurrences": 4,
+      "observations": [
+        {
+          "parameters": {
+            "criticalChargeBonus": 15
+          },
+          "count": 4,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:nimble",
+      "occurrences": 1,
+      "observations": [
+        {
+          "parameters": {
+            "aimMovementSpeedBonusPct": 100
+          },
+          "count": 1,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:perception",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "specialPoints": 3
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:resilient",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "reloadResistanceBonus": 500
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:steadfast",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "aimDamageResistanceBonus": 50
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:swift",
+      "occurrences": 5,
+      "observations": [
+        {
+          "parameters": {
+            "reloadSpeedBonusPct": 15
+          },
+          "count": 5,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:3:v-a-t-s-optimized",
+      "occurrences": 1,
+      "observations": [
+        {
+          "parameters": {
+            "apCostReductionPct": 35
+          },
+          "count": 1,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "effectId": "effect:w:4:polished",
+      "occurrences": 2,
+      "observations": [
+        {
+          "parameters": {
+            "maximumDamagePct": 60,
+            "conditionAbovePct": 100,
+            "displayedCurrentDamagePct": 0
+          },
+          "count": 2,
+          "conditionalExamples": [
+            {
+              "id": "target-75",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            },
+            {
+              "id": "target-25",
+              "status": "unknown",
+              "metric": null,
+              "value": null,
+              "unit": null,
+              "productionEligible": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Card values are displayed, potentially adjusted, not clean base stats.",
+    "No DPS, cross-weapon ranking, or legendary reapplication inferred.",
+    "Effect parameters are advertised observations, not verified mechanics. Export patch attribution is unknown."
+  ]
+}

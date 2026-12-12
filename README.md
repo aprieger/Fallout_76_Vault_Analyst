@@ -117,3 +117,7 @@ See [PHASE7.2.md](PHASE7.2.md) for release status, review contract, Windows comm
 ## Phase 7.3 weapon evaluation preview
 
 See [PHASE7.3.md](PHASE7.3.md) for implementation, Windows verification and outstanding acceptance gates. `npm run test:weapons` exercises synthetic reviewed-reference models. `npm run weapon:coverage -- "C:\private\itemsmod.ini"` reports actual aggregate coverage; add `--gaps` for detailed canonical research questions (not private rows). Production weapon grading remains disabled pending verified game knowledge and benchmark calibration. Existing actions and protections are unchanged.
+
+### Phase 7.3.2 observational weapon evidence
+
+Run `npm run weapon:observe -- FILE` for aggregate displayed statistics, parsed advertised legendary parameters and narrow hypothetical conditional examples. This output is not production scoring, clean base stats, or verified DPS. See `PHASE7.3.2.md`. Treat inventory-specific aggregate output as private if sharing externally.

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "revision": "7.3.2-candidates.1",
+  "targetObservedClientVersion": "1.7.28.16",
+  "productionEligible": false,
+  "reviewStatus": "pending",
+  "sources": [
+    {"id":"publisher-world-pets","url":"https://bethesda.net/en-US/news/fallout-76-world-pets-release-notes","date":"2026-12-01","lineage":"bethesda","scope":"pre-hotfix publisher changes"},
+    {"id":"steam-hotfix","url":"https://steamdb.info/patchnotes/27263464/","date":"2026-12-10","lineage":"steam-build-tracking","scope":"deployment and changed file metadata"},
+    {"id":"nuka-descriptions","url":"https://nukaknights.com/articles/legendary-mods-all-descriptions-and-usages.html","date":"2026-06-24","lineage":"nuka-knights","scope":"historical descriptions, independence from game cards not established"},
+    {"id":"older-calculator","url":"https://github.com/SergeyVorobiev/F76Damage","date":null,"lineage":"f76damage","scope":"historical calculation method; spreadsheet deprecated"},
+    {"id":"historical-publisher","url":"https://bethesda.net/en-US/news/fallout-76-gone-fission-release-notes","date":null,"lineage":"bethesda","scope":"historical base damage changes, supersession not resolved"},
+    {"id":"historical-wiki","url":"https://fallout.fandom.com/wiki/Fallout_76_weapons/Comparison","date":null,"lineage":"wiki","scope":"historical weapon table; exact patch unknown"}
+  ],
+  "observations": [
+    {"subjectId":"effect:w:1:bloodied","property":"health_bonus_floor_pct","value":20,"sourceId":"publisher-world-pets","status":"pending","limitation":"Does not specify curve or post-hotfix continuity."},
+    {"subjectId":"effect:w:2:rapid","property":"affects_charge_time","value":true,"sourceId":"publisher-world-pets","status":"pending","limitation":"Exact factor and applicable configurations unknown."},
+    {"subjectId":"weapon:plasma-gun","property":"split_damage_mod_adjustment_fix","value":true,"sourceId":"publisher-world-pets","status":"pending","limitation":"No formula or complete affected mod list."},
+    {"subjectId":"effect:w:1:two-shot","property":"historical_damage_bonus_pct","value":25,"sourceId":"older-calculator","status":"historical","limitation":"Inventory wording now advertises 75%; old formula must not be applied."},
+    {"subjectId":"effect:w:1:anti-armor","property":"historical_advertised_penetration_pct","value":50,"sourceId":"nuka-descriptions","status":"historical","limitation":"Matches export wording; stacking and patch still unknown."},
+    {"subjectId":"effect:w:1:executioners","property":"historical_advertised_target_threshold_pct","value":40,"sourceId":"nuka-descriptions","status":"historical","limitation":"Matches export wording; exact damage stage unknown."},
+    {"subjectId":"effect:w:1:instigating","property":"historical_advertised_target_threshold_pct","value":60,"sourceId":"nuka-descriptions","status":"historical","limitation":"Matches export wording; exact damage stage unknown."},
+    {"subjectId":"weapon:railway-rifle","property":"historical_base_damage","value":112,"sourceId":"historical-publisher","status":"historical","limitation":"Not a current-patch clean base claim."},
+    {"subjectId":"weapon:tesla-rifle","property":"historical_base_damage","value":112,"sourceId":"historical-publisher","status":"historical","limitation":"Not a current-patch clean base claim."},
+    {"subjectId":"weapon:railway-rifle","property":"historical_capacity","value":10,"sourceId":"historical-wiki","status":"historical","limitation":"Observed exported capacity is 16; configuration and patch differences unresolved."},
+    {"subjectId":"weapon:tesla-rifle","property":"historical_capacity","value":15,"sourceId":"historical-wiki","status":"historical","limitation":"Matches displayed capacity but not proof of clean base."}
+  ],
+  "acquisitionLeads": [
+    {"url":"https://github.com/arquxx/fo76datamineTOOL","purpose":"Local versioned extraction of WEAP and OMOD records; third-party tool not audited or executed."},
+    {"url":"https://github.com/fwdekker/fo76-dumps","purpose":"Release-tagged data dumps; Bethesda owns extracted content; do not redistribute raw assets."},
+    {"url":"https://github.com/SergeyVorobiev/F76RDamageCalc","purpose":"Compare methodology only; current patch and source independence not established."}
+  ]
+}
