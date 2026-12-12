@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "revision": "7.3-weapon-research.1",
+  "revision": "7.3-weapon-research.2",
   "status": "pending_review",
   "productionEligible": false,
-  "asOf": "2026-12-12T06:32:00Z",
+  "asOf": "2026-12-12T07:20:00Z",
   "activeKnowledgeRevision": "7.2-knowledge.1",
   "patchTracking": {
     "lastPublisherVersion": "1.7.28.12",
@@ -13,7 +13,9 @@
     "steamPreviousBuildId": "27045264",
     "liveGameVersion": null,
     "status": "unconfirmed",
-    "rationale": "Steam distribution build identifiers are not client version strings and do not establish server-side weapon mechanics. Obtain a current client version and patch-specific measurements."
+    "rationale": "User supplied matching executable file and product versions; independent mod changelog corroborates Steam version. Publisher exact-version approval and server mechanics remain unconfirmed.",
+    "observedSteamClientVersion": "1.7.28.16",
+    "localObservationDate": "2026-12-12"
   },
   "sources": [
     {
@@ -55,6 +57,14 @@
       "lineageId": "steam-public-build-tracking",
       "reviewStatus": "pending",
       "reuse": "facts-and-links-only"
+    },
+    {
+      "id": "phase731-zfe",
+      "url": "https://www.nexusmods.com/fallout76/mods/4065?source_placement=requirements&tab=logs",
+      "publishedAt": null,
+      "lineageId": "zfe-mod-author",
+      "reviewStatus": "pending",
+      "reuse": "facts-and-links-only"
     }
   ],
   "observations": [
@@ -70,7 +80,7 @@
       "status": "pending",
       "fact": "The December 1 publisher version and December 10 follow-up deployment are documented; the current Steam public build has a different identifier from December 1.",
       "blockers": [
-        "Exact post-update client version",
+        "Publisher exact-version corroboration",
         "Controlled server-side mechanics check"
       ]
     },
@@ -115,6 +125,19 @@
         "Reviewed methodology and permitted reuse",
         "Legal base and effect control configurations",
         "Independent supporting evidence"
+      ]
+    },
+    {
+      "id": "local-client-version",
+      "sourceIds": [
+        "phase731-zfe",
+        "phase73-bethesda-dec10"
+      ],
+      "status": "pending",
+      "fact": "User observed FileVersion and ProductVersion 1.7.28.16; ZFE changelog independently reports matching Steam client version.",
+      "blockers": [
+        "Publisher exact-version corroboration",
+        "Server mechanics review"
       ]
     }
   ],

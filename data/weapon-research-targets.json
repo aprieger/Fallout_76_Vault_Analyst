@@ -1,0 +1,922 @@
+{
+  "schemaVersion": 1,
+  "targetObservedVersion": "1.7.28.16",
+  "productionEligible": false,
+  "sources": [
+    {
+      "id": "publisher-dec01",
+      "url": "https://bethesda.net/en-US/news/fallout-76-world-pets-release-notes",
+      "date": "2026-12-01",
+      "scope": "publisher changes, before hotfix"
+    },
+    {
+      "id": "nuka-list",
+      "url": "https://nukaknights.com/articles/legendary-mods-all-descriptions-and-usages.html",
+      "date": "2026-06-24",
+      "scope": "historical description reference"
+    },
+    {
+      "id": "wiki-ranged",
+      "url": "https://fallout.fandom.com/wiki/Fallout_76_legendary_weapon_effects",
+      "date": null,
+      "scope": "historical or undated reference"
+    },
+    {
+      "id": "index76",
+      "url": "https://index76.com/items/legendary-mods",
+      "date": null,
+      "scope": "undated discovery reference"
+    },
+    {
+      "id": "nuka-unique",
+      "url": "https://nukaknights.com/articles/unique-weapons-all-new-effects-and-sources.html",
+      "date": null,
+      "scope": "named weapon historical research"
+    }
+  ],
+  "effectTargets": [
+    {
+      "effectId": "effect:w:1:two-shot",
+      "occurrences": 9,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Projectile count, per-projectile damage, explosive and multi-projectile exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:2:vital",
+      "occurrences": 9,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Critical-only bonus, critical formula and target resistance",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:2:crippling",
+      "occurrences": 8,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Limb damage versus health damage and cripple-dependent interactions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:juggernauts",
+      "occurrences": 7,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Health curve, cap and damage stage",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:quad",
+      "occurrences": 7,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Capacity formula and receiver/core exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:2:last-shot",
+      "occurrences": 7,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Final-round proc probability, damage stage and multi-projectile behavior",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:2:rapid",
+      "occurrences": 7,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged",
+        "publisher-dec01"
+      ],
+      "measurementQuestion": "Fire-rate versus charge-time effects, exact magnitude and timing",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:instigating",
+      "occurrences": 6,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Full-health condition, first projectile and damage stage",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:anti-armor",
+      "occurrences": 5,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Armor penetration stacking and target mitigation",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:aristocrats",
+      "occurrences": 5,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Currency threshold curve and damage stage",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:bloodied",
+      "occurrences": 5,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged",
+        "publisher-dec01"
+      ],
+      "measurementQuestion": "Health curve, cap and damage stage",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:2:explosive",
+      "occurrences": 5,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Blast channel, radius, projectile count and native explosive exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:swift",
+      "occurrences": 5,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Reload speed versus duration and animation exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:executioners",
+      "occurrences": 4,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:2:bashers",
+      "occurrences": 4,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:ghosts",
+      "occurrences": 4,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:intelligence",
+      "occurrences": 4,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:lucky",
+      "occurrences": 4,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:2:inertial",
+      "occurrences": 3,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:charisma",
+      "occurrences": 3,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:durability",
+      "occurrences": 3,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:furious",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:gourmands",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:junkies",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:mutants",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:vampires",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:2:hitmans",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:2:v-a-t-s-enhanced",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:lightweight",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:luck",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:perception",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:resilient",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:steadfast",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:4:polished",
+      "occurrences": 2,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Condition curve, cap, repair/overrepair and damage stage",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:ferals",
+      "occurrences": 1,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:hunters",
+      "occurrences": 1,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:1:stalkers",
+      "occurrences": 1,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:2:heavy-hitters",
+      "occurrences": 1,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:2:steady",
+      "occurrences": 1,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:agility",
+      "occurrences": 1,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:defenders",
+      "occurrences": 1,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:glowing",
+      "occurrences": 1,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:nimble",
+      "occurrences": 1,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    },
+    {
+      "effectId": "effect:w:3:v-a-t-s-optimized",
+      "occurrences": 1,
+      "status": "pending",
+      "sourceLeads": [
+        "nuka-list",
+        "index76",
+        "wiki-ranged"
+      ],
+      "measurementQuestion": "Verify current wording, activation, parameter units, stacking and applicable weapon exceptions",
+      "approvedParameters": null
+    }
+  ],
+  "weaponTargets": [
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "records": 6,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "records": 5,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "records": 5,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "records": 4,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "records": 4,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "records": 4,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:auto-grenade-launcher",
+      "records": 3,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:broadsider",
+      "records": 3,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:hunting-rifle",
+      "records": 3,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:10mm-pistol",
+      "records": 2,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:flamer",
+      "records": 2,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:gauss-rifle",
+      "records": 2,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:lever-action-rifle",
+      "records": 2,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:light-machine-gun",
+      "records": 2,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:minigun",
+      "records": 2,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:10mm-submachine-gun",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:44-pistol",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:all-rise",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:bunker-buster",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:combat-shotgun",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:cryolator",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:drill",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:laser-gun",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:missile-launcher",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:plasma-gun",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:submachine-gun",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    },
+    {
+      "equipmentId": "weapon:ultracite-laser-gun",
+      "records": 1,
+      "status": "pending",
+      "required": [
+        "legal reference configuration",
+        "unmodified damage channels",
+        "attack timing and reload",
+        "installed modifiers",
+        "intrinsic effects",
+        "independent validation"
+      ]
+    }
+  ],
+  "notes": [
+    "Source leads are discovery references, not per-effect reviewed claims. No numerical values or grades promoted.",
+    "Publisher December 1 reports Rapid charge-time behavior; post-hotfix magnitude and timing require verification."
+  ]
+}

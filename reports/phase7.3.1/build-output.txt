@@ -1,0 +1,5 @@
+
+> vault-analyst-ingestion@0.6.0 build
+> node generate-data.mjs && tsc && node validate-data.mjs
+
+Validated pinned release, reviewed knowledge sidecar, catalog, sources, compatibility, profiles, ratings, assessments and ruleset revisions.

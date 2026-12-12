@@ -9,7 +9,7 @@ export function resolveConfiguration(item:Item):Configuration{
  const unresolved=['installed_mods','intrinsic_mechanics','stat_adjustment_state'];
  const modes=[...new Set(item.cardEntries.filter(c=>c.text==='$ATTACKMODE').map(c=>c.value))];
  // Literal exporter label, not an inference from the base name or a certification of mechanics.
- const fireMode=item.category==='weapon'&&modes.length===1&&modes[0]==='$Automatic'?'automatic':item.category==='weapon'&&modes.length===1&&modes[0]==='$Charge'?'other':null;
+ const fireMode=item.category==='weapon'&&modes.length===1&&modes[0]==='$Automatic'?'automatic':item.category==='weapon'&&modes.length===1&&modes[0]==='$Charge'?'other':item.category==='weapon'&&modes.length===1&&modes[0]==='$SingleFire'?'single-fire':null;
  if(item.category==='weapon'&&fireMode===null)unresolved.push('fire_mode');if(!equipmentId)unresolved.push('equipment_identity');if(level===null)unresolved.push('level');
  const effects:Configuration['effects']=[];if(item.stars===null||!Number.isInteger(item.stars)||item.stars<0||item.stars>4)unresolved.push('star_count');
  for(const slot of [1,2,3,4] as const){const entries=item.effects.filter(e=>e.slot===slot);if(!entries.length&&item.stars!==null&&item.stars<slot)continue;const e=entries[0];const effectId=entries.length===1&&resolved(e.match,e.canonicalId)?e.canonicalId:null;effects.push({slot,effectId});if(!effectId||item.stars===null||slot>item.stars)unresolved.push('effect_slot_'+slot);}

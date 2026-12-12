@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {resolveConfiguration} from './dist/configuration.js';
+import {weaponResearchWorklist} from './dist/weapon-research-worklist.js';
+import {syntheticItem} from './test-fixtures/phase7-knowledge.mjs';
+const item=(id,labels)=>({...syntheticItem(id),cardEntries:labels.map(value=>({text:'$ATTACKMODE',value}))});
+for(const [labels,expected] of [[['$SingleFire'],'single-fire'],[['$Automatic'],'automatic'],[['$Charge'],'other'],[[],null],[['$SingleFire','$Automatic'],null],[['$Unknown'],null],[['$SingleFire','$SingleFire'],'single-fire']])test('observed mode '+JSON.stringify(labels),()=>{const c=resolveConfiguration(item('private-id',labels));assert.equal(c.fireMode,expected);assert.equal(c.unresolved.includes('fire_mode'),expected===null);assert.equal(c.fingerprint,null);assert.equal(c.installedModIds,null);});
+const gap=(key,property,dimensions)=>({key,subjectId:'synthetic-target',property,severity:'critical',blockedDimensions:dimensions,blockedActions:['SELL']});
+const items=[item('private-id-1',['$SingleFire']),item('private-id-2',['$Automatic'])];
+const analysis={report:{gaps:[gap('a','compatibility',['configuration']),gap('b','compatibility',['builds']),gap('c','sell_eligible',['trade'])],researchFrequency:[]},detail:[{itemId:items[0].id,gapKeys:['a','b','c']},{itemId:items[1].id,gapKeys:['b']}]};
+test('research grouping deduplicates affected weapons and separates action-only gaps',()=>{const x=weaponResearchWorklist(items,analysis);assert.equal(x.taskCount,2);assert.equal(x.combatScopeCount,2);assert.equal(x.actionOnlyScopeCount,1);assert.equal(x.tasks[0].affectedWeapons,2);assert.equal(x.tasks[0].scopeCount,2);assert.equal(x.tasks[0].newlyGradableWeapons,null);assert.equal(x.productionEligible,false);assert.ok(!JSON.stringify(x).includes('private-id'));assert.ok(!JSON.stringify(x).includes('PRIVATE_FIXTURE'));});
+test('worklist deterministic on reordered input',()=>assert.deepEqual(weaponResearchWorklist(items,analysis),weaponResearchWorklist([...items].reverse(),{report:analysis.report,detail:[...analysis.detail].reverse()})));
+test('reject unknown gap reference or wrong population',()=>{assert.throws(()=>weaponResearchWorklist(items,{...analysis,detail:[{itemId:items[0].id,gapKeys:['unknown']},analysis.detail[1]]}));assert.throws(()=>weaponResearchWorklist(items.slice(1),analysis));});

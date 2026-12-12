@@ -7,7 +7,7 @@ export function resolveConfiguration(item) {
     const unresolved = ['installed_mods', 'intrinsic_mechanics', 'stat_adjustment_state'];
     const modes = [...new Set(item.cardEntries.filter(c => c.text === '$ATTACKMODE').map(c => c.value))];
     // Literal exporter label, not an inference from the base name or a certification of mechanics.
-    const fireMode = item.category === 'weapon' && modes.length === 1 && modes[0] === '$Automatic' ? 'automatic' : item.category === 'weapon' && modes.length === 1 && modes[0] === '$Charge' ? 'other' : null;
+    const fireMode = item.category === 'weapon' && modes.length === 1 && modes[0] === '$Automatic' ? 'automatic' : item.category === 'weapon' && modes.length === 1 && modes[0] === '$Charge' ? 'other' : item.category === 'weapon' && modes.length === 1 && modes[0] === '$SingleFire' ? 'single-fire' : null;
     if (item.category === 'weapon' && fireMode === null)
         unresolved.push('fire_mode');
     if (!equipmentId)

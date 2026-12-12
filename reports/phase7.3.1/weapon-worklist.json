@@ -1,0 +1,5663 @@
+{
+  "schemaVersion": 1,
+  "population": 61,
+  "productionEligible": false,
+  "observedFireModes": {
+    "automatic": 25,
+    "semi-automatic": 0,
+    "single-fire": 32,
+    "other": 2,
+    "unknown": 2
+  },
+  "cardPresence": {
+    "$ATTACKMODE": 59,
+    "$CAPACITY": 59,
+    "$APCost": 61,
+    "$ROF": 59,
+    "$speed": 2,
+    "$CONSUMPTION": 2,
+    "$dmg": 61
+  },
+  "weaponFrequency": [
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "records": 6
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "records": 5
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "records": 5
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "records": 4
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "records": 4
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "records": 4
+    },
+    {
+      "equipmentId": "weapon:auto-grenade-launcher",
+      "records": 3
+    },
+    {
+      "equipmentId": "weapon:broadsider",
+      "records": 3
+    },
+    {
+      "equipmentId": "weapon:hunting-rifle",
+      "records": 3
+    },
+    {
+      "equipmentId": "weapon:10mm-pistol",
+      "records": 2
+    },
+    {
+      "equipmentId": "weapon:flamer",
+      "records": 2
+    },
+    {
+      "equipmentId": "weapon:gauss-rifle",
+      "records": 2
+    },
+    {
+      "equipmentId": "weapon:lever-action-rifle",
+      "records": 2
+    },
+    {
+      "equipmentId": "weapon:light-machine-gun",
+      "records": 2
+    },
+    {
+      "equipmentId": "weapon:minigun",
+      "records": 2
+    },
+    {
+      "equipmentId": "weapon:10mm-submachine-gun",
+      "records": 1
+    },
+    {
+      "equipmentId": "weapon:44-pistol",
+      "records": 1
+    },
+    {
+      "equipmentId": "weapon:all-rise",
+      "records": 1
+    },
+    {
+      "equipmentId": "weapon:bunker-buster",
+      "records": 1
+    },
+    {
+      "equipmentId": "weapon:combat-shotgun",
+      "records": 1
+    },
+    {
+      "equipmentId": "weapon:cryolator",
+      "records": 1
+    },
+    {
+      "equipmentId": "weapon:drill",
+      "records": 1
+    },
+    {
+      "equipmentId": "weapon:laser-gun",
+      "records": 1
+    },
+    {
+      "equipmentId": "weapon:missile-launcher",
+      "records": 1
+    },
+    {
+      "equipmentId": "weapon:plasma-gun",
+      "records": 1
+    },
+    {
+      "equipmentId": "weapon:submachine-gun",
+      "records": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-laser-gun",
+      "records": 1
+    }
+  ],
+  "effectFrequency": [
+    {
+      "effectId": "effect:w:1:two-shot",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 9,
+      "distinctItemCount": 9
+    },
+    {
+      "effectId": "effect:w:2:vital",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 9,
+      "distinctItemCount": 9
+    },
+    {
+      "effectId": "effect:w:2:crippling",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 8,
+      "distinctItemCount": 8
+    },
+    {
+      "effectId": "effect:w:1:juggernauts",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 7,
+      "distinctItemCount": 7
+    },
+    {
+      "effectId": "effect:w:1:quad",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 7,
+      "distinctItemCount": 7
+    },
+    {
+      "effectId": "effect:w:2:last-shot",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 7,
+      "distinctItemCount": 7
+    },
+    {
+      "effectId": "effect:w:2:rapid",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 7,
+      "distinctItemCount": 7
+    },
+    {
+      "effectId": "effect:w:1:instigating",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 6,
+      "distinctItemCount": 6
+    },
+    {
+      "effectId": "effect:w:1:anti-armor",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 5,
+      "distinctItemCount": 5
+    },
+    {
+      "effectId": "effect:w:1:aristocrats",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 5,
+      "distinctItemCount": 5
+    },
+    {
+      "effectId": "effect:w:1:bloodied",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 5,
+      "distinctItemCount": 5
+    },
+    {
+      "effectId": "effect:w:2:explosive",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 5,
+      "distinctItemCount": 5
+    },
+    {
+      "effectId": "effect:w:3:swift",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 5,
+      "distinctItemCount": 5
+    },
+    {
+      "effectId": "effect:w:1:executioners",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 4,
+      "distinctItemCount": 4
+    },
+    {
+      "effectId": "effect:w:2:bashers",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 4,
+      "distinctItemCount": 4
+    },
+    {
+      "effectId": "effect:w:3:ghosts",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 4,
+      "distinctItemCount": 4
+    },
+    {
+      "effectId": "effect:w:3:intelligence",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 4,
+      "distinctItemCount": 4
+    },
+    {
+      "effectId": "effect:w:3:lucky",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 4,
+      "distinctItemCount": 4
+    },
+    {
+      "effectId": "effect:w:2:inertial",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 3,
+      "distinctItemCount": 3
+    },
+    {
+      "effectId": "effect:w:3:charisma",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 3,
+      "distinctItemCount": 3
+    },
+    {
+      "effectId": "effect:w:3:durability",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 3,
+      "distinctItemCount": 3
+    },
+    {
+      "effectId": "effect:w:1:furious",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:1:gourmands",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:1:junkies",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:1:mutants",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:1:vampires",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:2:hitmans",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:2:v-a-t-s-enhanced",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:3:lightweight",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:3:luck",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:3:perception",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:3:resilient",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:3:steadfast",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:4:polished",
+      "category": "weapon",
+      "slot": 4,
+      "occurrences": 2,
+      "distinctItemCount": 2
+    },
+    {
+      "effectId": "effect:w:1:ferals",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 1,
+      "distinctItemCount": 1
+    },
+    {
+      "effectId": "effect:w:1:hunters",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 1,
+      "distinctItemCount": 1
+    },
+    {
+      "effectId": "effect:w:1:stalkers",
+      "category": "weapon",
+      "slot": 1,
+      "occurrences": 1,
+      "distinctItemCount": 1
+    },
+    {
+      "effectId": "effect:w:2:heavy-hitters",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 1,
+      "distinctItemCount": 1
+    },
+    {
+      "effectId": "effect:w:2:steady",
+      "category": "weapon",
+      "slot": 2,
+      "occurrences": 1,
+      "distinctItemCount": 1
+    },
+    {
+      "effectId": "effect:w:3:agility",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 1,
+      "distinctItemCount": 1
+    },
+    {
+      "effectId": "effect:w:3:defenders",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 1,
+      "distinctItemCount": 1
+    },
+    {
+      "effectId": "effect:w:3:glowing",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 1,
+      "distinctItemCount": 1
+    },
+    {
+      "effectId": "effect:w:3:nimble",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 1,
+      "distinctItemCount": 1
+    },
+    {
+      "effectId": "effect:w:3:v-a-t-s-optimized",
+      "category": "weapon",
+      "slot": 3,
+      "occurrences": 1,
+      "distinctItemCount": 1
+    }
+  ],
+  "scopeCount": 621,
+  "combatScopeCount": 512,
+  "actionOnlyScopeCount": 109,
+  "taskCount": 521,
+  "tasks": [
+    {
+      "subjectId": "knowledge:patch",
+      "property": "live_patch_confirmed",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 61,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "benchmark:weapon",
+      "property": "role_benchmark",
+      "scopeCount": 2,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 61,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:two-shot",
+      "property": "compatibility",
+      "scopeCount": 9,
+      "criticalScopeCount": 9,
+      "affectedWeapons": 9,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:vital",
+      "property": "compatibility",
+      "scopeCount": 7,
+      "criticalScopeCount": 7,
+      "affectedWeapons": 9,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:two-shot",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 9,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:vital",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 9,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:two-shot",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 9,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:two-shot",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 9,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:two-shot",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 9,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:vital",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 9,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:vital",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 9,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:vital",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 9,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:crippling",
+      "property": "compatibility",
+      "scopeCount": 7,
+      "criticalScopeCount": 7,
+      "affectedWeapons": 8,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:crippling",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 8,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:crippling",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 8,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:crippling",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 8,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:crippling",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 8,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:quad",
+      "property": "compatibility",
+      "scopeCount": 7,
+      "criticalScopeCount": 7,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:last-shot",
+      "property": "compatibility",
+      "scopeCount": 7,
+      "criticalScopeCount": 7,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:juggernauts",
+      "property": "compatibility",
+      "scopeCount": 6,
+      "criticalScopeCount": 6,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:rapid",
+      "property": "compatibility",
+      "scopeCount": 6,
+      "criticalScopeCount": 6,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:juggernauts",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:quad",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:last-shot",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:rapid",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:juggernauts",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:juggernauts",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:juggernauts",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:quad",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:quad",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:quad",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:last-shot",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:last-shot",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:last-shot",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:rapid",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:rapid",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:rapid",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 7,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:instigating",
+      "property": "compatibility",
+      "scopeCount": 6,
+      "criticalScopeCount": 6,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:instigating",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:tesla-rifle",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:instigating",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:instigating",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:instigating",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:tesla-rifle",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:tesla-rifle",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:tesla-rifle",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:tesla-rifle",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:tesla-rifle",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:tesla-rifle",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 6,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:aristocrats",
+      "property": "compatibility",
+      "scopeCount": 5,
+      "criticalScopeCount": 5,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:bloodied",
+      "property": "compatibility",
+      "scopeCount": 5,
+      "criticalScopeCount": 5,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:explosive",
+      "property": "compatibility",
+      "scopeCount": 5,
+      "criticalScopeCount": 5,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:swift",
+      "property": "compatibility",
+      "scopeCount": 5,
+      "criticalScopeCount": 5,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:anti-armor",
+      "property": "compatibility",
+      "scopeCount": 4,
+      "criticalScopeCount": 4,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:anti-armor",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:aristocrats",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:bloodied",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:explosive",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:swift",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:double-barrel-shotgun",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-laser",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:anti-armor",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:anti-armor",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:anti-armor",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:aristocrats",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:aristocrats",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:aristocrats",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:bloodied",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:bloodied",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:bloodied",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:explosive",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:explosive",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:explosive",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:swift",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:swift",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:swift",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:double-barrel-shotgun",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:double-barrel-shotgun",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:double-barrel-shotgun",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:double-barrel-shotgun",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:double-barrel-shotgun",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:double-barrel-shotgun",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-laser",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-laser",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-laser",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-laser",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-laser",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-laser",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 5,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:executioners",
+      "property": "compatibility",
+      "scopeCount": 4,
+      "criticalScopeCount": 4,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:ghosts",
+      "property": "compatibility",
+      "scopeCount": 4,
+      "criticalScopeCount": 4,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:intelligence",
+      "property": "compatibility",
+      "scopeCount": 4,
+      "criticalScopeCount": 4,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:lucky",
+      "property": "compatibility",
+      "scopeCount": 4,
+      "criticalScopeCount": 4,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:bashers",
+      "property": "compatibility",
+      "scopeCount": 3,
+      "criticalScopeCount": 3,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:executioners",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:bashers",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:ghosts",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:intelligence",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:lucky",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-plasma",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:railway-rifle",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-gatling-laser",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:executioners",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:executioners",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:executioners",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:bashers",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:bashers",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:bashers",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:ghosts",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:ghosts",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:ghosts",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:intelligence",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:intelligence",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:intelligence",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:lucky",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:lucky",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:lucky",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-plasma",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-plasma",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-plasma",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-plasma",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-plasma",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-plasma",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:railway-rifle",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:railway-rifle",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:railway-rifle",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:railway-rifle",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:railway-rifle",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:railway-rifle",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-gatling-laser",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-gatling-laser",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-gatling-laser",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-gatling-laser",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-gatling-laser",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-gatling-laser",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 4,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:inertial",
+      "property": "compatibility",
+      "scopeCount": 3,
+      "criticalScopeCount": 3,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:charisma",
+      "property": "compatibility",
+      "scopeCount": 3,
+      "criticalScopeCount": 3,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:durability",
+      "property": "compatibility",
+      "scopeCount": 3,
+      "criticalScopeCount": 3,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:inertial",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:charisma",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:durability",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:auto-grenade-launcher",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:broadsider",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:hunting-rifle",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:inertial",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:inertial",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:inertial",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:charisma",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:charisma",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:charisma",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:durability",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:durability",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:durability",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:auto-grenade-launcher",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:auto-grenade-launcher",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:auto-grenade-launcher",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:auto-grenade-launcher",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:auto-grenade-launcher",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:auto-grenade-launcher",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:broadsider",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:broadsider",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:broadsider",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:broadsider",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:broadsider",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:broadsider",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:hunting-rifle",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:hunting-rifle",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:hunting-rifle",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:hunting-rifle",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:hunting-rifle",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:hunting-rifle",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 3,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:furious",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:gourmands",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:junkies",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:mutants",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:vampires",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:hitmans",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:v-a-t-s-enhanced",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:lightweight",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:luck",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:perception",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:resilient",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:steadfast",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:4:polished",
+      "property": "compatibility",
+      "scopeCount": 2,
+      "criticalScopeCount": 2,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:furious",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:gourmands",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:junkies",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:mutants",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:vampires",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:hitmans",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:v-a-t-s-enhanced",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:lightweight",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:luck",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:perception",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:resilient",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:steadfast",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:4:polished",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-pistol",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:flamer",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gauss-rifle",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:lever-action-rifle",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:light-machine-gun",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:minigun",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:furious",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:furious",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:furious",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:gourmands",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:gourmands",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:gourmands",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:junkies",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:junkies",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:junkies",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:mutants",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:mutants",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:mutants",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:vampires",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:vampires",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:vampires",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:hitmans",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:hitmans",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:hitmans",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:v-a-t-s-enhanced",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:v-a-t-s-enhanced",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:v-a-t-s-enhanced",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:lightweight",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:lightweight",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:lightweight",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:luck",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:luck",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:luck",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:perception",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:perception",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:perception",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:resilient",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:resilient",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:resilient",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:steadfast",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:steadfast",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:steadfast",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:4:polished",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:4:polished",
+      "property": "fourth_star_interactions",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:4:polished",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:4:polished",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-pistol",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-pistol",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-pistol",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-pistol",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-pistol",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-pistol",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:flamer",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:flamer",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:flamer",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:flamer",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:flamer",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:flamer",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gauss-rifle",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gauss-rifle",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gauss-rifle",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gauss-rifle",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gauss-rifle",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gauss-rifle",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:lever-action-rifle",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:lever-action-rifle",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:lever-action-rifle",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:lever-action-rifle",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:lever-action-rifle",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:lever-action-rifle",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:light-machine-gun",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:light-machine-gun",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:light-machine-gun",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:light-machine-gun",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:light-machine-gun",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:light-machine-gun",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:minigun",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:minigun",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:minigun",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:minigun",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:minigun",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:minigun",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 2,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:ferals",
+      "property": "compatibility",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:ferals",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:hunters",
+      "property": "compatibility",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:hunters",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:stalkers",
+      "property": "compatibility",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:stalkers",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:heavy-hitters",
+      "property": "compatibility",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:heavy-hitters",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:steady",
+      "property": "compatibility",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:steady",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:agility",
+      "property": "compatibility",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:agility",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:defenders",
+      "property": "compatibility",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:defenders",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:glowing",
+      "property": "compatibility",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:glowing",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:nimble",
+      "property": "compatibility",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:nimble",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:v-a-t-s-optimized",
+      "property": "compatibility",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:v-a-t-s-optimized",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-submachine-gun",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:44-pistol",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:bunker-buster",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:combat-shotgun",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:cryolator",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:laser-gun",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:missile-launcher",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:plasma-gun",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:submachine-gun",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-laser-gun",
+      "property": "identity_verification",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:ferals",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:ferals",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:ferals",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:hunters",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:hunters",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:hunters",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:stalkers",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:stalkers",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:1:stalkers",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:heavy-hitters",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:heavy-hitters",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:heavy-hitters",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:steady",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:steady",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:2:steady",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:agility",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:agility",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:agility",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:defenders",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:defenders",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:defenders",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:glowing",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:glowing",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:glowing",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:nimble",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:nimble",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:nimble",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:v-a-t-s-optimized",
+      "property": "activation_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:v-a-t-s-optimized",
+      "property": "mechanical_parameters",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "effect:w:3:v-a-t-s-optimized",
+      "property": "stacking_known",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-submachine-gun",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-submachine-gun",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-submachine-gun",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-submachine-gun",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-submachine-gun",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-submachine-gun",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:44-pistol",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:44-pistol",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:44-pistol",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:44-pistol",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:44-pistol",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:44-pistol",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "fire_mode",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:bunker-buster",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:bunker-buster",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:bunker-buster",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:bunker-buster",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:bunker-buster",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:bunker-buster",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:combat-shotgun",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:combat-shotgun",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:combat-shotgun",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:combat-shotgun",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:combat-shotgun",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:combat-shotgun",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:cryolator",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:cryolator",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:cryolator",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:cryolator",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:cryolator",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:cryolator",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "fire_mode",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:laser-gun",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:laser-gun",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:laser-gun",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:laser-gun",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:laser-gun",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:missile-launcher",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:missile-launcher",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:missile-launcher",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:missile-launcher",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:missile-launcher",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:missile-launcher",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:plasma-gun",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:plasma-gun",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:plasma-gun",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:plasma-gun",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:plasma-gun",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:plasma-gun",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:submachine-gun",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:submachine-gun",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:submachine-gun",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:submachine-gun",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:submachine-gun",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:submachine-gun",
+      "property": "variant",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-laser-gun",
+      "property": "base_mechanical_profile",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-laser-gun",
+      "property": "damage",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": false,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-laser-gun",
+      "property": "installed_mods",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-laser-gun",
+      "property": "intrinsic_mechanics",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-laser-gun",
+      "property": "stat_adjustment_state",
+      "scopeCount": 1,
+      "criticalScopeCount": 0,
+      "affectedWeapons": 1,
+      "combatRelevant": true,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "import:patch",
+      "property": "import_patch_attribution",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 61,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:tesla-rifle",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 6,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:tesla-rifle",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 6,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:tesla-rifle",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 6,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:tesla-rifle",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 6,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:double-barrel-shotgun",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:double-barrel-shotgun",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:double-barrel-shotgun",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:double-barrel-shotgun",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-laser",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-laser",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-laser",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-laser",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 5,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-plasma",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-plasma",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-plasma",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gatling-plasma",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:railway-rifle",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:railway-rifle",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:railway-rifle",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:railway-rifle",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-gatling-laser",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-gatling-laser",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-gatling-laser",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-gatling-laser",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 4,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:auto-grenade-launcher",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:auto-grenade-launcher",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:auto-grenade-launcher",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:auto-grenade-launcher",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:broadsider",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:broadsider",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:broadsider",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:broadsider",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:hunting-rifle",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:hunting-rifle",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:hunting-rifle",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:hunting-rifle",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 3,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-pistol",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-pistol",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-pistol",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-pistol",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:flamer",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:flamer",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:flamer",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:flamer",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gauss-rifle",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gauss-rifle",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gauss-rifle",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:gauss-rifle",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:lever-action-rifle",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:lever-action-rifle",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:lever-action-rifle",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:lever-action-rifle",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:light-machine-gun",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:light-machine-gun",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:light-machine-gun",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:light-machine-gun",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:minigun",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:minigun",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:minigun",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:minigun",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 2,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-submachine-gun",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-submachine-gun",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-submachine-gun",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:10mm-submachine-gun",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:44-pistol",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:44-pistol",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:44-pistol",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:44-pistol",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:all-rise",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:bunker-buster",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:bunker-buster",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:bunker-buster",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:bunker-buster",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:combat-shotgun",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:combat-shotgun",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:combat-shotgun",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:combat-shotgun",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:cryolator",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:cryolator",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:cryolator",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:cryolator",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:drill",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:laser-gun",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:laser-gun",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:laser-gun",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:laser-gun",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:missile-launcher",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:missile-launcher",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:missile-launcher",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:missile-launcher",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:plasma-gun",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:plasma-gun",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:plasma-gun",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:plasma-gun",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:submachine-gun",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:submachine-gun",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:submachine-gun",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:submachine-gun",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-laser-gun",
+      "property": "learning_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-laser-gun",
+      "property": "scrip_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-laser-gun",
+      "property": "sell_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    },
+    {
+      "subjectId": "weapon:ultracite-laser-gun",
+      "property": "trade_eligible",
+      "scopeCount": 1,
+      "criticalScopeCount": 1,
+      "affectedWeapons": 1,
+      "combatRelevant": false,
+      "actionRelevant": true,
+      "newlyGradableWeapons": null
+    }
+  ],
+  "notes": [
+    "Grouped by subject and property; exact scopes still need independent review.",
+    "Affected weapon counts are deduplicated per task, not predicted grade unlocks.",
+    "Card presence is not verified mechanics; single-fire does not imply semi-automatic.",
+    "No raw rows, card values, characters or instance identifiers are emitted."
+  ]
+}
