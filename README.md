@@ -113,3 +113,7 @@ See [PHASE6.md](PHASE6.md) for Windows startup, user guide, architecture, valida
 ### Phase 7.2 knowledge foundation
 
 See [PHASE7.2.md](PHASE7.2.md) for release status, review contract, Windows commands and outstanding live-patch evidence gate. After building, `npm run test:knowledge` runs synthetic knowledge tests; `npm run knowledge:release -- status` describes the checked-in release; `npm run knowledge:gaps -- --input PATH --aggregate` reports research priorities without imported item identities. Explicit private release publication and rollback are documented separately. Pending claims do not change legacy evaluations or enable production scoring.
+
+## Phase 7.3 weapon evaluation preview
+
+See [PHASE7.3.md](PHASE7.3.md) for implementation, Windows verification and outstanding acceptance gates. `npm run test:weapons` exercises synthetic reviewed-reference models. `npm run weapon:coverage -- "C:\private\itemsmod.ini"` reports actual aggregate coverage; add `--gaps` for detailed canonical research questions (not private rows). Production weapon grading remains disabled pending verified game knowledge and benchmark calibration. Existing actions and protections are unchanged.

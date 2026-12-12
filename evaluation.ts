@@ -1,6 +1,7 @@
 import {resolveConfiguration} from './configuration.js';
 import type {Configuration,IntelligenceV2} from './intelligence-types.js';
 import {foundationIntelligence} from './intelligence.js';
+import {weaponUnknowns} from './weapon-evaluation.js';
 import type {Item} from './importer.js';
 import type {Equipment,Legendary,Source,CatalogMetadata,VerificationStamp} from './knowledge.js';
 import {validateKnowledge,validateMetadata,freshness,isTimestamp,uniqueStrings,isObject,unitNumber,normalize,nonempty} from './knowledge.js';
@@ -96,6 +97,6 @@ export function createEvaluationEngine(knowledge:EvaluationKnowledge,rules:Evalu
   warnings.push('Advisory only. Real-inventory scrap recommendations disabled. Scrapping does not guarantee mod learning or rewards.');
   const legacy:ItemEvaluation={itemId:item.id,rulesetVersion:r.version,catalogRevision:r.catalogRevision,mechanicsRevision:r.mechanicsRevision,versions,evaluatedAt:context.evaluatedAt,context,combat,buildCompatibility,trade,collectibility,utility,setContribution,recommendation:policy.recommendation,recommendationReasons:policy.reasons,recommendationRuleId:policy.ruleId,warnings:[...new Set(warnings)],confidence,scrapBlockers:policy.scrapBlockers,sourceEvidence:k.sources.filter(s=>evidence.has(s.id)).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0),knowledgeObservations:observations,compatibility:compatible,equipmentObservation:equipment?{id:equipment.id,name:equipment.name,category:equipment.category,tags:equipment.tags,family:equipment.family,slot:equipment.slot,unique:equipment.unique,restrictions:equipment.restrictions,specialMechanics:equipment.specialMechanics,setBonus:equipment.setBonus}:null,equipmentMatch:{status:item.match?.status??'unmatched',canonicalId:equipment?.id??null,confidence:matchConfidence(item.match),method:item.match?.method??null,candidates:item.match?.candidates??[]},effectObservations,buildObservations,communityRatings,assessmentIssues,profileSnapshots:active,preferenceSnapshot:prefs,reviewReasons:[...new Set(review)],protectionReasons:protection};
   const resolvedConfiguration=resolveConfiguration(item);
-  return structuredClone({...legacy,resolvedConfiguration,intelligence:foundationIntelligence(item,legacy,resolvedConfiguration)});
+  return structuredClone({...legacy,resolvedConfiguration,intelligence:weaponUnknowns(item,foundationIntelligence(item,legacy,resolvedConfiguration),resolvedConfiguration)});
  }};
 }

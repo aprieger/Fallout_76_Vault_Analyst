@@ -1,0 +1,76 @@
+# Phase 7.3 — Weapon evaluation engineering preview
+
+**Status: partial implementation; not production scoring approval.**
+
+## Baseline and scope
+
+Authoritative GitHub main commit: `83a289293eed7bc4e04831ed15f7b9741c11ddb2`; tree `43c2dfa76314b4df49439a2160f9b120f6774029`. The supplied archive was reconstructed into a local Git baseline with this exact tree. Baseline build and 214 tests passed. Work is local; no GitHub push or merge. Phase 7.4 was not started.
+
+Implementation sequence: verify baseline; investigate Phase 7.2 blockers; extend exact mechanical scope; implement candidate cycle calculations and synthetic reviewed-reference evaluation; implement contextual analysis and legal counterfactuals; run actual inventory coverage and regressions; package. The approved Phase 7.0.1, 7.1 and 7.2 contracts remain authoritative. No recommendation policy changes.
+
+## Implementation
+
+| Module | Responsibility |
+|---|---|
+| weapon-models.ts | Pure candidate steady-cycle calculations for magazine ranged, heavy startup, single-shot explosive, conventional melee, continuous melee and specialized continuous damage. Explicit units, interval bounds, signed differences and role checks. |
+| weapon-evaluation.ts | Synthetic reviewed-reference evaluator; exact configuration, scenario and benchmark scope, current reviewed claims, dependency closure, compatibility, effect coverage, mechanical modifiers and existing score normalization. Production adapter supplies explicit unknowns only. |
+| weapon-analysis.ts | Separate base reference, configuration, build and scenario assessments, individual effect contributions and legal single-slot upgrade projections. |
+| mechanics.ts / knowledge-claims.ts | Multiple effect-specific claim subscopes for the same exact weapon reference; forbid borrowing claims across rolls; explicit weapon metric/unit validation. |
+| evaluation.ts / snapshot-evaluation.ts | Additive weapon intelligence integration and evaluator version 7.3-weapon-preview; existing legacy recommendations retained. |
+| weapon-coverage.mjs | Aggregate-only actual weapon matching, supported grade and evidence gap report. |
+| phase7-weapons.test.mjs / test-fixtures/phase7-weapons.mjs | 56 new isolated synthetic and regression tests. |
+
+### Design decisions and limitations
+
+The cycle models use explicitly provided timing and damage inputs, not imported display damage. Candidate magazine timing uses N/r plus overhead; steady average is not finite encounter DPS, and startup/reload/timing semantics require actual review. Generic role mappings and criterion weights are proposals, not calibrated facts. Specialized weapons require their own validated mechanical inputs; no complete real charge, projectile, burst, AP, utility or damage-over-time mechanics are claimed. Base potential is one designated legal reference, not a proven maximum. Counterfactuals require reviewed legal exact references; removing a lower slot while retaining later slots is not treated as legal. Marginal effects preserve signed intervals and are not assigned invented fit grades. Upgrade resources, access and trade binding remain unknown; no general mod registry is implemented.
+
+The reviewed-reference evaluation path explicitly accepts synthetic evidence only. No production path activates that scorer. Existing protections and disabled actions are preserved. Existing optimization signatures include intelligence; open confirmations may need explicit revalidation after upgrading. History and overrides are retained. No persistent-state migration is required or implemented.
+
+## Knowledge gate and research
+
+December 1 Bethesda World Pets notes identify client version 1.7.28.12. December 10 follow-up deployment is documented; SteamDB identifies PC Steam distribution build 27263464 (December 1 build 27045264). A Steam build ID is not a Bethesda client version, and it does not certify mechanical parameters. Exact post-follow-up client version, scope and source review remain unresolved. Research URLs and lineage notes are in `data/weapon-research.json`. The new `data/weapon-methodology-proposal.json` records proposed role weights from the approved technical specification; metric mappings, criticality and specialized weights are not approved. Both datasets are explicitly unpublished staging records, outside production release pins. The active 7.2-knowledge.1 manifest and its 17 pinned data files are unchanged. No current approved mechanical claims, models or benchmark anchors exist; 20 pending claims remain. The structural knowledge schema adds supported weapon units/properties, without promoting evidence.
+
+## Actual inventory and acceptance
+
+Private supplied export was processed locally and verified unchanged. Only aggregate reports and canonical research keys are distributed.
+
+| Gate | Result |
+|---|---|
+| Matching | 1095 records, quantity 1679; 246/246 gear and 541/541 effect occurrences matched |
+| Weapon identity | 61/61 rows, 27 distinct canonical weapons |
+| Weapon effects | 150/150 matched occurrences, 44 distinct effects |
+| Weapon compatibility | 150 unknown, no fabricated legality |
+| Four-star weapon occurrences | 2/2 identified and individually represented as unknown; no supported mechanical assessment |
+| Definitive configuration grades | 0/61; required 55/61; FAIL |
+| Build contexts | 122 assessments, all unknown |
+| Weapon gaps | 635 research keys, 324 critical; 2 related pending claims. Overlapping questions, not unique mechanics. |
+| Full inventory gaps | 2358 keys, 1213 critical |
+| Recommendations | 245 REVIEW, 1 PROTECTED; no KEEP, TRADE or SCRAP_CANDIDATE |
+| Legacy CLI evaluation | Byte-identical baseline and updated aggregate output at 2026-12-12T06:18:00Z |
+| Safety | Production scrap disabled; SELL and SCRIP shadow/non-actionable |
+| Tests | 270/270 passed, 214 existing + 56 new; no failures or skips |
+| Optimization workflow | 9/9 checks passed |
+| Community | 6/6 synthetic checks passed |
+| Build and semantic/structural validation | Passed |
+
+No actual calibration agreement, real vertical slice, verified production formulas or benchmarks, independent held-out review, or native Windows performance acceptance is claimed. Grade coverage is not inferred from matching coverage. See reports/phase7.3 for full aggregate coverage, gap keys, baseline and final logs, and machine-readable regression results.
+
+## Windows verification
+
+Use a separate working directory or branch and back up private state. From repository root in PowerShell with Node 22:
+
+```powershell
+npm ci
+npm run build
+npm test
+npm run test:weapons
+npm run weapon:coverage -- "C:\private\itemsmod.ini"
+npm run weapon:coverage -- "C:\private\itemsmod.ini" --gaps
+npm run knowledge:release -- status
+```
+
+Local verification used Linux Node 22.16.0, npm 10.9.2 and globally available TypeScript 5.8.3. Locked 5.9.3 install failed with offline ENOTCACHED and online EAI_AGAIN. The lockfile remains unchanged; Windows locked build/test and performance acceptance remain outstanding. Keep private exports outside the repository and do not commit local state. Review open checklist signatures after upgrade and use existing explicit revalidation procedures.
+
+## Remaining Phase 7.3 work
+
+Confirm exact live client version; review source evidence and permissions; approve real scenario/criterion plans; obtain controlled weapon tests and legal reference configurations; verify formulas and effect compatibility; calibrate external benchmarks against independently reviewed held-out fixtures; establish actual supported grades and measure the 55/61 gate. Maintain explicit unknowns and disabled production actions until separately authorized. This preview is not a complete Phase 7.3 release or authorization to start Phase 7.4.

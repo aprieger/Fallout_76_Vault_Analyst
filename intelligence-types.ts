@@ -2,7 +2,7 @@
 export type Status='verified'|'partial'|'provisional'|'conflicting'|'stale'|'unknown'|'not_applicable';
 export type ConfidenceBand='high'|'moderate'|'low'|'unknown';
 export type Grade='S'|'A'|'B'|'C'|'D';
-export const units=['damage','resistance','seconds','attacks_per_second','ap','count','pct_points','ratio','weight','distance','special_points'] as const;
+export const units=['damage','resistance','seconds','attacks_per_second','ticks_per_second','damage_per_second','ap','count','pct_points','ratio','weight','distance','special_points'] as const;
 export type Unit=typeof units[number];
 export interface Claim<T>{id:string;subjectId:string;property:string;value:T;unit:Unit|null;scopeId:string;gameVersion:string;verifiedAt:string|null;status:Status;sourceIds:string[];lineageIds:string[];methodologyId:string;rationale:string;reviewStatus:'pending'|'approved'|'rejected';dependencyIds:string[]}
 export interface ObservedStat{key:string;value:number|null;unit:Unit;origin:'canonical_base'|'installed_mod'|'export_display'|'derived';adjustmentState:'unmodified'|'modified'|'character_adjusted'|'unknown';evidenceIds:string[];rawCardIndex:number|null}

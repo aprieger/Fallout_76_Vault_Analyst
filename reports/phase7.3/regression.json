@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "status": "partial_engineering_preview",
+  "baselineCommit": "83a289293eed7bc4e04831ed15f7b9741c11ddb2",
+  "baselineTree": "43c2dfa76314b4df49439a2160f9b120f6774029",
+  "baselineTreeExact": true,
+  "environment": {
+    "os": "Linux",
+    "node": "22.16.0",
+    "npm": "10.9.2",
+    "compiler": "5.8.3 (available global)",
+    "lockedCompiler": "5.9.3",
+    "lockedInstall": "blocked: ENOTCACHED offline; EAI_AGAIN online",
+    "windowsNativeTested": false
+  },
+  "buildPassed": true,
+  "semanticValidationPassed": true,
+  "structuralSchemaValidationPassed": true,
+  "tests": {
+    "baseline": 214,
+    "new": 56,
+    "total": 270,
+    "passed": 270,
+    "failed": 0,
+    "skipped": 0
+  },
+  "legacyEvaluationByteIdenticalAt": "2026-12-12T06:18:00Z",
+  "inventoryUnchanged": true,
+  "inventory": {
+    "records": 1095,
+    "quantity": 1679,
+    "equipmentMatched": 246,
+    "effectsMatched": 541,
+    "recommendations": {
+      "KEEP": 0,
+      "TRADE": 0,
+      "REVIEW": 245,
+      "SCRAP_CANDIDATE": 0,
+      "PROTECTED": 1
+    },
+    "weaponRecords": 61,
+    "weaponEffectsMatched": 150,
+    "weaponGrades": 0,
+    "weaponGradeTarget": 55,
+    "targetMet": false,
+    "weaponGapKeys": 635,
+    "criticalWeaponGapKeys": 324
+  },
+  "optimizationChecks": {
+    "protectionRoundTrip": true,
+    "overrideDistinction": true,
+    "bulkReview": true,
+    "confirmationBeforeCompletion": true,
+    "protectionBlocksConfirmation": true,
+    "productionScrapRejected": true,
+    "localStateRoundTrip": true,
+    "aggregatePrivacy": true,
+    "originalUnchanged": true
+  },
+  "communityChecksSyntheticOnly": {
+    "pendingPublicationExcluded": true,
+    "validatedPreview": true,
+    "publishedConsensus": true,
+    "noNumericConversion": true,
+    "disputeRemovesConsensus": true,
+    "auditPreserved": true
+  },
+  "production": {
+    "publishedCurrentClaims": 0,
+    "approvedModels": 0,
+    "approvedBenchmarks": 0,
+    "scoringEnabled": false,
+    "scrapEnabled": false,
+    "sell": "shadow",
+    "scrip": "shadow"
+  },
+  "unmet": [
+    "exact post-hotfix client version and source review",
+    "approved structured scenario/criterion plans and benchmark calibration",
+    "verified real vertical slice",
+    "55/61 supported weapon grades",
+    "all weapon compatibility and fourth-star mechanical assessments",
+    "reviewed independent held-out grade calibration",
+    "native Windows locked dependency and performance acceptance",
+    "production evaluator remains fail-closed; real configuration evidence, mod registry and legal upgrade access incomplete"
+  ],
+  "remoteModified": false,
+  "phase74Started": false
+}

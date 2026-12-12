@@ -106,3 +106,7 @@ Baseline GitHub main `24171dc1989cd36fbc34faf42baa816a808e9b1b` (Phase 4 merge),
 ## Phase 6
 
 See [PHASE6.md](PHASE6.md) for actual implementation scope, test results, architectural decisions and blockers. Aggregate regression outputs are in `reports/phase6/`. Earlier sections remain historical Phase 5 records.
+
+## Phase 7.3 engineering preview
+
+See [PHASE7.3.md](PHASE7.3.md) and `reports/phase7.3/` for the exact baseline, implementation, 270 passing tests, actual inventory coverage and remaining release blockers. This is a partial evidence-gated preview, not production scoring approval.

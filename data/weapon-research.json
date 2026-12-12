@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "revision": "7.3-weapon-research.1",
+  "status": "pending_review",
+  "productionEligible": false,
+  "asOf": "2026-12-12T06:32:00Z",
+  "activeKnowledgeRevision": "7.2-knowledge.1",
+  "patchTracking": {
+    "lastPublisherVersion": "1.7.28.12",
+    "lastPublisherVersionDate": "2026-12-01",
+    "latestDeploymentDate": "2026-12-10",
+    "steamPublicBuildId": "27263464",
+    "steamPreviousBuildId": "27045264",
+    "liveGameVersion": null,
+    "status": "unconfirmed",
+    "rationale": "Steam distribution build identifiers are not client version strings and do not establish server-side weapon mechanics. Obtain a current client version and patch-specific measurements."
+  },
+  "sources": [
+    {
+      "id": "phase73-bethesda-dec01",
+      "url": "https://bethesda.net/en-US/news/fallout-76-world-pets-release-notes",
+      "publishedAt": "2026-12-01",
+      "lineageId": "bethesda-world-pets-2026-12-01",
+      "reviewStatus": "pending",
+      "reuse": "facts-and-links-only"
+    },
+    {
+      "id": "phase73-bethesda-dec10",
+      "url": "https://www.reddit.com/r/fo76/comments/1yhkx6k/world_pets_update_december_10/",
+      "publishedAt": "2026-12-10",
+      "lineageId": "bethesda-world-pets-2026-12-10",
+      "reviewStatus": "pending",
+      "reuse": "facts-and-links-only"
+    },
+    {
+      "id": "phase73-steamdb-dec10",
+      "url": "https://steamdb.info/patchnotes/27263464/",
+      "publishedAt": "2026-12-10",
+      "lineageId": "steam-public-build-tracking",
+      "reviewStatus": "pending",
+      "reuse": "facts-and-links-only"
+    },
+    {
+      "id": "phase73-steamdb-dec01",
+      "url": "https://steamdb.info/patchnotes/27045264/",
+      "publishedAt": "2026-12-01",
+      "lineageId": "steam-public-build-tracking",
+      "reviewStatus": "pending",
+      "reuse": "facts-and-links-only"
+    },
+    {
+      "id": "phase73-steamdb-depots",
+      "url": "https://steamdb.info/app/1151340/depots/",
+      "publishedAt": null,
+      "lineageId": "steam-public-build-tracking",
+      "reviewStatus": "pending",
+      "reuse": "facts-and-links-only"
+    }
+  ],
+  "observations": [
+    {
+      "id": "patch-identity",
+      "sourceIds": [
+        "phase73-bethesda-dec01",
+        "phase73-bethesda-dec10",
+        "phase73-steamdb-dec10",
+        "phase73-steamdb-dec01",
+        "phase73-steamdb-depots"
+      ],
+      "status": "pending",
+      "fact": "The December 1 publisher version and December 10 follow-up deployment are documented; the current Steam public build has a different identifier from December 1.",
+      "blockers": [
+        "Exact post-update client version",
+        "Controlled server-side mechanics check"
+      ]
+    },
+    {
+      "id": "elemental-weapon-slots",
+      "sourceIds": [
+        "phase73-bethesda-dec01"
+      ],
+      "status": "pending",
+      "fact": "Publisher describes weapon eligibility and armor-dependent elemental interactions for several previously armor-associated elemental effects.",
+      "blockers": [
+        "Exact weapon effect IDs and slots",
+        "Card wording and exporter identity matching",
+        "Damage channel and proc formula",
+        "Matching armor contribution and stacking",
+        "Post-hotfix verification"
+      ]
+    },
+    {
+      "id": "stabilizers-target",
+      "sourceIds": [
+        "phase73-bethesda-dec01"
+      ],
+      "status": "pending",
+      "fact": "Publisher reports correction of Stabilizers reduction magnitude; target-stat and complete interaction semantics are not established by the note.",
+      "blockers": [
+        "Exact reduction target and unit",
+        "Scope and mode restrictions",
+        "Current magnitude and stacking",
+        "Controlled test"
+      ]
+    },
+    {
+      "id": "bloodied-rapid-icemens-elemental-bonuses",
+      "sourceIds": [
+        "phase73-bethesda-dec01"
+      ],
+      "status": "pending",
+      "fact": "The Phase 7.2 pending patch-fact candidates already cover the named changes. They are not complete damage formulas and are not promoted here.",
+      "blockers": [
+        "Current patch verification",
+        "Reviewed methodology and permitted reuse",
+        "Legal base and effect control configurations",
+        "Independent supporting evidence"
+      ]
+    }
+  ],
+  "approvedClaims": [],
+  "approvedBenchmarks": [],
+  "approvedModels": [],
+  "notes": [
+    "This is an unpublished research packet, not an active knowledge release. It is not loaded by the production evaluator.",
+    "SteamDB entries share the same lineage; mirrors of publisher notes are not independent sources for mechanics.",
+    "No production numeric rating, effect parameter, or confidence value is inferred from these observations."
+  ]
+}

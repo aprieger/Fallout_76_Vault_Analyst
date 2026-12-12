@@ -1,0 +1,384 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-12T06:32:00Z",
+  "releaseRevision": "7.2-knowledge.1",
+  "patch": {
+    "status": "unconfirmed",
+    "gameVersion": null,
+    "lastKnownVersion": "1.7.28.12",
+    "lastKnownReleaseAt": "2026-12-01",
+    "latestUpdateAt": "2026-12-10",
+    "confirmedAt": null,
+    "sourceIds": [
+      "patch",
+      "patch72-hotfix-announcement",
+      "patch72-hotfix-notes"
+    ],
+    "rationale": "December 1 version confirmed in publisher notes. December 10 update detected; exact post-update client version and impact on gear models are not verified. Do not infer continuity."
+  },
+  "usableClaims": 0,
+  "verifiedBenchmarks": 0,
+  "mechanicalModels": 0,
+  "productionScoringEnabled": false,
+  "knowledgeGaps": {
+    "distinctGapCount": 635,
+    "criticalGapCount": 324,
+    "relatedPendingClaims": 2,
+    "researchFrequency": [
+      {
+        "effectId": "effect:w:1:two-shot",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 9,
+        "distinctItemCount": 9
+      },
+      {
+        "effectId": "effect:w:2:vital",
+        "category": "weapon",
+        "slot": 2,
+        "occurrences": 9,
+        "distinctItemCount": 9
+      },
+      {
+        "effectId": "effect:w:2:crippling",
+        "category": "weapon",
+        "slot": 2,
+        "occurrences": 8,
+        "distinctItemCount": 8
+      },
+      {
+        "effectId": "effect:w:1:juggernauts",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 7,
+        "distinctItemCount": 7
+      },
+      {
+        "effectId": "effect:w:1:quad",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 7,
+        "distinctItemCount": 7
+      },
+      {
+        "effectId": "effect:w:2:last-shot",
+        "category": "weapon",
+        "slot": 2,
+        "occurrences": 7,
+        "distinctItemCount": 7
+      },
+      {
+        "effectId": "effect:w:2:rapid",
+        "category": "weapon",
+        "slot": 2,
+        "occurrences": 7,
+        "distinctItemCount": 7
+      },
+      {
+        "effectId": "effect:w:1:instigating",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 6,
+        "distinctItemCount": 6
+      },
+      {
+        "effectId": "effect:w:1:anti-armor",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 5,
+        "distinctItemCount": 5
+      },
+      {
+        "effectId": "effect:w:1:aristocrats",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 5,
+        "distinctItemCount": 5
+      },
+      {
+        "effectId": "effect:w:1:bloodied",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 5,
+        "distinctItemCount": 5
+      },
+      {
+        "effectId": "effect:w:2:explosive",
+        "category": "weapon",
+        "slot": 2,
+        "occurrences": 5,
+        "distinctItemCount": 5
+      },
+      {
+        "effectId": "effect:w:3:swift",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 5,
+        "distinctItemCount": 5
+      },
+      {
+        "effectId": "effect:w:1:executioners",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 4,
+        "distinctItemCount": 4
+      },
+      {
+        "effectId": "effect:w:2:bashers",
+        "category": "weapon",
+        "slot": 2,
+        "occurrences": 4,
+        "distinctItemCount": 4
+      },
+      {
+        "effectId": "effect:w:3:ghosts",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 4,
+        "distinctItemCount": 4
+      },
+      {
+        "effectId": "effect:w:3:intelligence",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 4,
+        "distinctItemCount": 4
+      },
+      {
+        "effectId": "effect:w:3:lucky",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 4,
+        "distinctItemCount": 4
+      },
+      {
+        "effectId": "effect:w:2:inertial",
+        "category": "weapon",
+        "slot": 2,
+        "occurrences": 3,
+        "distinctItemCount": 3
+      },
+      {
+        "effectId": "effect:w:3:charisma",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 3,
+        "distinctItemCount": 3
+      },
+      {
+        "effectId": "effect:w:3:durability",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 3,
+        "distinctItemCount": 3
+      },
+      {
+        "effectId": "effect:w:1:furious",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:1:gourmands",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:1:junkies",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:1:mutants",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:1:vampires",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:2:hitmans",
+        "category": "weapon",
+        "slot": 2,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:2:v-a-t-s-enhanced",
+        "category": "weapon",
+        "slot": 2,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:3:lightweight",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:3:luck",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:3:perception",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:3:resilient",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:3:steadfast",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:4:polished",
+        "category": "weapon",
+        "slot": 4,
+        "occurrences": 2,
+        "distinctItemCount": 2
+      },
+      {
+        "effectId": "effect:w:1:ferals",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 1,
+        "distinctItemCount": 1
+      },
+      {
+        "effectId": "effect:w:1:hunters",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 1,
+        "distinctItemCount": 1
+      },
+      {
+        "effectId": "effect:w:1:stalkers",
+        "category": "weapon",
+        "slot": 1,
+        "occurrences": 1,
+        "distinctItemCount": 1
+      },
+      {
+        "effectId": "effect:w:2:heavy-hitters",
+        "category": "weapon",
+        "slot": 2,
+        "occurrences": 1,
+        "distinctItemCount": 1
+      },
+      {
+        "effectId": "effect:w:2:steady",
+        "category": "weapon",
+        "slot": 2,
+        "occurrences": 1,
+        "distinctItemCount": 1
+      },
+      {
+        "effectId": "effect:w:3:agility",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 1,
+        "distinctItemCount": 1
+      },
+      {
+        "effectId": "effect:w:3:defenders",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 1,
+        "distinctItemCount": 1
+      },
+      {
+        "effectId": "effect:w:3:glowing",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 1,
+        "distinctItemCount": 1
+      },
+      {
+        "effectId": "effect:w:3:nimble",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 1,
+        "distinctItemCount": 1
+      },
+      {
+        "effectId": "effect:w:3:v-a-t-s-optimized",
+        "category": "weapon",
+        "slot": 3,
+        "occurrences": 1,
+        "distinctItemCount": 1
+      }
+    ],
+    "notes": [
+      "Aggregate only: canonical catalog IDs and counts, no raw export rows, character names or instance IDs.",
+      "Severity first, then stable key. Newly evaluable item count is unknown until a reviewed criterion/dependency graph exists; frequency is a separate research-priority signal, not grade coverage.",
+      "Prerequisites are research tasks, not automatically satisfied game claims. No positive/negative quality judgment is implied by a missing claim.",
+      "All production V2 grades disabled; SELL/SCRIP shadow-only and production scrap disabled."
+    ]
+  },
+  "records": 61,
+  "matchedEquipment": 61,
+  "distinctEquipment": 27,
+  "effectOccurrences": 150,
+  "matchedEffects": 150,
+  "distinctEffects": 44,
+  "fourthStarOccurrences": 2,
+  "fourthStarAssessments": 2,
+  "fourthStarSupportedContributions": 0,
+  "definitiveConfigurationGrades": 0,
+  "provisionalRanges": 0,
+  "baseGrades": 0,
+  "coverage": 0,
+  "target": 55,
+  "targetMet": false,
+  "blockers": {
+    "approved_criterion_graph": 61,
+    "approved_role_benchmark": 61,
+    "installed_mods": 61,
+    "intrinsic_mechanics": 61,
+    "reviewed_current_weapon_model": 61,
+    "stat_adjustment_state": 61,
+    "variant": 59,
+    "fire_mode": 34
+  },
+  "recommendations": {
+    "REVIEW": 61
+  },
+  "actionReadiness": {
+    "KEEP:unknown": 61,
+    "SCRAP_CANDIDATE:blocked": 61,
+    "SCRIP:blocked": 61,
+    "SELL:blocked": 61,
+    "TRADE:unknown": 61
+  },
+  "compatibility": {
+    "unknown": 150
+  },
+  "buildAssessments": 122,
+  "supportedBuildGrades": 0
+}

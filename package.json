@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node generate-data.mjs && tsc && node validate-data.mjs",
-    "test": "node --test test.mjs knowledge.test.mjs evaluation.test.mjs optimization.test.mjs community.test.mjs cli-regression.test.mjs web/service.test.mjs phase7-foundation.test.mjs phase7-knowledge.test.mjs",
+    "test": "node --test test.mjs knowledge.test.mjs evaluation.test.mjs optimization.test.mjs community.test.mjs cli-regression.test.mjs web/service.test.mjs phase7-foundation.test.mjs phase7-knowledge.test.mjs phase7-weapons.test.mjs",
     "import": "node cli.mjs",
     "coverage": "node coverage.mjs",
     "evaluate": "node evaluate.mjs",
@@ -16,7 +16,9 @@
     "test:foundation": "node --test phase7-foundation.test.mjs",
     "knowledge:gaps": "node knowledge-gaps.mjs",
     "knowledge:release": "node knowledge-release-cli.mjs",
-    "test:knowledge": "node --test phase7-knowledge.test.mjs"
+    "test:knowledge": "node --test phase7-knowledge.test.mjs",
+    "test:weapons": "node --test phase7-weapons.test.mjs",
+    "weapon:coverage": "node weapon-coverage.mjs"
   },
   "devDependencies": {
     "typescript": "^5.8.3"

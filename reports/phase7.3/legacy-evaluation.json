@@ -1,0 +1,125 @@
+{
+  "context": {
+    "evaluatedAt": "2026-12-12T06:18:00Z",
+    "gameVersion": "1.7.28.12",
+    "importGameVersion": null
+  },
+  "exporterVersion": "3.02",
+  "exporterGameVersion": null,
+  "importGameVersionAttribution": "unknown",
+  "rulesetVersion": "0.3.0-provisional.1",
+  "catalogRevision": "0.3.0-seed.1",
+  "mechanicsRevision": "0.3.0-mechanics.1",
+  "communityRevision": "unpublished",
+  "inventoryRecords": 1095,
+  "evaluatedEquipment": 246,
+  "byCategory": {
+    "armor": 105,
+    "chassis": 6,
+    "power_armor": 67,
+    "protective_apparel": 2,
+    "underarmor": 5,
+    "weapon": 61
+  },
+  "byRecommendation": {
+    "KEEP": 0,
+    "TRADE": 0,
+    "REVIEW": 245,
+    "SCRAP_CANDIDATE": 0,
+    "PROTECTED": 1
+  },
+  "byArchetype": {
+    "general-purpose": {
+      "profileItemEvaluations": 246,
+      "numericScores": 0,
+      "unknownScores": 246
+    }
+  },
+  "unknownOrUnresolvedEffects": 0,
+  "declaredMissingEffectSlots": 0,
+  "compatibility": {
+    "unknown": 541
+  },
+  "unknownCompatibilityReasons": {
+    "Category/slot match alone does not establish current item-specific compatibility.": 529,
+    "Named item or special restriction requires explicit item-specific eligibility.": 12
+  },
+  "incompleteEvidenceReasons": {
+    "Additional inventory risk": 19,
+    "Collectible value unknown or low confidence": 246,
+    "Collection goals incomplete": 246,
+    "Compatibility unresolved or incompatible": 230,
+    "Confidence below minimum": 246,
+    "Current complete mechanics/identity not verified": 246,
+    "Explicit or hard protection": 1,
+    "Manual review required": 246,
+    "Named or unique item": 5,
+    "One or more dimension scores unknown": 246,
+    "Real-inventory scrap recommendations disabled": 246,
+    "Scrap eligibility not established": 2,
+    "Special mechanics or restrictions unresolved": 246,
+    "Trade value unknown or low confidence": 246
+  },
+  "compatibilityConflicts": 0,
+  "requiresReview": 245,
+  "excludedBySafetyRules": 246,
+  "exclusionsByReason": {
+    "Additional inventory risk": 19,
+    "Collectible value unknown or low confidence": 246,
+    "Collection goals incomplete": 246,
+    "Compatibility unresolved or incompatible": 230,
+    "Confidence below minimum": 246,
+    "Current complete mechanics/identity not verified": 246,
+    "Explicit or hard protection": 1,
+    "Manual review required": 246,
+    "Named or unique item": 5,
+    "One or more dimension scores unknown": 246,
+    "Real-inventory scrap recommendations disabled": 246,
+    "Scrap eligibility not established": 2,
+    "Special mechanics or restrictions unresolved": 246,
+    "Trade value unknown or low confidence": 246
+  },
+  "knowledgeFreshness": {
+    "partial": 67,
+    "provisional": 1480,
+    "stale": 27
+  },
+  "confidenceDistribution": {
+    "zero/insufficient": 246
+  },
+  "communityEvidence": {
+    "applicableRatings": 0,
+    "applicableTradeSummaries": 0,
+    "conflicts": 0
+  },
+  "dimensionCoverage": {
+    "combat": {
+      "known": 0,
+      "unknown": 246
+    },
+    "trade": {
+      "known": 0,
+      "unknown": 246
+    },
+    "collectibility": {
+      "known": 0,
+      "unknown": 246
+    },
+    "utility": {
+      "known": 0,
+      "unknown": 246
+    },
+    "setContribution": {
+      "known": 0,
+      "unknown": 246
+    }
+  },
+  "allDimensionsComplete": 0,
+  "numericDimensionScores": 0,
+  "unknownDimensionScores": 1476,
+  "notes": [
+    "Aggregate only; no character names, item rows or imported IDs.",
+    "Processed does not mean verified or numerically scored.",
+    "No real-inventory scrap candidates enabled."
+  ]
+}

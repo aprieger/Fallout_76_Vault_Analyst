@@ -67,12 +67,14 @@ export function validateMechanicalModel(m, s) {
     requireValid(m.schemaVersion === 1 && id(m.revision) && id(m.gameVersion) && id(m.scopeId) && id(m.methodologyId) && m.gameVersion === s.gameVersion && m.scopeId === s.scopeId && m.methodologyId === s.methodologyId && timestamp(s.asOf) && finite(s.maxAgeDays) && s.maxAgeDays > 0 && strings(s.sourceIds) && strings(s.subjectIds) && strings(m.stageIds) && m.stageIds.length > 0 && record(m.statUnits), 'Invalid model scope');
     for (const [k, u] of Object.entries(m.statUnits))
         requireValid(id(k) && units.includes(u), 'Invalid registered statistic');
+    const allowedScopes = s.claimScopeIds ?? [s.scopeId];
+    requireValid(strings(allowedScopes) && allowedScopes.includes(s.scopeId) && allowedScopes.length <= 5, 'Invalid registered claim subscopes');
     const claims = index(m.claims), conditions = index(m.conditions);
     index(m.rules);
     for (const c of m.conditions)
         validateCondition(c.condition);
     for (const c of m.claims) {
-        requireValid(s.subjectIds.includes(c.subjectId) && id(c.property) && finite(c.value) && c.unit !== null && units.includes(c.unit) && c.scopeId === m.scopeId && c.gameVersion === m.gameVersion && c.methodologyId === m.methodologyId && id(c.rationale) && strings(c.sourceIds) && c.sourceIds.every(x => s.sourceIds.includes(x)) && strings(c.lineageIds) && strings(c.dependencyIds) && ['verified', 'partial', 'provisional', 'conflicting', 'stale', 'unknown', 'not_applicable'].includes(c.status) && ['pending', 'approved', 'rejected'].includes(c.reviewStatus) && (c.verifiedAt === null || timestamp(c.verifiedAt)), 'Invalid claim');
+        requireValid(s.subjectIds.includes(c.subjectId) && id(c.property) && finite(c.value) && c.unit !== null && units.includes(c.unit) && allowedScopes.includes(c.scopeId) && c.gameVersion === m.gameVersion && c.methodologyId === m.methodologyId && id(c.rationale) && strings(c.sourceIds) && c.sourceIds.every(x => s.sourceIds.includes(x)) && strings(c.lineageIds) && strings(c.dependencyIds) && ['verified', 'partial', 'provisional', 'conflicting', 'stale', 'unknown', 'not_applicable'].includes(c.status) && ['pending', 'approved', 'rejected'].includes(c.reviewStatus) && (c.verifiedAt === null || timestamp(c.verifiedAt)), 'Invalid claim');
         if (c.reviewStatus === 'approved')
             requireValid(c.sourceIds.length && c.lineageIds.length && timestamp(c.verifiedAt), 'Approved claim lacks evidence');
     }
@@ -125,7 +127,7 @@ export function applyModifiers(base, m, s, context, subjectIds) {
     const cached = new Map();
     const current = (key) => { if (cached.has(key))
         return cached.get(key); const c = claims.get(key); const valid = c.status === 'verified' && c.reviewStatus === 'approved' && c.verifiedAt !== null && Date.parse(c.verifiedAt) <= Date.parse(s.asOf) && Date.parse(s.asOf) - Date.parse(c.verifiedAt) <= s.maxAgeDays * 86400000 && c.dependencyIds.every(current); cached.set(key, valid); return valid; };
-    if (!base.evidenceIds.every(x => claims.has(x) && current(x)) || !base.evidenceIds.some(x => { const c = claims.get(x); return c.property === base.key && c.unit === base.unit && c.value === base.value && subjectIds.includes(c.subjectId); })) {
+    if (!base.evidenceIds.every(x => claims.has(x) && current(x)) || !base.evidenceIds.some(x => { const c = claims.get(x); return c.scopeId === m.scopeId && c.property === base.key && c.unit === base.unit && c.value === base.value && subjectIds.includes(c.subjectId); })) {
         missing.push('base_evidence');
         return result(null);
     }

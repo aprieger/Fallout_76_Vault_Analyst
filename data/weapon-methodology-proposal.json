@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "revision": "7.3-weapon-methodology-proposal.1",
+  "status": "provisional",
+  "productionScoringEnabled": false,
+  "productionScrapEnabled": false,
+  "sellMode": "shadow",
+  "scripMode": "shadow",
+  "source": "PHASE7.0.1.md section 4.2 (proposed weights, not calibrated)",
+  "roleWeights": [
+    {
+      "roleId": "general-ranged",
+      "status": "provisional",
+      "criteria": [
+        {
+          "id": "sustained_damage",
+          "weight": 30,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "burst_critical",
+          "weight": 20,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "target_effectiveness_range",
+          "weight": 15,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "ap_resource_efficiency",
+          "weight": 15,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "handling_reliability",
+          "weight": 10,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "combat_utility_sustain",
+          "weight": 10,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        }
+      ]
+    },
+    {
+      "roleId": "vats-ranged",
+      "status": "provisional",
+      "criteria": [
+        {
+          "id": "sustained_damage",
+          "weight": 25,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "burst_critical",
+          "weight": 20,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "target_effectiveness_range",
+          "weight": 15,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "ap_resource_efficiency",
+          "weight": 25,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "handling_reliability",
+          "weight": 5,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "combat_utility_sustain",
+          "weight": 10,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        }
+      ]
+    },
+    {
+      "roleId": "free-aim-heavy",
+      "status": "provisional",
+      "criteria": [
+        {
+          "id": "sustained_damage",
+          "weight": 35,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "burst_critical",
+          "weight": 15,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "target_effectiveness_range",
+          "weight": 20,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "ap_resource_efficiency",
+          "weight": 10,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "handling_reliability",
+          "weight": 10,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "combat_utility_sustain",
+          "weight": 10,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        }
+      ]
+    },
+    {
+      "roleId": "melee",
+      "status": "provisional",
+      "criteria": [
+        {
+          "id": "sustained_damage",
+          "weight": 30,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "burst_critical",
+          "weight": 20,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "target_effectiveness_range",
+          "weight": 15,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "ap_resource_efficiency",
+          "weight": 15,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "handling_reliability",
+          "weight": 10,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "combat_utility_sustain",
+          "weight": 10,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        }
+      ]
+    },
+    {
+      "roleId": "explosive",
+      "status": "provisional",
+      "criteria": [
+        {
+          "id": "sustained_damage",
+          "weight": 20,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "burst_critical",
+          "weight": 25,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "target_effectiveness_range",
+          "weight": 15,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "ap_resource_efficiency",
+          "weight": 15,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "handling_reliability",
+          "weight": 10,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        },
+        {
+          "id": "combat_utility_sustain",
+          "weight": 15,
+          "metric": null,
+          "critical": null,
+          "applicabilityRule": null
+        }
+      ]
+    }
+  ],
+  "specializedUtilityWeights": null,
+  "candidateCycleModels": [
+    "magazine",
+    "heavy-magazine",
+    "single-shot-explosive",
+    "conventional-melee",
+    "continuous-melee",
+    "continuous-specialized"
+  ],
+  "approvedPlans": [],
+  "notes": [
+    "No criticality or nonapplicability is inferred without reviewed role criteria.",
+    "Cycle-average candidate equations require current approved timing, damage and applicability evidence. No game-certified equation or anchor is published.",
+    "No specialized utility scoring weights approved. No universal context average."
+  ]
+}

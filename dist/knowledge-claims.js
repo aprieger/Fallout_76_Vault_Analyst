@@ -9,6 +9,7 @@ const numeric = (unit, min = 0, max = Number.MAX_VALUE) => ({ kind: 'number', un
 const boolean = { kind: 'boolean', unit: null };
 export const claimProperties = {
     damage: numeric('damage'), resistance: numeric('resistance'), attack_rate: numeric('attacks_per_second'), charge_time: numeric('seconds'), reload_time: numeric('seconds'), magazine_capacity: numeric('count'), projectile_count: numeric('count'), ap_cost: numeric('ap'), range: numeric('distance'), weight: numeric('weight'),
+    startup_time: numeric('seconds'), cycle_time: numeric('seconds'), tick_damage: numeric('damage'), tick_rate: numeric('ticks_per_second'), active_time: numeric('seconds'), recovery_time: numeric('seconds'), sustained_dps: numeric('damage_per_second'),
     damage_bonus: numeric('damage', -Number.MAX_VALUE), damage_multiplier: numeric('ratio'), resistance_bonus: numeric('resistance', -Number.MAX_VALUE), ap_multiplier: numeric('ratio'),
     full_bonus_health_pct: numeric('pct_points', 0, 100), damage_reduction_cap_fraction: numeric('ratio', 0, 1), full_bonus_max_health_count: numeric('count'), max_health_bonus_cap: numeric('count'), health_threshold_inclusive: boolean, frozen_target_damage_bonus_pct: numeric('pct_points'), cryo_damage_bonus_pct: numeric('pct_points'), fire_damage_bonus_pct: numeric('pct_points'), poison_damage_bonus_pct: numeric('pct_points'), radiation_damage_bonus_pct: numeric('pct_points'), proc_probability: numeric('ratio', 0, 1), reduction_fraction: numeric('ratio', 0, 1),
     charge_time_reduction_applies: boolean, compatibility: boolean, configuration_legal: boolean, intrinsic_mechanics_known: boolean, stacking_known: boolean, activation_known: boolean, trade_eligible: boolean, learning_eligible: boolean, scrip_eligible: boolean, sell_eligible: boolean, utility_mechanics_known: boolean
@@ -120,7 +121,7 @@ export function validateKnowledgeBundle(bundle, registry, mode = 'production') {
         const s = scopeMap.get(c.scopeId), m = methodMap.get(c.methodologyId);
         requireValid(s && m && m.properties.includes(c.property) && (c.subjectId === s.equipmentId || c.subjectId === s.effectId) && id(c.gameVersion) && id(c.rationale) && inList(c.status, statuses) && inList(c.reviewStatus, ['pending', 'approved', 'rejected']) && strings(c.sourceIds) && c.sourceIds.every(x => sourceMap.has(x)) && strings(c.lineageIds) && strings(c.dependencyIds) && (c.verifiedAt === null || isTimestamp(c.verifiedAt)), 'Invalid claim/reference');
         verifyValue(c);
-        const equipmentProperties = ['damage', 'resistance', 'attack_rate', 'charge_time', 'reload_time', 'magazine_capacity', 'projectile_count', 'ap_cost', 'range', 'weight', 'configuration_legal', 'intrinsic_mechanics_known'];
+        const equipmentProperties = ['damage', 'resistance', 'attack_rate', 'charge_time', 'reload_time', 'magazine_capacity', 'projectile_count', 'ap_cost', 'range', 'weight', 'startup_time', 'cycle_time', 'tick_damage', 'tick_rate', 'active_time', 'recovery_time', 'sustained_dps', 'configuration_legal', 'intrinsic_mechanics_known'];
         if (equipmentProperties.includes(c.property))
             requireValid(c.subjectId === s.equipmentId, 'Equipment metric requires equipment subject');
         if (c.property === 'configuration_legal')
@@ -238,6 +239,19 @@ export function validateKnowledgeBundle(bundle, registry, mode = 'production') {
             const { reviewerId: _reviewer, reviewedAt: _reviewed, ...plain } = original;
             requireValid(canonicalJson(c) === canonicalJson(plain), 'Mechanical model claim differs from reviewed record');
         }
+        // Multi-star weapon models may compose independently reviewed effect claims only within the
+        // same exact reference, context, role, level, variant, category and tag scope. The actual claim
+        // records retain their original IDs/scopes; no cross-roll or general-scope copying is allowed.
+        const primary = scopeMap.get(m.scopeId);
+        const claimScopeIds = ordered([m.scopeId, ...m.claims.map(c => c.scopeId)]);
+        const signature = (s) => canonicalJson([s.category, s.equipmentId, s.equipmentSlot, [...s.requiredTags].sort(), s.levelMin, s.levelMax, s.variantId, s.contextId, s.referenceId, s.roleId]);
+        if (claimScopeIds.length > 1) {
+            requireValid(primary.category === 'weapon' && primary.equipmentId !== null && primary.referenceId !== null && primary.levelMin !== null && primary.levelMin === primary.levelMax && primary.contextId !== 'general' && primary.roleId !== null && claimScopeIds.length <= 5, 'Multi-effect model requires exact weapon reference scope');
+            for (const c of m.claims.filter(c => c.scopeId !== m.scopeId)) {
+                const sub = scopeMap.get(c.scopeId);
+                requireValid(sub && sub.effectId !== null && c.subjectId === sub.effectId && signature(primary) === signature(sub), 'Mechanical claim sub-scope does not match exact weapon configuration');
+            }
+        }
         const conditionFields = (c) => { requireValid(record(c), 'Invalid model condition'); switch (c.op) {
             case 'all':
             case 'any':
@@ -261,7 +275,7 @@ export function validateKnowledgeBundle(bundle, registry, mode = 'production') {
         }
         for (const r of m.rules)
             exactKeys(r, 'id subjectId targetStat conditionId parameterClaimId operation stageId stackingGroup stackingPolicy limitClaimId evidenceIds', 'modifier rule');
-        validateMechanicalModel(m, { gameVersion: m.gameVersion, scopeId: m.scopeId, methodologyId: m.methodologyId, asOf, maxAgeDays: sources.maxAgeDays, sourceIds: [...sourceMap.keys()], subjectIds: [...equipment.keys(), ...effects.keys()] });
+        validateMechanicalModel(m, { gameVersion: m.gameVersion, scopeId: m.scopeId, methodologyId: m.methodologyId, asOf, maxAgeDays: sources.maxAgeDays, sourceIds: [...sourceMap.keys()], subjectIds: [...equipment.keys(), ...effects.keys()], claimScopeIds });
     }
     if (mode === 'production')
         requireValid(![...all.keys(), ...scopeMap.keys(), ...methodMap.keys(), ...sourceMap.keys(), ...referenceMap.keys()].some(x => x.startsWith('synthetic-') || x.startsWith('synthetic:')), 'Synthetic identifiers cannot enter production knowledge');
