@@ -18,6 +18,20 @@ export function evaluateCondition(c:Condition,context:Context):Truth{
  const walk=(n:Condition):Truth=>{switch(n.op){case 'all':{const t=n.children.map(walk);return t.includes(false)?false:t.includes(null)?null:true;}case 'any':{const t=n.children.map(walk);return t.includes(true)?true:t.includes(null)?null:false;}case 'not':{const t=walk(n.child);return t===null?null:!t;}case 'hasTag':return context.tags==null?null:context.tags.includes(n.tag);default:{const v=context[n.key];if(v==null)return null;if(n.op==='eq')return v===n.value;if(typeof v!=='number')throw Error('Invalid numeric context');return n.op==='gte'?v>=n.value:v<=n.value;}}};return walk(c);
 }
 export interface ModifierRule{id:string;subjectId:string;targetStat:string;conditionId:string|null;parameterClaimId:string;operation:'add'|'multiply'|'replace'|'cap_min'|'cap_max';stageId:string;stackingGroup:string|null;stackingPolicy:'sum'|'product'|'max'|'exclusive'|'custom_verified';limitClaimId:string|null;evidenceIds:string[]}
+/**
+ * Arithmetic only: does not verify any evidence or authorize scoring.
+ * The reviewed modifier path validates claims, conditions and stacking before calling this.
+ */
+export function applyNumericOperation(value:number,operation:ModifierRule['operation'],parameter:number):number{
+ switch(operation){
+ case 'add':return value+parameter;
+ case 'multiply':return value*parameter;
+ case 'replace':return parameter;
+ case 'cap_min':return Math.max(value,parameter);
+ case 'cap_max':return Math.min(value,parameter);
+ default:throw Error('Unsupported numeric operation');
+ }
+}
 export interface MechanicalModel{schemaVersion:1;revision:string;gameVersion:string;scopeId:string;methodologyId:string;stageIds:string[];statUnits:Record<string,Unit>;conditions:{id:string;condition:Condition}[];claims:Claim<number>[];rules:ModifierRule[]}
 export interface MechanicalScope{gameVersion:string;scopeId:string;methodologyId:string;asOf:string;maxAgeDays:number;sourceIds:string[];subjectIds:string[];/** Only a validated exact-reference adapter may extend the primary scope. */claimScopeIds?:string[]}
 const timestamp=(s:unknown):s is string=>typeof s==='string'&&/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(s)&&Number.isFinite(Date.parse(s));
@@ -41,6 +55,6 @@ export function applyModifiers(base:ObservedStat,m:MechanicalModel,s:MechanicalS
  const claims=index(m.claims);const cached=new Map<string,boolean>();const current=(key:string):boolean=>{if(cached.has(key))return cached.get(key)!;const c=claims.get(key)!;const valid=c.status==='verified'&&c.reviewStatus==='approved'&&c.verifiedAt!==null&&Date.parse(c.verifiedAt)<=Date.parse(s.asOf)&&Date.parse(s.asOf)-Date.parse(c.verifiedAt)<=s.maxAgeDays*86400000&&c.dependencyIds.every(current);cached.set(key,valid);return valid;};
  if(!base.evidenceIds.every(x=>claims.has(x)&&current(x))||!base.evidenceIds.some(x=>{const c=claims.get(x)!;return c.scopeId===m.scopeId&&c.property===base.key&&c.unit===base.unit&&c.value===base.value&&subjectIds.includes(c.subjectId);})){missing.push('base_evidence');return result(null);}evidence.push(...base.evidenceIds);
  let value=base.value;for(const stage of m.stageIds){const active:ModifierRule[]=[];for(const r of m.rules.filter(r=>r.stageId===stage&&r.targetStat===base.key&&subjectIds.includes(r.subjectId)).sort((a,b)=>a.id<b.id?-1:1)){const t=r.conditionId===null?true:evaluateCondition(m.conditions.find(c=>c.id===r.conditionId)!.condition,context);if(t===false)continue;if(t===null){missing.push(r.conditionId!);continue;}const ids=[r.parameterClaimId,...r.evidenceIds,...(r.limitClaimId?[r.limitClaimId]:[])];if(!ids.every(current)){missing.push(...ids.filter(x=>!current(x)));continue;}active.push(r);evidence.push(...ids);rules.push(r.id);}
- if(missing.length)return result(null);if(!active.length)continue;const r=active[0];if(r.stackingPolicy==='exclusive'&&active.length>1){missing.push('exclusive_stack_conflict');return result(null);}const values=active.map(x=>claims.get(x.parameterClaimId)!.value);let p=r.stackingPolicy==='sum'?values.reduce((a,b)=>a+b,0):r.stackingPolicy==='product'?values.reduce((a,b)=>a*b,1):Math.max(...values);if(r.limitClaimId)p=Math.min(p,claims.get(r.limitClaimId)!.value);switch(r.operation){case 'add':value+=p;break;case 'multiply':value*=p;break;case 'replace':value=p;break;case 'cap_min':value=Math.max(value,p);break;case 'cap_max':value=Math.min(value,p);break;}if(!finite(value)){missing.push('nonfinite_result');return result(null);}}
+ if(missing.length)return result(null);if(!active.length)continue;const r=active[0];if(r.stackingPolicy==='exclusive'&&active.length>1){missing.push('exclusive_stack_conflict');return result(null);}const values=active.map(x=>claims.get(x.parameterClaimId)!.value);let p=r.stackingPolicy==='sum'?values.reduce((a,b)=>a+b,0):r.stackingPolicy==='product'?values.reduce((a,b)=>a*b,1):Math.max(...values);if(r.limitClaimId)p=Math.min(p,claims.get(r.limitClaimId)!.value);value=applyNumericOperation(value,r.operation,p);if(!finite(value)){missing.push('nonfinite_result');return result(null);}}
  return result(value);
 }

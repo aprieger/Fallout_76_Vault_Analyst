@@ -56,6 +56,20 @@ export function evaluateCondition(c, context) {
     } };
     return walk(c);
 }
+/**
+ * Arithmetic only: does not verify any evidence or authorize scoring.
+ * The reviewed modifier path validates claims, conditions and stacking before calling this.
+ */
+export function applyNumericOperation(value, operation, parameter) {
+    switch (operation) {
+        case 'add': return value + parameter;
+        case 'multiply': return value * parameter;
+        case 'replace': return parameter;
+        case 'cap_min': return Math.max(value, parameter);
+        case 'cap_max': return Math.min(value, parameter);
+        default: throw Error('Unsupported numeric operation');
+    }
+}
 const timestamp = (s) => typeof s === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(?:\.\d{3})?Z$/.test(s) && Number.isFinite(Date.parse(s));
 function index(list) { requireValid(Array.isArray(list), 'Expected array'); const m = new Map(); for (const x of list) {
     requireValid(record(x) && id(x.id) && !m.has(x.id), 'Invalid/duplicate ID');
@@ -165,23 +179,7 @@ export function applyModifiers(base, m, s, context, subjectIds) {
         let p = r.stackingPolicy === 'sum' ? values.reduce((a, b) => a + b, 0) : r.stackingPolicy === 'product' ? values.reduce((a, b) => a * b, 1) : Math.max(...values);
         if (r.limitClaimId)
             p = Math.min(p, claims.get(r.limitClaimId).value);
-        switch (r.operation) {
-            case 'add':
-                value += p;
-                break;
-            case 'multiply':
-                value *= p;
-                break;
-            case 'replace':
-                value = p;
-                break;
-            case 'cap_min':
-                value = Math.max(value, p);
-                break;
-            case 'cap_max':
-                value = Math.min(value, p);
-                break;
-        }
+        value = applyNumericOperation(value, r.operation, p);
         if (!finite(value)) {
             missing.push('nonfinite_result');
             return result(null);

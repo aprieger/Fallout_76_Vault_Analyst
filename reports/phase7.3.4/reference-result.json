@@ -1,0 +1,272 @@
+{
+  "evidence": {
+    "schemaVersion": 1,
+    "status": "reference-only",
+    "productionEligible": false,
+    "version": "1.7.28.16",
+    "schemaSource": {
+      "commit": "063dd7521543617a84bfb998fe2664d6ed3aa59a",
+      "blob": "bb9291f21342197a56045a8586374fb5278fb8ce"
+    },
+    "sourceSha256": "d60b875c08cf37f4afcc6bb698581b2b1d475806e0e0de227a4bbe796af039ed",
+    "snapshotHashes": {
+      "weap": "c542b7cb7feb99ea8b93788238a651cb6825bd7f827511cbe1a9976547e0fe6e",
+      "omod": "a0bfd72096a746fefc53420a7615d30262ea87794599418890f179800528f93d",
+      "kywd": "0c84f9bedd57e88f08acc5103ca22cff269338dc41dc30a2bb986f9e77232289",
+      "curv": "62ea4a15e2b0a7f467a9c6c7dee399d43b5998e8d3ba1c3ddc44a8c6ad8add0c",
+      "ench": "d8fac292fd2f07fda486d4739a9fde15dad815622ad5c9adf56e13649b880dfa",
+      "mgef": "9f18f04c5157ca7179baef6da4f4d44ead2ad561ab243629a68901a70c4cbb5a",
+      "perk": "438805929522f3c40764383d2932ab2f74e0ae57297e84158808ae161a453fc6"
+    },
+    "weapon": "00004822",
+    "quad": "004F6AB1",
+    "curve": "0080F206",
+    "recordHashes": {
+      "00004822": "2d3ffb0e362aa3e14b95f93acc7cd323c8bd0632641697867d646225c24647be",
+      "004F6AB1": "14e878735a3c579e2bc84bd4d5a8a650b10f6a7663a82aa3a6417b483de11ee8",
+      "0080F206": "cd2114d3008e69e74d728dc802e0cac57df4092ffedee9c78abc84b4b3981c85",
+      "004392CC": "0d7ec7216385e8a85af97e1a7b4be1d53c510ac084d6c534513374829aca4f77",
+      "0072F407": "14a4695e6ea9add3394586b0cb7f0536b8c3ebd54c26b53d1ad734037ed132cf",
+      "0072F408": "d60129db318e3e32ff447fda3370df55979f78689aec6d456735e407eb253759",
+      "0072F409": "ea54edb8e0217f807ed98cff22b5bf27019e93ca6f3a807d06894af8d88ce4aa",
+      "0004F21D": "d0c3e26e09f1ecac43862f90bd04718a1ee1f5ea743d3a1bf4c4b996ed2480d7",
+      "0005E633": "5f6cfbb1e12e958ac04d9e83af9ce3a6be6e74274960fe91f478013049b3d251",
+      "0005E8A1": "069c8b3111937977b468a1d7183162b7bbeaa440f2e0c659f11ae8b625fe1cc0",
+      "0005E9BD": "4f0033a0c5e15f2ffdd969465b7214465e8df781eb382eddf0fc2b9b9077b9e1",
+      "0005EAE6": "e11f7ce1fc3cc3df59a703e7c4596d80a099364dac19198ad281fd85380a8fde",
+      "001F660E": "1490fd1863eee93a48df24dff2f0f0126c6e93b3be0f8dbe472fd8ac268cc5fd",
+      "0027ABFD": "a0bd27d5b7752a7a4004ed7938e7af6cc834d7178cf6fe586d8f80fe16242d9f",
+      "0037D0C1": "7c7637d55b17a347826ebc1c3c3def0469bc3bd0d188d084910992586e883da8",
+      "004519F4": "a56c1d3815e24a36eae5b776c80764ed7bd3675c21f91c2496b8a72b41b5be2e",
+      "005AE916": "c6b72341bf3382734ed3950597a14920e6fb083bd0cd56b8016d3d0cdc076f2d"
+    },
+    "curvePath": "player/damage/damage_universal_tier22.json",
+    "curveSha256": "3e47d9e5487edd1696484fde25cf9ba8376a787091ac15047713edc0d9551f38",
+    "archiveSha256": "e950f3db3fce2dd8c86383c31206d0ac7840f7236bf9ab520261ef07c102b606",
+    "archiveOverrideStatus": "unverified",
+    "startupMetadata": {
+      "buildInfo": {
+        "sha256": "93056c7b97f3b5101520ec13e698ae8766dee4f899c81bb99b9cf7a9997f50a4",
+        "codeVersion": "1.7.28.16",
+        "dataVersion": "1.7.28.17",
+        "buildNumber": "1.7.28.17-RelPC-apricot-koala-PC",
+        "tesVersion": "294.0"
+      },
+      "archiveList": {
+        "sha256": "bb5c8ab1123e7b8bfea2860252cad0eae73e1f62ff943caa84e6c896c2fbef71",
+        "listedUpdateMainArchives": [
+          "SeventySix - 00UpdateMain.ba2",
+          "SeventySix - 01UpdateMain.ba2"
+        ],
+        "actualOverridePresence": null,
+        "effectiveLoadOrder": null
+      },
+      "candidateOverridePath": "misc/curvetables/json/player/damage/damage_universal_tier22.json"
+    },
+    "defaultMods": [
+      "001F660E",
+      "0005E8A1",
+      "0005E633",
+      "0005EAE6",
+      "0005E9BD",
+      "0004F21D",
+      "0037D0C1"
+    ],
+    "checkedModIds": [
+      "0004F21D",
+      "0005E633",
+      "0005E8A1",
+      "0005E9BD",
+      "0005EAE6",
+      "001F660E",
+      "0027ABFD",
+      "0037D0C1",
+      "004519F4",
+      "005AE916"
+    ],
+    "capacity": 12,
+    "ammoPerShot": 1,
+    "quadBonus": 3,
+    "quadCapacity": 48,
+    "quadPropertyOffset": 35,
+    "targetKeyword": {
+      "id": "005FF5F5",
+      "editorId": "ma_legendarycrafting_weaponranged"
+    },
+    "attachPoint": {
+      "id": "001E32C8",
+      "editorId": "ap_Legendary1"
+    },
+    "developerTemplate": "004392CC",
+    "effectChain": {
+      "enchantment": "0072F407",
+      "magicEffect": "0072F408",
+      "perk": "0072F409",
+      "enchantmentMagnitude": 20,
+      "entryPoint": 125,
+      "entryPointName": "Mod Ammo Health Mult",
+      "function": "Add Value",
+      "parameter": 3,
+      "explicitConditionRecords": 0,
+      "runtimeInteraction": "unresolved; do not apply a second capacity bonus"
+    },
+    "rawBaseDamage": 18,
+    "rawAPCost": 15,
+    "damageBonusMultiplier": 1,
+    "damageCurvePoint": 77,
+    "attackDelaySeconds": 0.23000000417232513,
+    "reloadAnimationSeconds": 1.9666767120361328,
+    "projectiles": 1,
+    "grade": null,
+    "blockers": [
+      "archive override and load order unverified",
+      "snapshot omits record form version; exact layout needs independent decoder check",
+      "Quad linked ammo-health perk runtime interaction unresolved; no double application",
+      "controlled measurements and reviewed benchmarks absent"
+    ]
+  },
+  "calculation": {
+    "schemaVersion": 1,
+    "status": "reference-only",
+    "productionEligible": false,
+    "gameVersion": "1.7.28.16",
+    "standard": {
+      "capacity": 12,
+      "assumedAttacksPerSecond": 4.347826008084592,
+      "assumedDamagePerAttack": 77,
+      "assumedAPCostPerAttack": 15,
+      "nominalDamagePerAP": 5.133333333333334,
+      "nominalDamagePerMagazine": 924,
+      "nominalAPPerMagazine": 180,
+      "nominalFiringSeconds": 2.760000050067902,
+      "nominalCycleSeconds": 4.726676762104034,
+      "candidateCycleDamagePerSecond": 195.4861833176615
+    },
+    "quad": {
+      "capacity": 48,
+      "assumedAttacksPerSecond": 4.347826008084592,
+      "assumedDamagePerAttack": 77,
+      "assumedAPCostPerAttack": 15,
+      "nominalDamagePerAP": 5.133333333333334,
+      "nominalDamagePerMagazine": 3696,
+      "nominalAPPerMagazine": 720,
+      "nominalFiringSeconds": 11.040000200271608,
+      "nominalCycleSeconds": 13.006676912307741,
+      "candidateCycleDamagePerSecond": 284.16174438088876
+    },
+    "capacityIncrease": 36,
+    "capacityIncreasePct": 300,
+    "candidateCycleIncreasePct": 45.36154911732615,
+    "reloadsFor48ShotsFromFull": {
+      "standard": 3,
+      "quad": 0
+    },
+    "assumptions": [
+      "Isolated standard template and first-star Quad; no secondary legendary effects or character modifiers.",
+      "Startup curve value treated as nominal unmitigated attack damage; actual damage composition and archive overrides unverified.",
+      "Attack delay is treated as interattack interval; raw reload animation is treated as reload duration; no startup, target resistance, misses, criticals, AP cap or reload buffs.",
+      "Linked ammo-health perk is not applied to capacity a second time. No runtime equivalence is asserted.",
+      "Shared magazine-cycle convention uses N/r, not (N-1)/r. This is a candidate physical model, not measured DPS."
+    ],
+    "assessment": {
+      "grade": null,
+      "score": null,
+      "scoreRange": null,
+      "status": "unknown",
+      "confidenceBand": "unknown",
+      "coverage": null,
+      "contextId": "reference:10mm-standard-quad",
+      "methodologyId": "reference:static-7.3.4",
+      "evidenceIds": [],
+      "sourceIds": [],
+      "ruleIds": [],
+      "reasons": [
+        "No reviewed runtime formula, complete benchmark or publication approval"
+      ],
+      "assumptions": [],
+      "missingKnowledge": [
+        "No reviewed runtime formula, complete benchmark or publication approval"
+      ]
+    },
+    "blockers": [
+      "archive override and load order unverified",
+      "snapshot omits record form version; exact layout needs independent decoder check",
+      "Quad linked ammo-health perk runtime interaction unresolved; no double application",
+      "controlled measurements and reviewed benchmarks absent"
+    ]
+  },
+  "crossCheck": {
+    "originalCohort": true,
+    "weaponRecords": 61,
+    "referenceOnly": true,
+    "records": 2,
+    "groups": [
+      {
+        "group": "non-quad",
+        "records": 1,
+        "capacity": {
+          "count": 1,
+          "min": 12,
+          "max": 12
+        },
+        "damage": {
+          "count": 1,
+          "min": 75.07499694824219,
+          "max": 75.07499694824219
+        },
+        "ap": {
+          "count": 1,
+          "min": 15,
+          "max": 15
+        },
+        "rate": {
+          "count": 1,
+          "min": 43.4782600402832,
+          "max": 43.4782600402832
+        }
+      },
+      {
+        "group": "quad",
+        "records": 1,
+        "capacity": {
+          "count": 1,
+          "min": 48,
+          "max": 48
+        },
+        "damage": {
+          "count": 1,
+          "min": 75.07499694824219,
+          "max": 75.07499694824219
+        },
+        "ap": {
+          "count": 1,
+          "min": 15,
+          "max": 15
+        },
+        "rate": {
+          "count": 1,
+          "min": 43.4782600402832,
+          "max": 43.4782600402832
+        }
+      }
+    ],
+    "capacityMatches": 2,
+    "apMatches": 2,
+    "rateMatches": 2,
+    "damageCurveMatches": 0,
+    "controlledPair": false,
+    "importGameVersion": null,
+    "notes": [
+      "Non-Quad is not necessarily nonlegendary or otherwise identical. Unknown installed mods, character context and import patch remain blockers.",
+      "No grade, score, compatibility publication or recommendation is inferred from displayed observations."
+    ]
+  },
+  "publication": {
+    "revision": "7.2-knowledge.1",
+    "productionScoringEnabled": false,
+    "usableClaims": 0,
+    "mechanicalModels": 0,
+    "verifiedBenchmarks": 0,
+    "referencePublished": false
+  }
+}

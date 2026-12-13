@@ -133,3 +133,12 @@ Run `npm run weapon:observe -- FILE` for aggregate displayed statistics, parsed 
 ### Phase 7.3.4 curve linkage
 
 See [curve normalization](tools/game-data/CURVES.md). The supplied archive contains the native record-limit fix and curve module. Run `py -3 -m unittest discover -s tools/game-data -v` on Windows (20 tests at this checkpoint). Python remains optional for the TypeScript runtime.
+
+
+### Phase 7.3.4 — local mechanical reference
+
+`npm run weapon:reference -- "C:\path\knowledge-cache" "C:\path\itemsmod.ini"` uses the existing pinned seven ESM snapshots and curve ZIP (optional inventory). Emits a 10mm/Quad static reference calculation and grouped card cross-check; no game changes, no publication, no grade. See [PHASE7.3.4.md](PHASE7.3.4.md) and [ROADMAP.md](ROADMAP.md). Keep caches and inventory private; source deliverables do not redistribute them.
+
+### Phase 7.3.5
+
+`npm run weapon:reference -- CACHE [INVENTORY]` now emits a targeted pistol damage-mod trace, scoped archive attestation and observed-damage sensitivity. All reference results remain nonproduction. See PHASE7.3.5.md.

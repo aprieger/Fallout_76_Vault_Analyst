@@ -114,3 +114,13 @@ See [PHASE7.3.md](PHASE7.3.md) and `reports/phase7.3/` for the exact baseline, i
 ## Current checkpoint — 2026-12-12, Phase 7.3.4 handoff
 
 See [HANDOFF.md](HANDOFF.md) and [ROADMAP.md](ROADMAP.md) for the current authoritative execution status. The supplied main(6) archive includes both acquisition hotfixes and the curve normalizer. Revalidated Linux build, 290 Node and 20 Python tests, actual seven snapshots, curve linkage and byte-identical legacy evaluation. 0/61 production weapon grades. Active knowledge unchanged; full external source audit, exact patch/override review, real mechanical vertical slice and Windows acceptance remain outstanding. No GitHub updates performed. Historical sections above remain unchanged.
+
+
+# Phase 7.3.4 — actual 10mm/Quad reference calculation
+
+See [PHASE7.3.4.md](PHASE7.3.4.md) for the complete incremental report, pinned source trace, results, regression logs, blockers and Windows reproduction. One actual static reference comparison (12→48 rounds, candidate cycle 195.49→284.16); 0/61 definitive grades and 0 provisional ranges unchanged, 295 Node/24 Python tests passed locally. No production scoring activation, new state schema or Phase 7.4 work.
+
+
+## Phase 7.3.5
+
+See [PHASE7.3.5.md](PHASE7.3.5.md) for the actual validation increment, evidence, tests and outstanding grade gate.

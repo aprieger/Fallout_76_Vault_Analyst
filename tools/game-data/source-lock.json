@@ -52,6 +52,15 @@
       "role": "calculation comparison",
       "revision": null,
       "status": "license not established; same author as F76Damage"
+    },
+    {
+      "id": "xedit-fo76-schema",
+      "url": "https://github.com/TES5Edit/TES5Edit/blob/063dd7521543617a84bfb998fe2664d6ed3aa59a/Core/wbDefinitionsFO76.pas",
+      "role": "read-only FO76 field layout reference",
+      "revision": "063dd7521543617a84bfb998fe2664d6ed3aa59a",
+      "blobSha": "bb9291f21342197a56045a8586374fb5278fb8ce",
+      "status": "Relevant pinned schema sections inspected through GitHub; no external code copied or executed. Original snapshots omit form version; not an independent decoded export or runtime proof.",
+      "license": "MPL-2.0 (source header); independently written adapter, factual offsets only"
     }
   ]
 }

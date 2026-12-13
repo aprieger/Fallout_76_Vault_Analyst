@@ -1,6 +1,20 @@
 # Next-chat handoff — Vault Analyst
 
-Read **ROADMAP.md** first. Resume Phase 7.3.4 mechanical interpretation, not acquisition infrastructure. User wants real weapon evaluation and measurable progress. Current app is a stable preview, not a graded release.
+Read **ROADMAP.md** first.
+
+## Latest checkpoint — 7.3.5 partial validation
+
+Read `PHASE7.3.5.md` and `reports/phase7.3.5/`. User confirmed Startup contains exact curve; both UpdateMain archives lack it. Full runtime precedence unknown. Windows npm ci/build/295 Node tests and reference/coverage passed for 7.3.4. New 7.3.5 tests 296 Node + 25 Python on Linux. Trace of 52 pistol OMOD roots/89 records found no direct 0.975 or -0.025 Value1 and no damage operation in default chain. Displayed-input sensitivity 190.60→277.06, same candidate +45.36%; no cause, grade or publication. Original 0/61 unchanged. Next: fresh standard level-45 10mm card/export with exact mods and character context; matched Quad timing and independent xEdit decode, then reviewed anchors. Do not repeat archive acquisition or broaden diagnostics. See precise protocol in report. Historical instructions below superseded where conflicting.
+
+## Prior checkpoint — 7.3.4 partial reference implementation (supersedes prior status below)
+
+`PHASE7.3.4.md` and `reports/phase7.3.4/` document the actual numeric comparison. Run `npm run weapon:reference -- CACHE [INVENTORY]` with the existing seven snapshots and curve ZIP (already in the user's consolidated upload, not redistributed). Native standard 10mm/Quad capacity 12→48; candidate cycle damage/sec 195.49→284.16 under explicit unverified assumptions. Original two card capacities/AP/rates match; displayed damage 75.075 vs startup 77. Pinned FO76 xEdit schema commit `063dd7521543617a84bfb998fe2664d6ed3aa59a`. ENCH/MGEF/PERK chain resolved; no second capacity bonus. Startup metadata reports code 1.7.28.16/data 1.7.28.17; two UpdateMain archives listed, override presence and actual precedence unknown. No published claims/models/benchmarks, no grade or provisional range; 0/61 unchanged; 295 Node + 24 Python passing, locked compiler install still blocked. Production safety unchanged.
+
+Next: one exact curve path in the two UpdateMain archives (existing B.A.E.); independent xEdit decode with form versions; matched level-45 standard/Quad-only controlled test as described in the report. Only after review proceed to benchmark and grade. No more acquisition infrastructure.
+
+## Prior handoff (historical; retain for provenance)
+
+ Resume Phase 7.3.4 mechanical interpretation, not acquisition infrastructure. User wants real weapon evaluation and measurable progress. Current app is a stable preview, not a graded release.
 
 ## Baseline
 
