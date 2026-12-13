@@ -45,3 +45,8 @@ class ReferenceDecoder(unittest.TestCase):
         self.assertIsNone(trace['runtimeCause'])
         records['00000002']=make('2','parent',['00000001'],[])
         with self.assertRaises(ValueError):trace_pistol_damage_mods(records,set())
+    def test_pistol_reference_missing_native_records_abstains(self):
+        from reference_pistols import decode_pistol_references, PISTOLS
+        refs=decode_pistol_references({'weap':{}},{},{'formId':'004F6AB1'},3,'005FF5F5','001E32C8')
+        self.assertEqual(len(refs),len(PISTOLS))
+        self.assertTrue(all(r['status']=='blocked' and r['grade'] is None and not r['productionEligible'] for r in refs))

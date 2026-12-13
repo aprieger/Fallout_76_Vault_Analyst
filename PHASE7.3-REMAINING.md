@@ -1,0 +1,25 @@
+# Phase 7.3 — remaining implementation and acceptance
+
+**Checkpoint:** 7.3.6 partial, December 12, 2026 (Arizona). Read with ROADMAP.md, HANDOFF.md and PHASE7.0.1.md. This plan supersedes the earlier condensed 7.3.6–7.3.7 milestone numbering; it does not expand the approved scope. Combine increments where practical. Do not begin Phase 7.4.
+
+## ESM-first methodology (user-approved)
+
+Use the existing 36,440 selected native records and 98,718 curve points; verified FO76-specific schemas establish field and operation meaning. Direct datamined facts, mechanically derived theoretical metrics, and empirical observations are distinct evidence classes. Theoretical comparisons may be definitive within a reviewed scope without empirical gameplay timing. Manual tests are optional for unresolved contradictions, not a routine acceptance gate. Use native timings only within a supported model, state conventions explicitly, and leave unsupported animation/bolt/charge, stacking, conditions or intrinsic interactions unknown. Inventory cards are observations, not clean base inputs. Never reapply modifiers to an adjusted display value. Local snapshot provenance and publisher-confirmed current patch are distinct; retain publication gates and source reuse/lineage review.
+
+## Remaining increments
+
+| Increment | Deliverable and exit criteria | Status |
+|---|---|---|
+| 7.3.6 — first theoretical grade | Finish first complete real theoretical reference model; review exact legality, criterion plan, benchmark configuration and source lineage; publish reviewed claims through existing release validator; demonstrate first real grade in isolated reference evaluation. Keep reference grades separate from owned grades. | Partial: six native default references and six Quad projections, candidate endpoints and gated real scorer implemented; zero approved grades. |
+| 7.3.7 — generalized base evaluation | Resolve native identities, eligible levels, damage curves, default and relevant installed mods, stat units and role-specific models across the 27 distinct original weapon types. Prioritize dependencies with largest actual coverage gain. Report exact coverage and abstentions; no default substitution for unknown owned mods. | Partly advanced by 7.3.6 six-pistol slice; remaining. |
+| 7.3.8 — legendary mechanics | Resolve the 44 distinct effects and 150 occurrences in the original cohort, including conditions, stacking, legal compatibility, intrinsic restrictions, and fourth-star contributions. Reuse supported operations and exact counterfactuals; no application of a display bonus twice. Track compatibility >=143/150 proposed weapon target, without changing global >=514/541 requirement. | Outstanding; Quad static attachment matches are not full legality. |
+| 7.3.9 — inventory grading | Wire approved real configuration models and contextual benchmarks through existing production evaluation. Establish first supported original owned grade, then 15/61, 31/61, 46/61 and 55/61. Keep base, build, scenario, marginal effect and upgrade comparisons separate. Explicitly handle unknown installed mods and adjustment state; use invariance only when proved over all legal possibilities. | Outstanding. |
+| 7.3.10 — weapon acceptance | >=55/61 definitive configuration grades; >=85% exact and >=95% within-one-grade agreement on independently reviewed determinate holdout (report denominator/abstentions); both fourth-star occurrences evaluated or explicitly blocked; locked Windows build/test, representative evaluation <=5s, regression, safety and history checks. | Outstanding. |
+
+## Fixed acceptance rules
+
+Original 61-weapon cohort stays fixed (27 equipment IDs, 150 effect occurrences, 44 distinct effects, two fourth-star occurrences). Newly crafted reference and later exports are separate evidence. Definitive configuration coverage currently 0/61; provisional 0/61; reviewed reference grades 0. Candidate endpoints from selected pistols are not approved benchmarks. Do not treat references, synthetic fixtures, claim counts or partial calculations as definitive owned grades. Report actual coverage before/after each increment. Preserve SCRAP disabled, SELL/SCRIP shadow-only, overrides and historical state. Exporter 3.1 is not accepted by the pinned 3.02 importer; targeted private observation is not migration. Any necessary importer expansion must be explicit, validated and preserve fail-closed protections.
+
+## Smallest next action
+
+Review the six-pistol evidence packet and establish the exact first reference's legal configuration, supported theoretical criterion graph, benchmark methodology and reviewable anchors using existing ESM data. Resolve current-patch/source reuse review and independent schema/operation corroboration for publication. Use the new real-reference scoring path only with a complete approved bundle. No new gameplay recording, archive acquisition, broad worklist or infrastructure phase is required now. If a dependency cannot be established, identify it precisely and proceed with supported mechanics elsewhere rather than invent a grade.

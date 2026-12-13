@@ -1,0 +1,81 @@
+{
+  "baseline": {
+    "revision": "7.2-knowledge.1",
+    "digest": "6672db8bc37266e524d6e7c9c9d8b31ee13cc3b3d6bb9a1d5fb712a7e37872a2",
+    "unchanged": false
+  },
+  "candidate": {
+    "revision": "7.3.6-esm-first-candidate.1",
+    "digest": "fbe1143c98b8e6ee985a5427b5251c5e4ecad8252f4e93e79e5ba0f43dc1862e",
+    "unchanged": false
+  },
+  "candidateStatus": {
+    "schemaVersion": 1,
+    "revision": "7.3.6-esm-first-candidate.1",
+    "manifestHash": "fbe1143c98b8e6ee985a5427b5251c5e4ecad8252f4e93e79e5ba0f43dc1862e",
+    "asOf": "2026-12-13T03:43:00Z",
+    "patch": {
+      "status": "unconfirmed",
+      "gameVersion": null,
+      "lastKnownVersion": "1.7.28.12",
+      "lastKnownReleaseAt": "2026-12-01",
+      "latestUpdateAt": "2026-12-10",
+      "confirmedAt": null,
+      "sourceIds": [
+        "patch",
+        "patch72-hotfix-announcement",
+        "patch72-hotfix-notes"
+      ],
+      "rationale": "December 1 version confirmed in publisher notes. December 10 update detected; exact post-update client version and impact on gear models are not verified. Do not infer continuity."
+    },
+    "publishedClaims": 0,
+    "historicalClaims": 0,
+    "pendingCandidates": 41,
+    "usableClaims": 0,
+    "staleClaims": 0,
+    "verifiedBenchmarks": 0,
+    "mechanicalModels": 0,
+    "productionScoringEnabled": false,
+    "productionScrapEnabled": false,
+    "sellMode": "shadow",
+    "scripMode": "shadow",
+    "note": "Local knowledge sidecar; legacy evaluation and recommendation policy unchanged. Patch status reflects reviewed record, not a live network check."
+  },
+  "rollback": {
+    "revision": "7.2-knowledge.1",
+    "digest": "6672db8bc37266e524d6e7c9c9d8b31ee13cc3b3d6bb9a1d5fb712a7e37872a2",
+    "unchanged": false
+  },
+  "rollbackStatus": {
+    "schemaVersion": 1,
+    "revision": "7.2-knowledge.1",
+    "manifestHash": "6672db8bc37266e524d6e7c9c9d8b31ee13cc3b3d6bb9a1d5fb712a7e37872a2",
+    "asOf": "2026-12-13T03:43:00Z",
+    "patch": {
+      "status": "unconfirmed",
+      "gameVersion": null,
+      "lastKnownVersion": "1.7.28.12",
+      "lastKnownReleaseAt": "2026-12-01",
+      "latestUpdateAt": "2026-12-10",
+      "confirmedAt": null,
+      "sourceIds": [
+        "patch",
+        "patch72-hotfix-announcement",
+        "patch72-hotfix-notes"
+      ],
+      "rationale": "December 1 version confirmed in publisher notes. December 10 update detected; exact post-update client version and impact on gear models are not verified. Do not infer continuity."
+    },
+    "publishedClaims": 0,
+    "historicalClaims": 0,
+    "pendingCandidates": 20,
+    "usableClaims": 0,
+    "staleClaims": 0,
+    "verifiedBenchmarks": 0,
+    "mechanicalModels": 0,
+    "productionScoringEnabled": false,
+    "productionScrapEnabled": false,
+    "sellMode": "shadow",
+    "scripMode": "shadow",
+    "note": "Local knowledge sidecar; legacy evaluation and recommendation policy unchanged. Patch status reflects reviewed record, not a live network check."
+  }
+}

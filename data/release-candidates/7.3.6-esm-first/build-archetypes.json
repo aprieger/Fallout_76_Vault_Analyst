@@ -1,0 +1,284 @@
+{
+  "revision": "0.3.0-archetypes.1",
+  "records": [
+    {
+      "id": "general-purpose",
+      "name": "General purpose",
+      "description": "Editable player preference template; not a verified optimal build.",
+      "preferences": {
+        "equipmentTypes": [],
+        "preferredWeaponTags": [],
+        "playstyle": "general",
+        "health": "unspecified",
+        "vats": "unspecified",
+        "stealth": "unspecified",
+        "fireMode": "unspecified",
+        "offensivePriorities": [],
+        "defensivePriorities": [],
+        "utilityPriorities": [],
+        "preferredEffectIds": [],
+        "damageTypes": [],
+        "tradePreference": "normal",
+        "collectorPreference": "normal"
+      }
+    },
+    {
+      "id": "full-health-ranged",
+      "name": "Full-health ranged",
+      "description": "Editable player preference template; not a verified optimal build.",
+      "preferences": {
+        "equipmentTypes": [
+          "weapon",
+          "armor"
+        ],
+        "preferredWeaponTags": [
+          "ranged"
+        ],
+        "playstyle": "general",
+        "health": "full",
+        "vats": "unspecified",
+        "stealth": "unspecified",
+        "fireMode": "unspecified",
+        "offensivePriorities": [],
+        "defensivePriorities": [],
+        "utilityPriorities": [],
+        "preferredEffectIds": [],
+        "damageTypes": [],
+        "tradePreference": "normal",
+        "collectorPreference": "normal"
+      }
+    },
+    {
+      "id": "low-health-ranged",
+      "name": "Low-health ranged",
+      "description": "Editable player preference template; not a verified optimal build.",
+      "preferences": {
+        "equipmentTypes": [
+          "weapon",
+          "armor"
+        ],
+        "preferredWeaponTags": [
+          "ranged"
+        ],
+        "playstyle": "general",
+        "health": "low",
+        "vats": "unspecified",
+        "stealth": "unspecified",
+        "fireMode": "unspecified",
+        "offensivePriorities": [],
+        "defensivePriorities": [],
+        "utilityPriorities": [],
+        "preferredEffectIds": [],
+        "damageTypes": [],
+        "tradePreference": "normal",
+        "collectorPreference": "normal"
+      }
+    },
+    {
+      "id": "vats-critical",
+      "name": "VATS critical",
+      "description": "Editable player preference template; not a verified optimal build.",
+      "preferences": {
+        "equipmentTypes": [
+          "weapon",
+          "armor"
+        ],
+        "preferredWeaponTags": [],
+        "playstyle": "general",
+        "health": "unspecified",
+        "vats": "preferred",
+        "stealth": "unspecified",
+        "fireMode": "unspecified",
+        "offensivePriorities": [
+          "critical-hits"
+        ],
+        "defensivePriorities": [],
+        "utilityPriorities": [],
+        "preferredEffectIds": [],
+        "damageTypes": [],
+        "tradePreference": "normal",
+        "collectorPreference": "normal"
+      }
+    },
+    {
+      "id": "heavy-gunner",
+      "name": "Heavy gunner",
+      "description": "Editable player preference template; not a verified optimal build.",
+      "preferences": {
+        "equipmentTypes": [
+          "weapon",
+          "power_armor"
+        ],
+        "preferredWeaponTags": [
+          "heavy"
+        ],
+        "playstyle": "general",
+        "health": "unspecified",
+        "vats": "unspecified",
+        "stealth": "unspecified",
+        "fireMode": "unspecified",
+        "offensivePriorities": [],
+        "defensivePriorities": [],
+        "utilityPriorities": [],
+        "preferredEffectIds": [],
+        "damageTypes": [],
+        "tradePreference": "normal",
+        "collectorPreference": "normal"
+      }
+    },
+    {
+      "id": "power-armor",
+      "name": "Power armor",
+      "description": "Editable player preference template; not a verified optimal build.",
+      "preferences": {
+        "equipmentTypes": [
+          "power_armor",
+          "chassis"
+        ],
+        "preferredWeaponTags": [],
+        "playstyle": "general",
+        "health": "unspecified",
+        "vats": "unspecified",
+        "stealth": "unspecified",
+        "fireMode": "unspecified",
+        "offensivePriorities": [],
+        "defensivePriorities": [],
+        "utilityPriorities": [],
+        "preferredEffectIds": [],
+        "damageTypes": [],
+        "tradePreference": "normal",
+        "collectorPreference": "normal"
+      }
+    },
+    {
+      "id": "melee",
+      "name": "Melee",
+      "description": "Editable player preference template; not a verified optimal build.",
+      "preferences": {
+        "equipmentTypes": [
+          "weapon",
+          "armor"
+        ],
+        "preferredWeaponTags": [
+          "melee"
+        ],
+        "playstyle": "general",
+        "health": "unspecified",
+        "vats": "unspecified",
+        "stealth": "unspecified",
+        "fireMode": "unspecified",
+        "offensivePriorities": [
+          "melee"
+        ],
+        "defensivePriorities": [],
+        "utilityPriorities": [],
+        "preferredEffectIds": [],
+        "damageTypes": [],
+        "tradePreference": "normal",
+        "collectorPreference": "normal"
+      }
+    },
+    {
+      "id": "stealth",
+      "name": "Stealth",
+      "description": "Editable player preference template; not a verified optimal build.",
+      "preferences": {
+        "equipmentTypes": [
+          "weapon",
+          "armor"
+        ],
+        "preferredWeaponTags": [],
+        "playstyle": "general",
+        "health": "unspecified",
+        "vats": "unspecified",
+        "stealth": "preferred",
+        "fireMode": "unspecified",
+        "offensivePriorities": [],
+        "defensivePriorities": [],
+        "utilityPriorities": [],
+        "preferredEffectIds": [],
+        "damageTypes": [],
+        "tradePreference": "normal",
+        "collectorPreference": "normal"
+      }
+    },
+    {
+      "id": "commando",
+      "name": "Commando",
+      "description": "Editable player preference template; not a verified optimal build.",
+      "preferences": {
+        "equipmentTypes": [
+          "weapon",
+          "armor"
+        ],
+        "preferredWeaponTags": [
+          "rifle"
+        ],
+        "playstyle": "general",
+        "health": "unspecified",
+        "vats": "unspecified",
+        "stealth": "unspecified",
+        "fireMode": "automatic",
+        "offensivePriorities": [],
+        "defensivePriorities": [],
+        "utilityPriorities": [],
+        "preferredEffectIds": [],
+        "damageTypes": [],
+        "tradePreference": "normal",
+        "collectorPreference": "normal"
+      }
+    },
+    {
+      "id": "rifleman",
+      "name": "Rifleman",
+      "description": "Editable player preference template; not a verified optimal build.",
+      "preferences": {
+        "equipmentTypes": [
+          "weapon",
+          "armor"
+        ],
+        "preferredWeaponTags": [
+          "rifle"
+        ],
+        "playstyle": "general",
+        "health": "unspecified",
+        "vats": "unspecified",
+        "stealth": "unspecified",
+        "fireMode": "semi-automatic",
+        "offensivePriorities": [],
+        "defensivePriorities": [],
+        "utilityPriorities": [],
+        "preferredEffectIds": [],
+        "damageTypes": [],
+        "tradePreference": "normal",
+        "collectorPreference": "normal"
+      }
+    },
+    {
+      "id": "shotgun",
+      "name": "Shotgun",
+      "description": "Editable player preference template; not a verified optimal build.",
+      "preferences": {
+        "equipmentTypes": [
+          "weapon",
+          "armor"
+        ],
+        "preferredWeaponTags": [
+          "shotgun"
+        ],
+        "playstyle": "general",
+        "health": "unspecified",
+        "vats": "unspecified",
+        "stealth": "unspecified",
+        "fireMode": "unspecified",
+        "offensivePriorities": [],
+        "defensivePriorities": [],
+        "utilityPriorities": [],
+        "preferredEffectIds": [],
+        "damageTypes": [],
+        "tradePreference": "normal",
+        "collectorPreference": "normal"
+      }
+    }
+  ]
+}

@@ -6,7 +6,7 @@ import {createHash} from 'node:crypto';
 import {loadRelease} from './release-manifest.mjs';
 import {validateRelease,knowledgeStatus} from './knowledge-release.mjs';
 import {parseInventory} from './dist/importer.js';
-import {compareTenMm,crossCheckTenMm,observedDamageSensitivity} from './dist/weapon-reference.js';
+import {compareTenMm,crossCheckTenMm,observedDamageSensitivity,comparePistolReferences} from './dist/weapon-reference.js';
 try{
  const [cache,inventory,...extra]=process.argv.slice(2);
  if(!cache||extra.length)throw Error('Usage: weapon:reference -- CACHE [INVENTORY]');
@@ -16,6 +16,7 @@ try{
  if(proc.error||proc.status!==0)throw Error('Pinned local decoder failed; run reference_10mm.py directly to inspect the exact dependency');
  const evidence=JSON.parse(proc.stdout);
  const result=compareTenMm(evidence);
+ const theoreticalPistolReferences=comparePistolReferences(evidence);
  // Historical user attestation applies only to the exact pinned source/curve bytes.
  const attestation=JSON.parse(readFileSync(new URL('./reports/phase7.3.5/user-validation.json',import.meta.url),'utf8'));
  const archiveInspection=attestation.esmSha256===evidence.sourceSha256&&
@@ -33,7 +34,7 @@ try{
   crossCheck={originalCohort:hash==='2efe7385623db4455825f970aa8deb6a1fecd25d6d8a87e7c8051e59cbc4fb24',
    weaponRecords:items.filter(i=>i.category==='weapon').length,...crossCheckTenMm(items,evidence)};
  }
- console.log(JSON.stringify({evidence,calculation:result,crossCheck,archiveInspection,
+ console.log(JSON.stringify({evidence,calculation:result,crossCheck,archiveInspection,theoreticalPistolReferences,
   observedDamageSensitivity:crossCheck?observedDamageSensitivity(evidence,crossCheck):null,
   publication:{revision:status.revision,productionScoringEnabled:status.productionScoringEnabled,
    usableClaims:status.usableClaims,mechanicalModels:status.mechanicalModels,verifiedBenchmarks:status.verifiedBenchmarks,

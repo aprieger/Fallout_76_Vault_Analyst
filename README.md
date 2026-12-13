@@ -142,3 +142,7 @@ See [curve normalization](tools/game-data/CURVES.md). The supplied archive conta
 ### Phase 7.3.5
 
 `npm run weapon:reference -- CACHE [INVENTORY]` now emits a targeted pistol damage-mod trace, scoped archive attestation and observed-damage sensitivity. All reference results remain nonproduction. See PHASE7.3.5.md.
+
+### Phase 7.3.6 ESM-first checkpoint
+
+See [remaining plan](PHASE7.3-REMAINING.md) and [implementation report](PHASE7.3.6.md). Existing `npm run weapon:reference -- CACHE [ORIGINAL_INVENTORY]` now includes six native default pistol references and conditional Quad projections. Only the 10mm has a candidate cycle DPS calculation. Candidate endpoints and pending claims are not grades. Validate inactive candidate with `npm run knowledge:release -- validate --data-dir data/release-candidates/7.3.6-esm-first --as-of 2026-12-13T03:43:00Z`. Exporter 3.1 observations are separate; production importer remains pinned to 3.02. No further gameplay is mandatory for theoretical scoring.

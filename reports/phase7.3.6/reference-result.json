@@ -1,0 +1,2011 @@
+{
+  "evidence": {
+    "schemaVersion": 1,
+    "status": "reference-only",
+    "productionEligible": false,
+    "version": "1.7.28.16",
+    "schemaSource": {
+      "commit": "063dd7521543617a84bfb998fe2664d6ed3aa59a",
+      "blob": "bb9291f21342197a56045a8586374fb5278fb8ce"
+    },
+    "sourceSha256": "d60b875c08cf37f4afcc6bb698581b2b1d475806e0e0de227a4bbe796af039ed",
+    "snapshotHashes": {
+      "weap": "c542b7cb7feb99ea8b93788238a651cb6825bd7f827511cbe1a9976547e0fe6e",
+      "omod": "a0bfd72096a746fefc53420a7615d30262ea87794599418890f179800528f93d",
+      "kywd": "0c84f9bedd57e88f08acc5103ca22cff269338dc41dc30a2bb986f9e77232289",
+      "curv": "62ea4a15e2b0a7f467a9c6c7dee399d43b5998e8d3ba1c3ddc44a8c6ad8add0c",
+      "ench": "d8fac292fd2f07fda486d4739a9fde15dad815622ad5c9adf56e13649b880dfa",
+      "mgef": "9f18f04c5157ca7179baef6da4f4d44ead2ad561ab243629a68901a70c4cbb5a",
+      "perk": "438805929522f3c40764383d2932ab2f74e0ae57297e84158808ae161a453fc6"
+    },
+    "weapon": "00004822",
+    "quad": "004F6AB1",
+    "curve": "0080F206",
+    "recordHashes": {
+      "00004822": "2d3ffb0e362aa3e14b95f93acc7cd323c8bd0632641697867d646225c24647be",
+      "004F6AB1": "14e878735a3c579e2bc84bd4d5a8a650b10f6a7663a82aa3a6417b483de11ee8",
+      "0080F206": "cd2114d3008e69e74d728dc802e0cac57df4092ffedee9c78abc84b4b3981c85",
+      "004392CC": "0d7ec7216385e8a85af97e1a7b4be1d53c510ac084d6c534513374829aca4f77",
+      "0072F407": "14a4695e6ea9add3394586b0cb7f0536b8c3ebd54c26b53d1ad734037ed132cf",
+      "0072F408": "d60129db318e3e32ff447fda3370df55979f78689aec6d456735e407eb253759",
+      "0072F409": "ea54edb8e0217f807ed98cff22b5bf27019e93ca6f3a807d06894af8d88ce4aa",
+      "0004F21D": "d0c3e26e09f1ecac43862f90bd04718a1ee1f5ea743d3a1bf4c4b996ed2480d7",
+      "0005E633": "5f6cfbb1e12e958ac04d9e83af9ce3a6be6e74274960fe91f478013049b3d251",
+      "0005E8A1": "069c8b3111937977b468a1d7183162b7bbeaa440f2e0c659f11ae8b625fe1cc0",
+      "0005E9BD": "4f0033a0c5e15f2ffdd969465b7214465e8df781eb382eddf0fc2b9b9077b9e1",
+      "0005EAE6": "e11f7ce1fc3cc3df59a703e7c4596d80a099364dac19198ad281fd85380a8fde",
+      "001F660E": "1490fd1863eee93a48df24dff2f0f0126c6e93b3be0f8dbe472fd8ac268cc5fd",
+      "0027ABFD": "a0bd27d5b7752a7a4004ed7938e7af6cc834d7178cf6fe586d8f80fe16242d9f",
+      "0037D0C1": "7c7637d55b17a347826ebc1c3c3def0469bc3bd0d188d084910992586e883da8",
+      "004519F4": "a56c1d3815e24a36eae5b776c80764ed7bd3675c21f91c2496b8a72b41b5be2e",
+      "005AE916": "c6b72341bf3382734ed3950597a14920e6fb083bd0cd56b8016d3d0cdc076f2d"
+    },
+    "curvePath": "player/damage/damage_universal_tier22.json",
+    "curveSha256": "3e47d9e5487edd1696484fde25cf9ba8376a787091ac15047713edc0d9551f38",
+    "archiveSha256": "e950f3db3fce2dd8c86383c31206d0ac7840f7236bf9ab520261ef07c102b606",
+    "archiveOverrideStatus": "unverified",
+    "startupMetadata": {
+      "buildInfo": null,
+      "archiveList": null,
+      "candidateOverridePath": "misc/curvetables/json/player/damage/damage_universal_tier22.json"
+    },
+    "damageModTrace": {
+      "scope": "pistol-named OMOD roots and recursive includes; not all legal configurations",
+      "roots": 52,
+      "records": 89,
+      "operations": [
+        {
+          "record": "0027AC24",
+          "editorId": "_PARENT_mod_WEAPON_GENERIC_Damage_Tier2",
+          "payloadSha256": "5f32b4870e026ed7feecaf8498b7cdd96fa9236e8e45d85f7496b4822d7054a3",
+          "offset": 172,
+          "property": 106,
+          "function": 2,
+          "value1": 0.3499999940395355,
+          "value2Raw": 1051931443,
+          "curve": "00000000",
+          "defaultChain": false
+        },
+        {
+          "record": "0027AC25",
+          "editorId": "_PARENT_mod_WEAPON_GENERIC_Damage_Tier1",
+          "payloadSha256": "5cb372ef28065f99d9f09ca3bc055119457a2db3b726127bfd2f05d9a002d646",
+          "offset": 172,
+          "property": 106,
+          "function": 2,
+          "value1": 0.25,
+          "value2Raw": 1048576000,
+          "curve": "00000000",
+          "defaultChain": false
+        },
+        {
+          "record": "004709B1",
+          "editorId": "_PARENT_mod_WEAPON_GENERIC_AntiScorchBeast",
+          "payloadSha256": "172d7507bfc753c93db55567659fb7341fcd088c290c891ab56a60868f751450",
+          "offset": 340,
+          "property": 106,
+          "function": 2,
+          "value1": 0.3499999940395355,
+          "value2Raw": 0,
+          "curve": "00000000",
+          "defaultChain": false
+        },
+        {
+          "record": "006B90D2",
+          "editorId": "_PARENT_mod_Scorchedkiller_Weapon",
+          "payloadSha256": "cf458f5ae7e70069d274fe7f10993fd354c7bd67ec05445cd0ea12573b3dc957",
+          "offset": 52,
+          "property": 28,
+          "function": 1,
+          "value1": -0.20000000298023224,
+          "value2Raw": 0,
+          "curve": "00000000",
+          "defaultChain": false
+        },
+        {
+          "record": "0080FC13",
+          "editorId": "_PARENT_mod_WEAPON_Receiver_Automatic_BaseProperties",
+          "payloadSha256": "ea1b0bd4e9c21c34b936af8833655e380fd2a45a12c15f0f5f32f0d5e68e917f",
+          "offset": 220,
+          "property": 28,
+          "function": 1,
+          "value1": -0.30000001192092896,
+          "value2Raw": 0,
+          "curve": "00000000",
+          "defaultChain": false
+        }
+      ],
+      "directRatioCandidates": [],
+      "runtimeCause": null
+    },
+    "pistolReferences": [
+      {
+        "status": "reference-only",
+        "equipmentId": "weapon:10mm-pistol",
+        "weapon": "00004822",
+        "editorId": "10mm",
+        "level": 45,
+        "eligibleLevels": [
+          1,
+          15,
+          25,
+          35,
+          45
+        ],
+        "recordHashes": {
+          "00004822": "2d3ffb0e362aa3e14b95f93acc7cd323c8bd0632641697867d646225c24647be",
+          "0080F206": "cd2114d3008e69e74d728dc802e0cac57df4092ffedee9c78abc84b4b3981c85",
+          "0004F21D": "d0c3e26e09f1ecac43862f90bd04718a1ee1f5ea743d3a1bf4c4b996ed2480d7",
+          "0005E633": "5f6cfbb1e12e958ac04d9e83af9ce3a6be6e74274960fe91f478013049b3d251",
+          "0005E8A1": "069c8b3111937977b468a1d7183162b7bbeaa440f2e0c659f11ae8b625fe1cc0",
+          "0005E9BD": "4f0033a0c5e15f2ffdd969465b7214465e8df781eb382eddf0fc2b9b9077b9e1",
+          "0005EAE6": "e11f7ce1fc3cc3df59a703e7c4596d80a099364dac19198ad281fd85380a8fde",
+          "001F660E": "1490fd1863eee93a48df24dff2f0f0126c6e93b3be0f8dbe472fd8ac268cc5fd",
+          "0027ABFD": "a0bd27d5b7752a7a4004ed7938e7af6cc834d7178cf6fe586d8f80fe16242d9f",
+          "0037D0C1": "7c7637d55b17a347826ebc1c3c3def0469bc3bd0d188d084910992586e883da8",
+          "005AE916": "c6b72341bf3382734ed3950597a14920e6fb083bd0cd56b8016d3d0cdc076f2d"
+        },
+        "defaultMods": [
+          "001F660E",
+          "0005E8A1",
+          "0005E633",
+          "0005EAE6",
+          "0005E9BD",
+          "0004F21D",
+          "0037D0C1"
+        ],
+        "checkedModIds": [
+          "0004F21D",
+          "0005E633",
+          "0005E8A1",
+          "0005E9BD",
+          "0005EAE6",
+          "001F660E",
+          "0027ABFD",
+          "0037D0C1",
+          "005AE916"
+        ],
+        "operations": [
+          {
+            "record": "001F660E",
+            "offset": 63,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454136,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "005AE916",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 5957946,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0005E8A1",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 151576,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0005E633",
+            "offset": 43,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 325164,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0005EAE6",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454151,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0005E9BD",
+            "offset": 36,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454159,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0004F21D",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1458851,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0004F21D",
+            "offset": 52,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 325164,
+            "value2Raw": 2,
+            "curve": "00000000"
+          }
+        ],
+        "curve": "0080F206",
+        "curvePath": "player/damage/damage_universal_tier22.json",
+        "curveSha256": "3e47d9e5487edd1696484fde25cf9ba8376a787091ac15047713edc0d9551f38",
+        "damageCurvePoint": 77,
+        "capacity": 12,
+        "ammoPerShot": 1,
+        "projectiles": 1,
+        "nativeAPCost": 15,
+        "apModifier": 0,
+        "apModifierEvidence": null,
+        "nativeSpeed": 1,
+        "nativeReloadSpeed": 1,
+        "nativeAttackDelaySeconds": 0.23000000417232513,
+        "nativeReloadAnimationSeconds": 1.9666767120361328,
+        "timingModel": "magazine",
+        "boltActionFlag": false,
+        "sequentialReloadKeyword": false,
+        "quadAttachEvidence": {
+          "weaponTargetKeyword": "005FF5F5",
+          "attachPoint": "001E32C8",
+          "matches": true,
+          "effectRecord": "004F6AB1",
+          "capacityBonus": 3
+        },
+        "productionEligible": false,
+        "grade": null
+      },
+      {
+        "status": "reference-only",
+        "equipmentId": "weapon:pipe-pistol",
+        "weapon": "00024F55",
+        "editorId": "PipeGun",
+        "level": 50,
+        "eligibleLevels": [
+          1,
+          5,
+          10,
+          20,
+          30,
+          40,
+          50
+        ],
+        "recordHashes": {
+          "00024F55": "7710f32ab0b9f45f3e6ed5c8ae839bf920e0689ffea5b5333cc6a3cbda374451",
+          "0080F203": "0dbb2baada7e365c84c4ada426e0ffd9cf0f65b22890e632eddd1ceaf974183f",
+          "0004F21D": "d0c3e26e09f1ecac43862f90bd04718a1ee1f5ea743d3a1bf4c4b996ed2480d7",
+          "0027ABFE": "e4e06dc5c3fd2db164480cc991debae7e5d8fef1d0486c030e0fb1724be98581",
+          "002D5DD7": "2ce3b937c4abc423a5b7571df6514b5126fccb13ad38d50152b9bcbdbf82d4f4",
+          "002D5DDD": "2b290c3ac684c1627478d08ba62659dec8dcf4ba3b6f7fb82dd155b3db64f9b3",
+          "002D5DF9": "96ff6613bc9e993b80d5f1ed485f87abaec304be2ff2c6c301a8289de41482bf",
+          "002D5E2C": "7019ce04ae55074f272dd1824d49f8524e60d974feeb2e39052463f081d39f5c",
+          "002D5E43": "df603a559afeb795053ba7d2e54e37a06dc7af529173462b8efcff52786931c4",
+          "005AE921": "7b0230d2dbc157831e8fb62cc50664ed5f04c85541361870cf97bd30568d131d"
+        },
+        "defaultMods": [
+          "002D5E2C",
+          "002D5DD7",
+          "002D5DDD",
+          "002D5DF9",
+          "002D5E43",
+          "0004F21D"
+        ],
+        "checkedModIds": [
+          "0004F21D",
+          "0027ABFE",
+          "002D5DD7",
+          "002D5DDD",
+          "002D5DF9",
+          "002D5E2C",
+          "002D5E43",
+          "005AE921"
+        ],
+        "operations": [
+          {
+            "record": "002D5E2C",
+            "offset": 59,
+            "property": 31,
+            "type": 4,
+            "function": 1,
+            "value1": 661788,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5E2C",
+            "offset": 83,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454136,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "005AE921",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 5957941,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5DD7",
+            "offset": 39,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 151573,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 28,
+            "property": 34,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 52,
+            "property": 33,
+            "type": 1,
+            "function": 1,
+            "value1": 0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 76,
+            "property": 41,
+            "type": 1,
+            "function": 1,
+            "value1": -0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 100,
+            "property": 42,
+            "type": 1,
+            "function": 1,
+            "value1": 0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 124,
+            "property": 79,
+            "type": 1,
+            "function": 1,
+            "value1": -0.10000000149011612,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 148,
+            "property": 3,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 172,
+            "property": 2,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 196,
+            "property": 102,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 220,
+            "property": 83,
+            "type": 1,
+            "function": 1,
+            "value1": -0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 244,
+            "property": 97,
+            "type": 1,
+            "function": 1,
+            "value1": 0.10000000149011612,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5DDD",
+            "offset": 32,
+            "property": 73,
+            "type": 4,
+            "function": 0,
+            "value1": 275277,
+            "value2Raw": 3,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5DDD",
+            "offset": 56,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 129352,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5DDD",
+            "offset": 80,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 151576,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5DDD",
+            "offset": 104,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 303264,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5DDD",
+            "offset": 128,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 545545,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5DDD",
+            "offset": 152,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 5287904,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5DF9",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454151,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5E43",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454159,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0004F21D",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1458851,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0004F21D",
+            "offset": 52,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 325164,
+            "value2Raw": 2,
+            "curve": "00000000"
+          }
+        ],
+        "curve": "0080F203",
+        "curvePath": "player/damage/damage_universal_tier19.json",
+        "curveSha256": "3eab5d9002684fba79748b98e0b7d1c276c2fb453d55687225ac2e06cacfc216",
+        "damageCurvePoint": 66,
+        "capacity": 12,
+        "ammoPerShot": 1,
+        "projectiles": 1,
+        "nativeAPCost": 13,
+        "apModifier": -0.10000000149011612,
+        "apModifierEvidence": {
+          "record": "0027ABFE",
+          "offset": 124,
+          "property": 79,
+          "type": 1,
+          "function": 1,
+          "value1": -0.10000000149011612,
+          "value2Raw": 0,
+          "curve": "00000000"
+        },
+        "nativeSpeed": 1,
+        "nativeReloadSpeed": 1,
+        "nativeAttackDelaySeconds": 0.17000000178813934,
+        "nativeReloadAnimationSeconds": 10,
+        "timingModel": null,
+        "boltActionFlag": false,
+        "sequentialReloadKeyword": false,
+        "quadAttachEvidence": {
+          "weaponTargetKeyword": "005FF5F5",
+          "attachPoint": "001E32C8",
+          "matches": true,
+          "effectRecord": "004F6AB1",
+          "capacityBonus": 3
+        },
+        "productionEligible": false,
+        "grade": null
+      },
+      {
+        "status": "reference-only",
+        "equipmentId": "weapon:44-pistol",
+        "weapon": "000CE97D",
+        "editorId": "44",
+        "level": 45,
+        "eligibleLevels": [
+          5,
+          15,
+          25,
+          35,
+          45
+        ],
+        "recordHashes": {
+          "000CE97D": "1a4f61f43a3998d1e552e25544f7575a82a470fa18410f4291060b2654193773",
+          "0080F210": "78a0dfedd8996206a153bd54724204b16f5c961649f547d35729ea4402e5a3eb",
+          "00158240": "212376955f857581150bc00985f154481853e128f11d5953b6c514de14fd7661",
+          "00158253": "ffb61156f39bbd99bb97acbe0d3761a87e050e7e9b9ff354ccba03731e001578",
+          "001A05D8": "d96515dc5d1b9130ad5016cf986fe044fad1b6c90571dd4b35d866ea2fc98876",
+          "001A05E3": "8022733c1eab3da919729f0820fe089e037274d1fcc14a0ea01ee3ea8f8b5073",
+          "0027ABFE": "e4e06dc5c3fd2db164480cc991debae7e5d8fef1d0486c030e0fb1724be98581",
+          "0037D0C1": "7c7637d55b17a347826ebc1c3c3def0469bc3bd0d188d084910992586e883da8",
+          "005AE917": "d34d2dadc785ea91625a5205c802f59294fd4f9c4bfed38171bb276292fdf972"
+        },
+        "defaultMods": [
+          "001A05D8",
+          "00158253",
+          "001A05E3",
+          "00158240",
+          "0037D0C1"
+        ],
+        "checkedModIds": [
+          "00158240",
+          "00158253",
+          "001A05D8",
+          "001A05E3",
+          "0027ABFE",
+          "0037D0C1",
+          "005AE917"
+        ],
+        "operations": [
+          {
+            "record": "001A05D8",
+            "offset": 47,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454136,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "005AE917",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 5957940,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "00158253",
+            "offset": 32,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 151576,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "001A05E3",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454159,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "00158240",
+            "offset": 43,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 325164,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "00158240",
+            "offset": 67,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 151575,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 28,
+            "property": 34,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 52,
+            "property": 33,
+            "type": 1,
+            "function": 1,
+            "value1": 0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 76,
+            "property": 41,
+            "type": 1,
+            "function": 1,
+            "value1": -0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 100,
+            "property": 42,
+            "type": 1,
+            "function": 1,
+            "value1": 0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 124,
+            "property": 79,
+            "type": 1,
+            "function": 1,
+            "value1": -0.10000000149011612,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 148,
+            "property": 3,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 172,
+            "property": 2,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 196,
+            "property": 102,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 220,
+            "property": 83,
+            "type": 1,
+            "function": 1,
+            "value1": -0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 244,
+            "property": 97,
+            "type": 1,
+            "function": 1,
+            "value1": 0.10000000149011612,
+            "value2Raw": 0,
+            "curve": "00000000"
+          }
+        ],
+        "curve": "0080F210",
+        "curvePath": "player/damage/damage_universal_tier32.json",
+        "curveSha256": "4019af9b315c4d020b50efce453dda1a7f9798cef70bb87484201ef6581e0231",
+        "damageCurvePoint": 161,
+        "capacity": 6,
+        "ammoPerShot": 1,
+        "projectiles": 1,
+        "nativeAPCost": 20,
+        "apModifier": -0.10000000149011612,
+        "apModifierEvidence": {
+          "record": "0027ABFE",
+          "offset": 124,
+          "property": 79,
+          "type": 1,
+          "function": 1,
+          "value1": -0.10000000149011612,
+          "value2Raw": 0,
+          "curve": "00000000"
+        },
+        "nativeSpeed": 1,
+        "nativeReloadSpeed": 1,
+        "nativeAttackDelaySeconds": 0.15000000596046448,
+        "nativeReloadAnimationSeconds": 3.333343505859375,
+        "timingModel": null,
+        "boltActionFlag": true,
+        "sequentialReloadKeyword": false,
+        "quadAttachEvidence": {
+          "weaponTargetKeyword": "005FF5F5",
+          "attachPoint": "001E32C8",
+          "matches": true,
+          "effectRecord": "004F6AB1",
+          "capacityBonus": 3
+        },
+        "productionEligible": false,
+        "grade": null
+      },
+      {
+        "status": "reference-only",
+        "equipmentId": "weapon:western-revolver",
+        "weapon": "00113D6A",
+        "editorId": "DLC04_Revolver",
+        "level": 50,
+        "eligibleLevels": [
+          20,
+          30,
+          40,
+          50
+        ],
+        "recordHashes": {
+          "00113D6A": "8bf4db66e4a7f16499ee720502c158f0d82ec42215b201f2d1fbfcddaaa48a50",
+          "0080F211": "2188ac2721063091c93260d068726f6a4174e1c9676ee2d0f8434bbf6a179d76",
+          "0027ABFD": "a0bd27d5b7752a7a4004ed7938e7af6cc834d7178cf6fe586d8f80fe16242d9f",
+          "0052707E": "a340d29ba54dac939f4a5850d132d7a98a3f8ee28463abe6b82fdc377533287d",
+          "00527082": "39164d518e8cc7ba4553d9299287f510b72413f54003ad72f1248942493f30a6",
+          "00527089": "fb1183df0b2ffd4a95181bbe99a3e87ad282d1ce681009989479838431dfaac2",
+          "00527093": "fd0db9177c296655f3dfe78dcade2c836ab6eac58f431a1f94d3733fae6657fa",
+          "005AE917": "d34d2dadc785ea91625a5205c802f59294fd4f9c4bfed38171bb276292fdf972"
+        },
+        "defaultMods": [
+          "00527089",
+          "00527082",
+          "00527093",
+          "0052707E"
+        ],
+        "checkedModIds": [
+          "0027ABFD",
+          "0052707E",
+          "00527082",
+          "00527089",
+          "00527093",
+          "005AE917"
+        ],
+        "operations": [
+          {
+            "record": "00527089",
+            "offset": 47,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454136,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "005AE917",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 5957940,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "00527082",
+            "offset": 32,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 151576,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "00527082",
+            "offset": 56,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 303264,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "00527093",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454159,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0052707E",
+            "offset": 43,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 325164,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0052707E",
+            "offset": 67,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 151575,
+            "value2Raw": 2,
+            "curve": "00000000"
+          }
+        ],
+        "curve": "0080F211",
+        "curvePath": "player/damage/damage_universal_tier33.json",
+        "curveSha256": "0c43576489080fa697e2bb1f6b346e331f1ac721ea35172a3f0743e425226b7c",
+        "damageCurvePoint": 194,
+        "capacity": 6,
+        "ammoPerShot": 1,
+        "projectiles": 1,
+        "nativeAPCost": 22,
+        "apModifier": 0,
+        "apModifierEvidence": null,
+        "nativeSpeed": 1,
+        "nativeReloadSpeed": 1,
+        "nativeAttackDelaySeconds": 0.15000000596046448,
+        "nativeReloadAnimationSeconds": 3.333343505859375,
+        "timingModel": null,
+        "boltActionFlag": true,
+        "sequentialReloadKeyword": false,
+        "quadAttachEvidence": {
+          "weaponTargetKeyword": "005FF5F5",
+          "attachPoint": "001E32C8",
+          "matches": true,
+          "effectRecord": "004F6AB1",
+          "capacityBonus": 3
+        },
+        "productionEligible": false,
+        "grade": null
+      },
+      {
+        "status": "reference-only",
+        "equipmentId": "weapon:pipe-revolver",
+        "weapon": "0014831B",
+        "editorId": "PipeRevolver",
+        "level": 50,
+        "eligibleLevels": [
+          1,
+          5,
+          10,
+          20,
+          30,
+          40,
+          50
+        ],
+        "recordHashes": {
+          "0014831B": "a8dc3c2d907c92904f18e292d9087a5e8a81b8d4792d87222f60adf3dc5435fd",
+          "0080F20F": "e1f191ec63920874515560a1744569452cd3e96caf0d2462fb4fde72dd0afedb",
+          "0004F21D": "d0c3e26e09f1ecac43862f90bd04718a1ee1f5ea743d3a1bf4c4b996ed2480d7",
+          "000556F0": "c4cbb58e896afbdcf1227e5e2d2f0fb397ed4ac972749dadc8b252f7718df85c",
+          "0027ABFE": "e4e06dc5c3fd2db164480cc991debae7e5d8fef1d0486c030e0fb1724be98581",
+          "002D5E9A": "8fd036c4d8371dbce06de0a1a194da023b496c8a15cab75228b9aa107a782b2c",
+          "002D5EA0": "1149b219dc104d356bb87f3fcfc7e5845fb3b92f5c80037c94bb0a38d0bc9429",
+          "002D5EDE": "4fc10aa3dc15c7e06e473097084cb474251ee31b36e725014db90a75c7c27795",
+          "005AE918": "51742f835da84ee0e35eaebac963743ab64c0863cec3535e72a55c60e5a116c3"
+        },
+        "defaultMods": [
+          "002D5EDE",
+          "002D5EA0",
+          "002D5E9A",
+          "000556F0",
+          "0004F21D"
+        ],
+        "checkedModIds": [
+          "0004F21D",
+          "000556F0",
+          "0027ABFE",
+          "002D5E9A",
+          "002D5EA0",
+          "002D5EDE",
+          "005AE918"
+        ],
+        "operations": [
+          {
+            "record": "002D5EDE",
+            "offset": 51,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454136,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "005AE918",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 5957928,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5EA0",
+            "offset": 32,
+            "property": 73,
+            "type": 4,
+            "function": 0,
+            "value1": 275277,
+            "value2Raw": 3,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5EA0",
+            "offset": 56,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 129352,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5EA0",
+            "offset": 80,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 151576,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5EA0",
+            "offset": 104,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 303264,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5EA0",
+            "offset": 128,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 545545,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5EA0",
+            "offset": 152,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 5297529,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "002D5E9A",
+            "offset": 39,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 151573,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 28,
+            "property": 34,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 52,
+            "property": 33,
+            "type": 1,
+            "function": 1,
+            "value1": 0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 76,
+            "property": 41,
+            "type": 1,
+            "function": 1,
+            "value1": -0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 100,
+            "property": 42,
+            "type": 1,
+            "function": 1,
+            "value1": 0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 124,
+            "property": 79,
+            "type": 1,
+            "function": 1,
+            "value1": -0.10000000149011612,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 148,
+            "property": 3,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 172,
+            "property": 2,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 196,
+            "property": 102,
+            "type": 1,
+            "function": 1,
+            "value1": -0.25,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 220,
+            "property": 83,
+            "type": 1,
+            "function": 1,
+            "value1": -0.15000000596046448,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFE",
+            "offset": 244,
+            "property": 97,
+            "type": 1,
+            "function": 1,
+            "value1": 0.10000000149011612,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "000556F0",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454159,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0004F21D",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1458851,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0004F21D",
+            "offset": 52,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 325164,
+            "value2Raw": 2,
+            "curve": "00000000"
+          }
+        ],
+        "curve": "0080F20F",
+        "curvePath": "player/damage/damage_universal_tier31.json",
+        "curveSha256": "db0c22f33e121f8e2d5bd40a1a56084efa61dd433e6a2e38aa4f711fd1c4752e",
+        "damageCurvePoint": 171,
+        "capacity": 6,
+        "ammoPerShot": 1,
+        "projectiles": 1,
+        "nativeAPCost": 16,
+        "apModifier": -0.10000000149011612,
+        "apModifierEvidence": {
+          "record": "0027ABFE",
+          "offset": 124,
+          "property": 79,
+          "type": 1,
+          "function": 1,
+          "value1": -0.10000000149011612,
+          "value2Raw": 0,
+          "curve": "00000000"
+        },
+        "nativeSpeed": 1,
+        "nativeReloadSpeed": 1,
+        "nativeAttackDelaySeconds": 0.15000000596046448,
+        "nativeReloadAnimationSeconds": 10,
+        "timingModel": null,
+        "boltActionFlag": true,
+        "sequentialReloadKeyword": false,
+        "quadAttachEvidence": {
+          "weaponTargetKeyword": "005FF5F5",
+          "attachPoint": "001E32C8",
+          "matches": true,
+          "effectRecord": "004F6AB1",
+          "capacityBonus": 3
+        },
+        "productionEligible": false,
+        "grade": null
+      },
+      {
+        "status": "reference-only",
+        "equipmentId": "weapon:single-action-revolver",
+        "weapon": "001C7A69",
+        "editorId": "SingleActionRevolver",
+        "level": 50,
+        "eligibleLevels": [
+          10,
+          20,
+          30,
+          40,
+          50
+        ],
+        "recordHashes": {
+          "001C7A69": "46bc664236ff56c20cbb504e2306af0b9c3034d31a1a39a1cd8ad95b358a6bce",
+          "0080F213": "f330061137385829e0649862aa28104b5687db2f240a00d2e488142c76b0d3d2",
+          "0012DC9C": "94d6974ddcdfc74fc7ddc23ff6511407cbf1f4b725d9f487653f880ea578cfd7",
+          "0012DC9D": "5fa64a029bc352e6fe0936f4eac5b9996fafe048a9745d6307efe1981e6079bf",
+          "0012DC9E": "a517eac382d44bd856a310ba201cee6b31b372787aaa1345975930c053017e80",
+          "0027ABFA": "d3e8d28a1e09afb2e455d58e7bd896a7dff8b1f55fa5fd87bfcd10f94d9e0307",
+          "0037D0C1": "7c7637d55b17a347826ebc1c3c3def0469bc3bd0d188d084910992586e883da8"
+        },
+        "defaultMods": [
+          "0012DC9C",
+          "0012DC9E",
+          "0012DC9D",
+          "0037D0C1"
+        ],
+        "checkedModIds": [
+          "0012DC9C",
+          "0012DC9D",
+          "0012DC9E",
+          "0027ABFA",
+          "0037D0C1"
+        ],
+        "operations": [
+          {
+            "record": "0012DC9C",
+            "offset": 56,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 1454136,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0012DC9E",
+            "offset": 28,
+            "property": 31,
+            "type": 4,
+            "function": 2,
+            "value1": 303264,
+            "value2Raw": 2,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFA",
+            "offset": 28,
+            "property": 34,
+            "type": 1,
+            "function": 1,
+            "value1": 0.20000000298023224,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFA",
+            "offset": 52,
+            "property": 41,
+            "type": 1,
+            "function": 1,
+            "value1": 0.1599999964237213,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFA",
+            "offset": 76,
+            "property": 42,
+            "type": 1,
+            "function": 1,
+            "value1": -0.11999999731779099,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFA",
+            "offset": 100,
+            "property": 79,
+            "type": 1,
+            "function": 1,
+            "value1": 0.20000000298023224,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFA",
+            "offset": 124,
+            "property": 3,
+            "type": 1,
+            "function": 1,
+            "value1": 0.5,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFA",
+            "offset": 148,
+            "property": 2,
+            "type": 1,
+            "function": 1,
+            "value1": 0.5,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFA",
+            "offset": 172,
+            "property": 102,
+            "type": 1,
+            "function": 1,
+            "value1": 0.11999999731779099,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFA",
+            "offset": 196,
+            "property": 83,
+            "type": 1,
+            "function": 1,
+            "value1": 0.05999999865889549,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFA",
+            "offset": 220,
+            "property": 30,
+            "type": 1,
+            "function": 1,
+            "value1": 0.18000000715255737,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFA",
+            "offset": 244,
+            "property": 97,
+            "type": 1,
+            "function": 1,
+            "value1": -0.10000000149011612,
+            "value2Raw": 0,
+            "curve": "00000000"
+          },
+          {
+            "record": "0027ABFA",
+            "offset": 268,
+            "property": 29,
+            "type": 1,
+            "function": 1,
+            "value1": 0.18000000715255737,
+            "value2Raw": 0,
+            "curve": "00000000"
+          }
+        ],
+        "curve": "0080F213",
+        "curvePath": "player/damage/damage_universal_tier35.json",
+        "curveSha256": "ce0c3899bcfb266d9747ddd5a5d4654ae207352f08064039573e7596a1b15318",
+        "damageCurvePoint": 218,
+        "capacity": 6,
+        "ammoPerShot": 1,
+        "projectiles": 1,
+        "nativeAPCost": 24,
+        "apModifier": 0.20000000298023224,
+        "apModifierEvidence": {
+          "record": "0027ABFA",
+          "offset": 100,
+          "property": 79,
+          "type": 1,
+          "function": 1,
+          "value1": 0.20000000298023224,
+          "value2Raw": 0,
+          "curve": "00000000"
+        },
+        "nativeSpeed": 1,
+        "nativeReloadSpeed": 1,
+        "nativeAttackDelaySeconds": 0.15000000596046448,
+        "nativeReloadAnimationSeconds": 3.0000100135803223,
+        "timingModel": null,
+        "boltActionFlag": true,
+        "sequentialReloadKeyword": true,
+        "quadAttachEvidence": {
+          "weaponTargetKeyword": "005FF5F5",
+          "attachPoint": "001E32C8",
+          "matches": true,
+          "effectRecord": "004F6AB1",
+          "capacityBonus": 3
+        },
+        "productionEligible": false,
+        "grade": null
+      }
+    ],
+    "defaultMods": [
+      "001F660E",
+      "0005E8A1",
+      "0005E633",
+      "0005EAE6",
+      "0005E9BD",
+      "0004F21D",
+      "0037D0C1"
+    ],
+    "checkedModIds": [
+      "0004F21D",
+      "0005E633",
+      "0005E8A1",
+      "0005E9BD",
+      "0005EAE6",
+      "001F660E",
+      "0027ABFD",
+      "0037D0C1",
+      "004519F4",
+      "005AE916"
+    ],
+    "capacity": 12,
+    "ammoPerShot": 1,
+    "quadBonus": 3,
+    "quadCapacity": 48,
+    "quadPropertyOffset": 35,
+    "targetKeyword": {
+      "id": "005FF5F5",
+      "editorId": "ma_legendarycrafting_weaponranged"
+    },
+    "attachPoint": {
+      "id": "001E32C8",
+      "editorId": "ap_Legendary1"
+    },
+    "developerTemplate": "004392CC",
+    "effectChain": {
+      "enchantment": "0072F407",
+      "magicEffect": "0072F408",
+      "perk": "0072F409",
+      "enchantmentMagnitude": 20,
+      "entryPoint": 125,
+      "entryPointName": "Mod Ammo Health Mult",
+      "function": "Add Value",
+      "parameter": 3,
+      "explicitConditionRecords": 0,
+      "runtimeInteraction": "unresolved; do not apply a second capacity bonus"
+    },
+    "rawBaseDamage": 18,
+    "rawAPCost": 15,
+    "damageBonusMultiplier": 1,
+    "damageCurvePoint": 77,
+    "attackDelaySeconds": 0.23000000417232513,
+    "reloadAnimationSeconds": 1.9666767120361328,
+    "projectiles": 1,
+    "grade": null,
+    "blockers": [
+      "archive override and load order unverified",
+      "snapshot omits record form version; exact layout needs independent decoder check",
+      "Quad linked ammo-health perk runtime interaction unresolved; no double application",
+      "controlled measurements and reviewed benchmarks absent"
+    ]
+  },
+  "calculation": {
+    "schemaVersion": 1,
+    "status": "reference-only",
+    "productionEligible": false,
+    "gameVersion": "1.7.28.16",
+    "standard": {
+      "capacity": 12,
+      "assumedAttacksPerSecond": 4.347826008084592,
+      "assumedDamagePerAttack": 77,
+      "assumedAPCostPerAttack": 15,
+      "nominalDamagePerAP": 5.133333333333334,
+      "nominalDamagePerMagazine": 924,
+      "nominalAPPerMagazine": 180,
+      "nominalFiringSeconds": 2.760000050067902,
+      "nominalCycleSeconds": 4.726676762104034,
+      "candidateCycleDamagePerSecond": 195.4861833176615
+    },
+    "quad": {
+      "capacity": 48,
+      "assumedAttacksPerSecond": 4.347826008084592,
+      "assumedDamagePerAttack": 77,
+      "assumedAPCostPerAttack": 15,
+      "nominalDamagePerAP": 5.133333333333334,
+      "nominalDamagePerMagazine": 3696,
+      "nominalAPPerMagazine": 720,
+      "nominalFiringSeconds": 11.040000200271608,
+      "nominalCycleSeconds": 13.006676912307741,
+      "candidateCycleDamagePerSecond": 284.16174438088876
+    },
+    "capacityIncrease": 36,
+    "capacityIncreasePct": 300,
+    "candidateCycleIncreasePct": 45.36154911732615,
+    "reloadsFor48ShotsFromFull": {
+      "standard": 3,
+      "quad": 0
+    },
+    "assumptions": [
+      "Isolated standard template and first-star Quad; no secondary legendary effects or character modifiers.",
+      "Startup curve value treated as nominal unmitigated attack damage; actual damage composition and archive overrides unverified.",
+      "Attack delay is treated as interattack interval; raw reload animation is treated as reload duration; no startup, target resistance, misses, criticals, AP cap or reload buffs.",
+      "Linked ammo-health perk is not applied to capacity a second time. No runtime equivalence is asserted.",
+      "Shared magazine-cycle convention uses N/r, not (N-1)/r. This is a candidate physical model, not measured DPS."
+    ],
+    "assessment": {
+      "grade": null,
+      "score": null,
+      "scoreRange": null,
+      "status": "unknown",
+      "confidenceBand": "unknown",
+      "coverage": null,
+      "contextId": "reference:10mm-standard-quad",
+      "methodologyId": "reference:static-7.3.4",
+      "evidenceIds": [],
+      "sourceIds": [],
+      "ruleIds": [],
+      "reasons": [
+        "No reviewed runtime formula, complete benchmark or publication approval"
+      ],
+      "assumptions": [],
+      "missingKnowledge": [
+        "No reviewed runtime formula, complete benchmark or publication approval"
+      ]
+    },
+    "blockers": [
+      "archive override and load order unverified",
+      "snapshot omits record form version; exact layout needs independent decoder check",
+      "Quad linked ammo-health perk runtime interaction unresolved; no double application",
+      "controlled measurements and reviewed benchmarks absent"
+    ]
+  },
+  "crossCheck": {
+    "originalCohort": true,
+    "weaponRecords": 61,
+    "referenceOnly": true,
+    "records": 2,
+    "groups": [
+      {
+        "group": "non-quad",
+        "records": 1,
+        "capacity": {
+          "count": 1,
+          "min": 12,
+          "max": 12
+        },
+        "damage": {
+          "count": 1,
+          "min": 75.07499694824219,
+          "max": 75.07499694824219
+        },
+        "ap": {
+          "count": 1,
+          "min": 15,
+          "max": 15
+        },
+        "rate": {
+          "count": 1,
+          "min": 43.4782600402832,
+          "max": 43.4782600402832
+        }
+      },
+      {
+        "group": "quad",
+        "records": 1,
+        "capacity": {
+          "count": 1,
+          "min": 48,
+          "max": 48
+        },
+        "damage": {
+          "count": 1,
+          "min": 75.07499694824219,
+          "max": 75.07499694824219
+        },
+        "ap": {
+          "count": 1,
+          "min": 15,
+          "max": 15
+        },
+        "rate": {
+          "count": 1,
+          "min": 43.4782600402832,
+          "max": 43.4782600402832
+        }
+      }
+    ],
+    "capacityMatches": 2,
+    "apMatches": 2,
+    "rateMatches": 2,
+    "damageCurveMatches": 0,
+    "controlledPair": false,
+    "importGameVersion": null,
+    "notes": [
+      "Non-Quad is not necessarily nonlegendary or otherwise identical. Unknown installed mods, character context and import patch remain blockers.",
+      "No grade, score, compatibility publication or recommendation is inferred from displayed observations."
+    ]
+  },
+  "archiveInspection": {
+    "status": "user-attested-local-observation",
+    "date": "2026-12-12",
+    "curvePath": "misc/curvetables/json/player/damage/damage_universal_tier22.json",
+    "curveSha256": "3e47d9e5487edd1696484fde25cf9ba8376a787091ac15047713edc0d9551f38",
+    "startupCurveZipSha256": "e950f3db3fce2dd8c86383c31206d0ac7840f7236bf9ab520261ef07c102b606",
+    "esmSha256": "d60b875c08cf37f4afcc6bb698581b2b1d475806e0e0de227a4bbe796af039ed",
+    "archiveInspection": {
+      "SeventySix - Startup.ba2": true,
+      "SeventySix - 00UpdateMain.ba2": false,
+      "SeventySix - 01UpdateMain.ba2": false
+    },
+    "archiveBinaryHashes": null,
+    "effectiveLoadOrder": null,
+    "windows": {
+      "logSha256": "bf65af664871669708b5ee6c9dd65dab6e69269208187c905e0b9817ccd7bbc8",
+      "npmCi": "passed",
+      "build": "passed",
+      "nodeTestsPassed": 295,
+      "nodeTestsFailed": 0,
+      "durationMs": 4522.8392,
+      "referenceCommand": "passed",
+      "coverageCommand": "passed",
+      "appliesTo": "7.3.4 only"
+    },
+    "productionEligible": false
+  },
+  "theoreticalPistolReferences": {
+    "methodologyId": "esm-first-pistol-reference-7.3.6",
+    "status": "reference-only",
+    "productionEligible": false,
+    "scope": "Six explicitly selected ordinary ballistic pistol default templates at highest native eligible level; not exhaustive role or owned configuration coverage",
+    "snapshotVersion": "1.7.28.16",
+    "sourceSha256": "d60b875c08cf37f4afcc6bb698581b2b1d475806e0e0de227a4bbe796af039ed",
+    "referenceCount": 6,
+    "calculatedReferences": 6,
+    "quadCandidates": 6,
+    "references": [
+      {
+        "equipmentId": "weapon:10mm-pistol",
+        "weapon": "00004822",
+        "level": 45,
+        "status": "reference-only",
+        "standard": {
+          "capacity": 12,
+          "nominalDamagePerAttack": 77,
+          "nominalDamagePerMagazine": 924,
+          "unroundedAPCostPerAttack": 15,
+          "nominalDamagePerAP": 5.133333333333334,
+          "theoreticalCycleDamagePerSecond": 195.4861833176615
+        },
+        "quad": {
+          "capacity": 48,
+          "nominalDamagePerAttack": 77,
+          "nominalDamagePerMagazine": 3696,
+          "unroundedAPCostPerAttack": 15,
+          "nominalDamagePerAP": 5.133333333333334,
+          "theoreticalCycleDamagePerSecond": 284.16174438088876
+        },
+        "quadStaticAttachmentMatch": true,
+        "timingBlocker": null,
+        "grade": null
+      },
+      {
+        "equipmentId": "weapon:pipe-pistol",
+        "weapon": "00024F55",
+        "level": 50,
+        "status": "reference-only",
+        "standard": {
+          "capacity": 12,
+          "nominalDamagePerAttack": 66,
+          "nominalDamagePerMagazine": 792,
+          "unroundedAPCostPerAttack": 11.69999998062849,
+          "nominalDamagePerAP": 5.641025650365401,
+          "theoreticalCycleDamagePerSecond": null
+        },
+        "quad": {
+          "capacity": 48,
+          "nominalDamagePerAttack": 66,
+          "nominalDamagePerMagazine": 3168,
+          "unroundedAPCostPerAttack": 11.69999998062849,
+          "nominalDamagePerAP": 5.641025650365401,
+          "theoreticalCycleDamagePerSecond": null
+        },
+        "quadStaticAttachmentMatch": true,
+        "timingBlocker": "No reviewed timing interpretation for this native animation/bolt/reload type; no DPS inferred",
+        "grade": null
+      },
+      {
+        "equipmentId": "weapon:44-pistol",
+        "weapon": "000CE97D",
+        "level": 45,
+        "status": "reference-only",
+        "standard": {
+          "capacity": 6,
+          "nominalDamagePerAttack": 161,
+          "nominalDamagePerMagazine": 966,
+          "unroundedAPCostPerAttack": 17.999999970197678,
+          "nominalDamagePerAP": 8.944444459253623,
+          "theoreticalCycleDamagePerSecond": null
+        },
+        "quad": {
+          "capacity": 24,
+          "nominalDamagePerAttack": 161,
+          "nominalDamagePerMagazine": 3864,
+          "unroundedAPCostPerAttack": 17.999999970197678,
+          "nominalDamagePerAP": 8.944444459253623,
+          "theoreticalCycleDamagePerSecond": null
+        },
+        "quadStaticAttachmentMatch": true,
+        "timingBlocker": "No reviewed timing interpretation for this native animation/bolt/reload type; no DPS inferred",
+        "grade": null
+      },
+      {
+        "equipmentId": "weapon:western-revolver",
+        "weapon": "00113D6A",
+        "level": 50,
+        "status": "reference-only",
+        "standard": {
+          "capacity": 6,
+          "nominalDamagePerAttack": 194,
+          "nominalDamagePerMagazine": 1164,
+          "unroundedAPCostPerAttack": 22,
+          "nominalDamagePerAP": 8.818181818181818,
+          "theoreticalCycleDamagePerSecond": null
+        },
+        "quad": {
+          "capacity": 24,
+          "nominalDamagePerAttack": 194,
+          "nominalDamagePerMagazine": 4656,
+          "unroundedAPCostPerAttack": 22,
+          "nominalDamagePerAP": 8.818181818181818,
+          "theoreticalCycleDamagePerSecond": null
+        },
+        "quadStaticAttachmentMatch": true,
+        "timingBlocker": "No reviewed timing interpretation for this native animation/bolt/reload type; no DPS inferred",
+        "grade": null
+      },
+      {
+        "equipmentId": "weapon:pipe-revolver",
+        "weapon": "0014831B",
+        "level": 50,
+        "status": "reference-only",
+        "standard": {
+          "capacity": 6,
+          "nominalDamagePerAttack": 171,
+          "nominalDamagePerMagazine": 1026,
+          "unroundedAPCostPerAttack": 14.399999976158142,
+          "nominalDamagePerAP": 11.875000019661254,
+          "theoreticalCycleDamagePerSecond": null
+        },
+        "quad": {
+          "capacity": 24,
+          "nominalDamagePerAttack": 171,
+          "nominalDamagePerMagazine": 4104,
+          "unroundedAPCostPerAttack": 14.399999976158142,
+          "nominalDamagePerAP": 11.875000019661254,
+          "theoreticalCycleDamagePerSecond": null
+        },
+        "quadStaticAttachmentMatch": true,
+        "timingBlocker": "No reviewed timing interpretation for this native animation/bolt/reload type; no DPS inferred",
+        "grade": null
+      },
+      {
+        "equipmentId": "weapon:single-action-revolver",
+        "weapon": "001C7A69",
+        "level": 50,
+        "status": "reference-only",
+        "standard": {
+          "capacity": 6,
+          "nominalDamagePerAttack": 218,
+          "nominalDamagePerMagazine": 1308,
+          "unroundedAPCostPerAttack": 28.800000071525574,
+          "nominalDamagePerAP": 7.569444425645526,
+          "theoreticalCycleDamagePerSecond": null
+        },
+        "quad": {
+          "capacity": 24,
+          "nominalDamagePerAttack": 218,
+          "nominalDamagePerMagazine": 5232,
+          "unroundedAPCostPerAttack": 28.800000071525574,
+          "nominalDamagePerAP": 7.569444425645526,
+          "theoreticalCycleDamagePerSecond": null
+        },
+        "quadStaticAttachmentMatch": true,
+        "timingBlocker": "No reviewed timing interpretation for this native animation/bolt/reload type; no DPS inferred",
+        "grade": null
+      }
+    ],
+    "candidateAnchors": [
+      {
+        "metric": "nominalDamagePerAttack",
+        "status": "candidate-unreviewed",
+        "lower": {
+          "equipmentId": "weapon:pipe-pistol",
+          "level": 50,
+          "value": 66
+        },
+        "upper": {
+          "equipmentId": "weapon:single-action-revolver",
+          "level": 50,
+          "value": 218
+        },
+        "referenceCount": 6,
+        "lowerTies": [
+          "weapon:pipe-pistol"
+        ],
+        "upperTies": [
+          "weapon:single-action-revolver"
+        ]
+      },
+      {
+        "metric": "capacity",
+        "status": "candidate-unreviewed",
+        "lower": {
+          "equipmentId": "weapon:44-pistol",
+          "level": 45,
+          "value": 6
+        },
+        "upper": {
+          "equipmentId": "weapon:pipe-pistol",
+          "level": 50,
+          "value": 12
+        },
+        "referenceCount": 6,
+        "lowerTies": [
+          "weapon:44-pistol",
+          "weapon:pipe-revolver",
+          "weapon:single-action-revolver",
+          "weapon:western-revolver"
+        ],
+        "upperTies": [
+          "weapon:10mm-pistol",
+          "weapon:pipe-pistol"
+        ]
+      },
+      {
+        "metric": "nominalDamagePerMagazine",
+        "status": "candidate-unreviewed",
+        "lower": {
+          "equipmentId": "weapon:pipe-pistol",
+          "level": 50,
+          "value": 792
+        },
+        "upper": {
+          "equipmentId": "weapon:single-action-revolver",
+          "level": 50,
+          "value": 1308
+        },
+        "referenceCount": 6,
+        "lowerTies": [
+          "weapon:pipe-pistol"
+        ],
+        "upperTies": [
+          "weapon:single-action-revolver"
+        ]
+      },
+      {
+        "metric": "nominalDamagePerAP",
+        "status": "candidate-unreviewed",
+        "lower": {
+          "equipmentId": "weapon:10mm-pistol",
+          "level": 45,
+          "value": 5.133333333333334
+        },
+        "upper": {
+          "equipmentId": "weapon:pipe-revolver",
+          "level": 50,
+          "value": 11.875000019661254
+        },
+        "referenceCount": 6,
+        "lowerTies": [
+          "weapon:10mm-pistol"
+        ],
+        "upperTies": [
+          "weapon:pipe-revolver"
+        ]
+      }
+    ],
+    "assessment": {
+      "grade": null,
+      "score": null,
+      "scoreRange": null,
+      "status": "unknown",
+      "confidenceBand": "unknown",
+      "coverage": null,
+      "contextId": "reference:pistol-defaults",
+      "methodologyId": "esm-first-pistol-reference-7.3.6",
+      "evidenceIds": [],
+      "sourceIds": [],
+      "ruleIds": [],
+      "reasons": [
+        "Role criteria, reference legality and calibrated benchmark approval outstanding"
+      ],
+      "assumptions": [],
+      "missingKnowledge": [
+        "Role criteria, reference legality and calibrated benchmark approval outstanding"
+      ]
+    },
+    "assumptions": [
+      "Exact EILV maximum and exact CVT0 point, no interpolation; curve damage is nominal unmitigated single projectile damage.",
+      "Default OMOD chain checked for damage/capacity-changing properties; other properties are outside these limited metrics.",
+      "A single direct AP MUL+ADD modifier with zero additive term is modeled as base × (1 + parameter); rounding and runtime AP cost remain unverified.",
+      "Quad static target and attachment match is necessary, not sufficient, for complete legality. Linked ammo-health perk is not added twice.",
+      "Only the 10mm magazine-cycle convention is modeled. Gameplay cadence is optional corroboration, not an input or mandatory gate.",
+      "Observed endpoint references are review candidates, not calibrated grade thresholds; no score or grade is inferred."
+    ]
+  },
+  "observedDamageSensitivity": {
+    "status": "reference-only",
+    "productionEligible": false,
+    "grade": null,
+    "observedDamage": 75.07499694824219,
+    "curveDamage": 77,
+    "observedToCurveRatio": 0.9749999603667816,
+    "differencePct": -2.5000039633218396,
+    "standardCycle": 190.5990209869734,
+    "quadCycle": 277.0576895091221,
+    "candidateIncreasePct": 45.36154911732615,
+    "curveCandidateIncreasePct": 45.36154911732615,
+    "cause": null,
+    "controlledPair": false,
+    "assumptions": [
+      "Displayed damage is used only as an alternative numerical input, never a clean base.",
+      "Same unvalidated timing convention as the static reference; secondary effects are not modeled.",
+      "Relative gain is invariant to a shared positive damage scalar; this does not establish runtime DPS."
+    ]
+  },
+  "publication": {
+    "revision": "7.2-knowledge.1",
+    "productionScoringEnabled": false,
+    "usableClaims": 0,
+    "mechanicalModels": 0,
+    "verifiedBenchmarks": 0,
+    "referencePublished": false
+  }
+}

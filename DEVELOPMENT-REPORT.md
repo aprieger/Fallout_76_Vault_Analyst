@@ -124,3 +124,7 @@ See [PHASE7.3.4.md](PHASE7.3.4.md) for the complete incremental report, pinned s
 ## Phase 7.3.5
 
 See [PHASE7.3.5.md](PHASE7.3.5.md) for the actual validation increment, evidence, tests and outstanding grade gate.
+
+## Phase 7.3.6
+
+See [PHASE7.3.6.md](PHASE7.3.6.md) and [PHASE7.3-REMAINING.md](PHASE7.3-REMAINING.md). ESM-first implementation, 327 passing tests, 0/61 definitive grades; active release unchanged.

@@ -176,6 +176,7 @@ def evaluate(cache):
                 for x in r['fields'] if x['tag'] in ('CTDA','CITC','CNDC','CIS1','CIS2','ENAM') ]
     need(not conditions,'Unexpected explicit effect conditions')
 
+    from reference_pistols import decode_pistol_references
     return {'schemaVersion':1,'status':'reference-only','productionEligible':False,'version':VERSION,
             'schemaSource':{'commit':'063dd7521543617a84bfb998fe2664d6ed3aa59a','blob':'bb9291f21342197a56045a8586374fb5278fb8ce'},
 
@@ -184,6 +185,7 @@ def evaluate(cache):
             'recordHashes':{r['formId']:r['payloadSha256'] for r in (w,q,curve,debug,ench,magic,perk,*[ix['omod'][i] for i in sorted(seen)])},
             'curvePath':path,'curveSha256':sha,'archiveSha256':archive_hash,'archiveOverrideStatus':'unverified','startupMetadata':startup_metadata(cache),
             'damageModTrace':trace_pistol_damage_mods(ix['omod'],seen),
+            'pistolReferences':decode_pistol_references(ix,tables,q,bonus,target,attach),
             'defaultMods':mods,'checkedModIds':sorted(seen),'capacity':capacity,'ammoPerShot':ammo_per_shot,
             'quadBonus':bonus,'quadCapacity':int(capacity*(1+bonus)),
             'quadPropertyOffset':cap[0]['offset'],'targetKeyword':{'id':target,'editorId':ix['kywd'][target]['editorId']},

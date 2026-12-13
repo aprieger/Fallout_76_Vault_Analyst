@@ -93,3 +93,67 @@ export function observedDamageSensitivity(e, check) {
             'Same unvalidated timing convention as the static reference; secondary effects are not modeled.',
             'Relative gain is invariant to a shared positive damage scalar; this does not establish runtime DPS.'] };
 }
+const pistolScope = { 'weapon:10mm-pistol': '00004822', 'weapon:pipe-pistol': '00024F55', 'weapon:44-pistol': '000CE97D',
+    'weapon:western-revolver': '00113D6A', 'weapon:pipe-revolver': '0014831B', 'weapon:single-action-revolver': '001C7A69' };
+/** Candidate endpoints from the complete declared comparison group, not hand-picked
+ * numeric constants. A failed/missing reference invalidates the whole anchor group.
+ * These are reference candidates for review, not published Benchmark objects. */
+export function comparePistolReferences(e) {
+    const ten = compareTenMm(e);
+    assertSafeJson(e.pistolReferences);
+    requireValid(Array.isArray(e.pistolReferences) && e.pistolReferences.length === Object.keys(pistolScope).length &&
+        new Set(e.pistolReferences.map(x => x.equipmentId)).size === Object.keys(pistolScope).length &&
+        e.pistolReferences.every(x => record(x) && Object.hasOwn(pistolScope, x.equipmentId) && pistolScope[x.equipmentId] === x.weapon && x.productionEligible === false && x.grade === null), 'Invalid theoretical reference cohort');
+    const references = e.pistolReferences.map(x => {
+        if (x.status === 'blocked') {
+            requireValid(typeof x.reason === 'string' && x.reason.length > 0, 'Blocked reference lacks explanation');
+            return { equipmentId: x.equipmentId, weapon: x.weapon, status: 'blocked', reason: x.reason, standard: null, quad: null, grade: null };
+        }
+        const { level, eligibleLevels, damageCurvePoint: d, capacity: m, nativeAPCost: ap, apModifier: mod, quadAttachEvidence: q } = x;
+        requireValid(x.status === 'reference-only' && Number.isSafeInteger(level) && Array.isArray(eligibleLevels) && eligibleLevels.length > 0 && eligibleLevels.every((v, i) => Number.isSafeInteger(v) && v > 0 && (i === 0 || v > eligibleLevels[i - 1])) && level === eligibleLevels.at(-1) &&
+            finite(d) && d > 0 && Number.isSafeInteger(m) && Number(m) > 0 && x.ammoPerShot === 1 && x.projectiles === 1 && finite(ap) && ap > 0 && finite(mod) && mod > -1 &&
+            q && typeof q.matches === 'boolean' && q.effectRecord === e.quad && q.capacityBonus === e.quadBonus && q.weaponTargetKeyword === '005FF5F5' && q.attachPoint === '001E32C8' &&
+            record(x.recordHashes) && [x.weapon, x.curve, ...(x.checkedModIds ?? [])].every(id => typeof id === 'string' && /^[0-9A-F]{8}$/.test(id) && /^[a-f0-9]{64}$/.test(x.recordHashes[id] ?? '')) &&
+            typeof x.curveSha256 === 'string' && /^[a-f0-9]{64}$/.test(x.curveSha256) && Array.isArray(x.defaultMods) && x.defaultMods.length > 0 && Array.isArray(x.checkedModIds) && x.defaultMods.every(id => x.checkedModIds.includes(id)), 'Invalid theoretical pistol inputs');
+        const damage = d, magazine = m, apCost = applyNumericOperation(ap, 'multiply', 1 + mod);
+        const newCapacity = q.matches ? applyNumericOperation(magazine, 'multiply', 1 + q.capacityBonus) : null;
+        requireValid(newCapacity === null || Number.isSafeInteger(newCapacity) && newCapacity > magazine, 'Invalid Quad candidate capacity');
+        const timing = x.timingModel === 'magazine';
+        requireValid(x.timingModel === null || timing && x.weapon === e.weapon && x.nativeSpeed === 1 && x.nativeReloadSpeed === 1 && x.boltActionFlag === false && x.sequentialReloadKeyword === false &&
+            x.nativeAttackDelaySeconds === e.attackDelaySeconds && x.nativeReloadAnimationSeconds === e.reloadAnimationSeconds && damage === e.damageCurvePoint && magazine === e.capacity && apCost === e.rawAPCost && newCapacity === e.quadCapacity, 'Unsupported magazine timing scope');
+        if (x.weapon === e.weapon)
+            requireValid(timing, 'Primary reference must retain its exact timing model');
+        const stats = (capacity) => ({ capacity, nominalDamagePerAttack: damage, nominalDamagePerMagazine: damage * capacity,
+            unroundedAPCostPerAttack: apCost, nominalDamagePerAP: damage / apCost,
+            theoreticalCycleDamagePerSecond: timing ? candidateCycleDps({ kind: 'magazine', damagePerAttack: damage, attacksPerSecond: 1 / e.attackDelaySeconds, magazine: capacity, reloadSeconds: e.reloadAnimationSeconds, startupSeconds: 0 }) : null });
+        return { equipmentId: x.equipmentId, weapon: x.weapon, level, status: 'reference-only',
+            standard: stats(magazine), quad: newCapacity === null ? null : stats(newCapacity), quadStaticAttachmentMatch: q.matches,
+            timingBlocker: timing ? null : 'No reviewed timing interpretation for this native animation/bolt/reload type; no DPS inferred', grade: null };
+    });
+    const complete = references.every(r => r.standard !== null);
+    const usable = references.flatMap(r => r.standard && r.status === 'reference-only' ? [{ equipmentId: r.equipmentId, level: r.level, ...r.standard }] : []);
+    const anchors = ['nominalDamagePerAttack', 'capacity', 'nominalDamagePerMagazine', 'nominalDamagePerAP'].flatMap(metric => {
+        if (!complete)
+            return [];
+        const ordered = [...usable].sort((a, b) => a[metric] - b[metric] || a.equipmentId.localeCompare(b.equipmentId));
+        const lower = ordered[0], upper = ordered.at(-1);
+        if (lower[metric] === upper[metric])
+            return [];
+        return [{ metric, status: 'candidate-unreviewed', lower: { equipmentId: lower.equipmentId, level: lower.level, value: lower[metric] },
+                upper: { equipmentId: upper.equipmentId, level: upper.level, value: upper[metric] }, referenceCount: ordered.length,
+                lowerTies: ordered.filter(r => r[metric] === lower[metric]).map(r => r.equipmentId), upperTies: ordered.filter(r => r[metric] === upper[metric]).map(r => r.equipmentId) }];
+    });
+    const result = { methodologyId: 'esm-first-pistol-reference-7.3.6', status: 'reference-only', productionEligible: false,
+        scope: 'Six explicitly selected ordinary ballistic pistol default templates at highest native eligible level; not exhaustive role or owned configuration coverage',
+        snapshotVersion: e.version, sourceSha256: e.sourceSha256, referenceCount: references.length, calculatedReferences: usable.length,
+        quadCandidates: references.filter(r => r.quad !== null).length, references, candidateAnchors: anchors,
+        assessment: unknownGrade('reference:pistol-defaults', 'esm-first-pistol-reference-7.3.6', 'Role criteria, reference legality and calibrated benchmark approval outstanding'),
+        assumptions: ['Exact EILV maximum and exact CVT0 point, no interpolation; curve damage is nominal unmitigated single projectile damage.',
+            'Default OMOD chain checked for damage/capacity-changing properties; other properties are outside these limited metrics.',
+            'A single direct AP MUL+ADD modifier with zero additive term is modeled as base × (1 + parameter); rounding and runtime AP cost remain unverified.',
+            'Quad static target and attachment match is necessary, not sufficient, for complete legality. Linked ammo-health perk is not added twice.',
+            'Only the 10mm magazine-cycle convention is modeled. Gameplay cadence is optional corroboration, not an input or mandatory gate.',
+            'Observed endpoint references are review candidates, not calibrated grade thresholds; no score or grade is inferred.'] };
+    assertSafeJson(result);
+    return result;
+}

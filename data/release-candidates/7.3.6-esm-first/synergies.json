@@ -1,0 +1,187 @@
+{
+  "revision": "0.3.0-synergies.1",
+  "rules": [
+    {
+      "id": "bloodied.low",
+      "effectId": "effect:w:1:bloodied",
+      "criterion": "health",
+      "value": "low",
+      "alignment": "supports",
+      "reason": "The December patch confirms the Bloodied bonus caps at 20% health; full damage scaling is unknown.",
+      "verification": {
+        "status": "verified",
+        "coverage": "partial",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.28.12",
+        "sourceIds": [
+          "patch"
+        ],
+        "note": "World Pets confirms the health threshold; maximum damage magnitude and full scaling curve remain unknown. Historical imported text is not current evidence."
+      }
+    },
+    {
+      "id": "bloodied.full",
+      "effectId": "effect:w:1:bloodied",
+      "criterion": "health",
+      "value": "full",
+      "alignment": "conflicts",
+      "reason": "The low-health cap does not align with a full-health preference; no numeric damage prediction.",
+      "verification": {
+        "status": "verified",
+        "coverage": "partial",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.28.12",
+        "sourceIds": [
+          "patch"
+        ],
+        "note": "World Pets confirms the health threshold; maximum damage magnitude and full scaling curve remain unknown. Historical imported text is not current evidence."
+      }
+    },
+    {
+      "id": "element:cryo",
+      "effectId": "effect:w:2:cryologists",
+      "criterion": "damageTypes",
+      "value": "cryo",
+      "alignment": "supports",
+      "reason": "The December patch specifies a corresponding 30% damage-type bonus; actual item damage composition is not established.",
+      "verification": {
+        "status": "verified",
+        "coverage": "partial",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.28.12",
+        "sourceIds": [
+          "patch"
+        ],
+        "note": "World Pets confirms a 30% bonus of the corresponding damage type and availability on all weapons. Damage calculation, actual element on a specific item and card wording remain unresolved."
+      }
+    },
+    {
+      "id": "element:fire",
+      "effectId": "effect:w:2:pyro-technicians",
+      "criterion": "damageTypes",
+      "value": "fire",
+      "alignment": "supports",
+      "reason": "The December patch specifies a corresponding 30% damage-type bonus; actual item damage composition is not established.",
+      "verification": {
+        "status": "verified",
+        "coverage": "partial",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.28.12",
+        "sourceIds": [
+          "patch"
+        ],
+        "note": "World Pets confirms a 30% bonus of the corresponding damage type and availability on all weapons. Damage calculation, actual element on a specific item and card wording remain unresolved."
+      }
+    },
+    {
+      "id": "element:poison",
+      "effectId": "effect:w:2:poisoners",
+      "criterion": "damageTypes",
+      "value": "poison",
+      "alignment": "supports",
+      "reason": "The December patch specifies a corresponding 30% damage-type bonus; actual item damage composition is not established.",
+      "verification": {
+        "status": "verified",
+        "coverage": "partial",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.28.12",
+        "sourceIds": [
+          "patch"
+        ],
+        "note": "World Pets confirms a 30% bonus of the corresponding damage type and availability on all weapons. Damage calculation, actual element on a specific item and card wording remain unresolved."
+      }
+    },
+    {
+      "id": "element:radiation",
+      "effectId": "effect:w:2:hazmat",
+      "criterion": "damageTypes",
+      "value": "radiation",
+      "alignment": "supports",
+      "reason": "The December patch specifies a corresponding 30% damage-type bonus; actual item damage composition is not established.",
+      "verification": {
+        "status": "verified",
+        "coverage": "partial",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.28.12",
+        "sourceIds": [
+          "patch"
+        ],
+        "note": "World Pets confirms a 30% bonus of the corresponding damage type and availability on all weapons. Damage calculation, actual element on a specific item and card wording remain unresolved."
+      }
+    },
+    {
+      "id": "divers.water",
+      "effectId": "effect:r:3:divers",
+      "criterion": "utilityPriorities",
+      "value": "water-recovery",
+      "alignment": "supports",
+      "reason": "The June patch describes health recovery in water; current behavior remains unverified.",
+      "verification": {
+        "status": "historical",
+        "coverage": "partial",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.25.13",
+        "sourceIds": [
+          "patch-infestations"
+        ],
+        "note": "Official June release confirms the changed health recovery rate; current patch not independently verified."
+      }
+    },
+    {
+      "id": "unyielding.low",
+      "effectId": "effect:r:1:unyielding",
+      "criterion": "health",
+      "value": "low",
+      "alignment": "supports",
+      "reason": "September patch documents health breakpoints; current complete behavior is not verified.",
+      "verification": {
+        "status": "historical",
+        "coverage": "partial",
+        "verifiedAt": "2026-12-07",
+        "gameVersion": "1.7.26.13",
+        "sourceIds": [
+          "patch-slasher"
+        ],
+        "note": "September confirms breakpoints only; current-patch bonus amounts and scope remain unverified."
+      }
+    },
+    {
+      "id": "vital.vats",
+      "effectId": "effect:w:2:vital",
+      "criterion": "vats",
+      "value": "preferred",
+      "alignment": "supports",
+      "reason": "Historical critical-hit association requires current verification.",
+      "verification": {
+        "status": "provisional",
+        "coverage": "none",
+        "verifiedAt": null,
+        "gameVersion": null,
+        "sourceIds": [
+          "mods",
+          "nuka"
+        ],
+        "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+      }
+    },
+    {
+      "id": "chameleon.stealth",
+      "effectId": "effect:a:1:chameleon",
+      "criterion": "stealth",
+      "value": "preferred",
+      "alignment": "supports",
+      "reason": "Historical stealth association requires current verification.",
+      "verification": {
+        "status": "provisional",
+        "coverage": "none",
+        "verifiedAt": null,
+        "gameVersion": null,
+        "sourceIds": [
+          "mods",
+          "nuka"
+        ],
+        "note": "Phase 2 historical/provisional reference; current mechanics and restrictions are not comprehensively verified."
+      }
+    }
+  ]
+}

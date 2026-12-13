@@ -2,7 +2,11 @@
 
 Read **ROADMAP.md** first.
 
-## Latest checkpoint — 7.3.5 partial validation
+## Latest checkpoint — 7.3.6 ESM-first partial implementation
+
+Read PHASE7.3-REMAINING.md and PHASE7.3.6.md. User explicitly adopted ESM-first theoretical evaluation; no mandatory gameplay validation. Existing cache sufficient. Six native default pistol calculations, six Quad capacity projections, four candidate anchor pairs; only 10mm DPS convention supported. New isolated reviewed real-reference evaluator requires exact approved native configuration and bound criterion plan. Inactive candidate release `data/release-candidates/7.3.6-esm-first` validates, 41 pending, 0 approved; do not activate as a graded release. Active `7.2-knowledge.1` unchanged. Original 0/61 grades, 0 provisional, 0/150 compatibility; fixed-cohort reports byte-identical. Windows 7.3.5 296 tests passed; 7.3.6 Linux 301 Node + 26 Python passed. Fresh export 3.1 directly observed only, not supported by production importer. Standard and both named rolls report 77. Next complete first real reviewed theoretical criterion graph, legal references and calibrated benchmark approval, not further gameplay. Keep exact current patch/source review and safety gates; no Phase 7.4.
+
+## Prior checkpoint — 7.3.5 partial validation
 
 Read `PHASE7.3.5.md` and `reports/phase7.3.5/`. User confirmed Startup contains exact curve; both UpdateMain archives lack it. Full runtime precedence unknown. Windows npm ci/build/295 Node tests and reference/coverage passed for 7.3.4. New 7.3.5 tests 296 Node + 25 Python on Linux. Trace of 52 pistol OMOD roots/89 records found no direct 0.975 or -0.025 Value1 and no damage operation in default chain. Displayed-input sensitivity 190.60→277.06, same candidate +45.36%; no cause, grade or publication. Original 0/61 unchanged. Next: fresh standard level-45 10mm card/export with exact mods and character context; matched Quad timing and independent xEdit decode, then reviewed anchors. Do not repeat archive acquisition or broaden diagnostics. See precise protocol in report. Historical instructions below superseded where conflicting.
 
