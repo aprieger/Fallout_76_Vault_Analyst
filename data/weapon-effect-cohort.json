@@ -1,0 +1,1317 @@
+{
+  "schemaVersion": 1,
+  "inventorySha256": "2efe7385623db4455825f970aa8deb6a1fecd25d6d8a87e7c8051e59cbc4fb24",
+  "effects": [
+    {
+      "effectId": "effect:w:1:anti-armor",
+      "slot": 1,
+      "formId": "005281B4",
+      "editorId": "mod_Legendary_Weapon1_AntiArmor",
+      "occurrences": 5
+    },
+    {
+      "effectId": "effect:w:1:aristocrats",
+      "slot": 1,
+      "formId": "00606B71",
+      "editorId": "mod_Legendary_Weapon1_DamageViaCaps",
+      "occurrences": 5
+    },
+    {
+      "effectId": "effect:w:1:bloodied",
+      "slot": 1,
+      "formId": "004F6AA0",
+      "editorId": "mod_Legendary_Weapon1_DamageInverseHealth",
+      "occurrences": 5
+    },
+    {
+      "effectId": "effect:w:1:executioners",
+      "slot": 1,
+      "formId": "004F6AA1",
+      "editorId": "mod_Legendary_Weapon1_Execute",
+      "occurrences": 4
+    },
+    {
+      "effectId": "effect:w:1:ferals",
+      "slot": 1,
+      "formId": "0083DA74",
+      "editorId": "mod_Legendary_Weapon1_Melee_Feral",
+      "occurrences": 1
+    },
+    {
+      "effectId": "effect:w:1:furious",
+      "slot": 1,
+      "formId": "004F577D",
+      "editorId": "mod_Legendary_Weapon1_DmgConsecutiveHits",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:1:gourmands",
+      "slot": 1,
+      "formId": "006069F2",
+      "editorId": "mod_Legendary_Weapon1_Gourmand",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:1:hunters",
+      "slot": 1,
+      "formId": "004F577A",
+      "editorId": "mod_Legendary_Weapon1_DmgVsAnimals",
+      "occurrences": 1
+    },
+    {
+      "effectId": "effect:w:1:instigating",
+      "slot": 1,
+      "formId": "004F6AA5",
+      "editorId": "mod_Legendary_Weapon1_DamageFirstBlood",
+      "occurrences": 6
+    },
+    {
+      "effectId": "effect:w:1:juggernauts",
+      "slot": 1,
+      "formId": "00606B73",
+      "editorId": "mod_Legendary_Weapon1_DamageViaHealth",
+      "occurrences": 7
+    },
+    {
+      "effectId": "effect:w:1:junkies",
+      "slot": 1,
+      "formId": "004F6AAB",
+      "editorId": "mod_Legendary_Weapon1_DamageAddiction",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:1:mutants",
+      "slot": 1,
+      "formId": "005299F5",
+      "editorId": "mod_Legendary_Weapon1_DmgWithMutation",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:1:quad",
+      "slot": 1,
+      "formId": "004F6AB1",
+      "editorId": "mod_Legendary_Weapon1_Guns_AmmoCapacity4x",
+      "occurrences": 7
+    },
+    {
+      "effectId": "effect:w:1:stalkers",
+      "slot": 1,
+      "formId": "004F6D77",
+      "editorId": "mod_Legendary_Weapon1_Guns_AccuracyNotInCombat",
+      "occurrences": 1
+    },
+    {
+      "effectId": "effect:w:1:two-shot",
+      "slot": 1,
+      "formId": "004F6D76",
+      "editorId": "mod_Legendary_Weapon1_Guns_TwoShot",
+      "occurrences": 9
+    },
+    {
+      "effectId": "effect:w:1:vampires",
+      "slot": 1,
+      "formId": "00527F84",
+      "editorId": "mod_Legendary_Weapon1_Vampire",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:2:bashers",
+      "slot": 2,
+      "formId": "005299F9",
+      "editorId": "mod_Legendary_Weapon2_Guns_Bashing",
+      "occurrences": 4
+    },
+    {
+      "effectId": "effect:w:2:crippling",
+      "slot": 2,
+      "formId": "004ED02C",
+      "editorId": "mod_Legendary_Weapon2_DmgLimbs",
+      "occurrences": 8
+    },
+    {
+      "effectId": "effect:w:2:explosive",
+      "slot": 2,
+      "formId": "004F5771",
+      "editorId": "mod_Legendary_Weapon2_Guns_ExplosiveBullets",
+      "occurrences": 5
+    },
+    {
+      "effectId": "effect:w:2:heavy-hitters",
+      "slot": 2,
+      "formId": "001A7BE2",
+      "editorId": "mod_Legendary_Weapon2_Melee_DamagePowerAttack",
+      "occurrences": 1
+    },
+    {
+      "effectId": "effect:w:2:hitmans",
+      "slot": 2,
+      "formId": "0052414E",
+      "editorId": "mod_Legendary_Weapon2_Guns_DmgSights",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:2:inertial",
+      "slot": 2,
+      "formId": "00606B72",
+      "editorId": "mod_Legendary_Weapon2_APViaKill",
+      "occurrences": 3
+    },
+    {
+      "effectId": "effect:w:2:last-shot",
+      "slot": 2,
+      "formId": "006069EC",
+      "editorId": "mod_Legendary_Weapon2_Guns_LastShot",
+      "occurrences": 7
+    },
+    {
+      "effectId": "effect:w:2:rapid",
+      "slot": 2,
+      "formId": "0052414F",
+      "editorId": "mod_Legendary_Weapon2_Guns_RoF",
+      "occurrences": 7
+    },
+    {
+      "effectId": "effect:w:2:steady",
+      "slot": 2,
+      "formId": "00606C8D",
+      "editorId": "mod_Legendary_Weapon2_Melee_Steady",
+      "occurrences": 1
+    },
+    {
+      "effectId": "effect:w:2:v-a-t-s-enhanced",
+      "slot": 2,
+      "formId": "00524153",
+      "editorId": "mod_Legendary_Weapon2_Guns_VATSAccuracy",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:2:vital",
+      "slot": 2,
+      "formId": "0052414B",
+      "editorId": "mod_Legendary_Weapon2_DmgCrits",
+      "occurrences": 9
+    },
+    {
+      "effectId": "effect:w:3:agility",
+      "slot": 3,
+      "formId": "005299FB",
+      "editorId": "mod_Legendary_Weapon3_StatAgility",
+      "occurrences": 1
+    },
+    {
+      "effectId": "effect:w:3:charisma",
+      "slot": 3,
+      "formId": "0079AD67",
+      "editorId": "mod_Legendary_Weapon3_StatCharisma",
+      "occurrences": 3
+    },
+    {
+      "effectId": "effect:w:3:defenders",
+      "slot": 3,
+      "formId": "001A7BD3",
+      "editorId": "mod_Legendary_Weapon3_Melee_Defenders",
+      "occurrences": 1
+    },
+    {
+      "effectId": "effect:w:3:durability",
+      "slot": 3,
+      "formId": "0037F7D9",
+      "editorId": "mod_Legendary_Weapon3_Durability",
+      "occurrences": 3
+    },
+    {
+      "effectId": "effect:w:3:ghosts",
+      "slot": 3,
+      "formId": "00609E4F",
+      "editorId": "mod_Legendary_Weapon3_Guns_CloakOnHit",
+      "occurrences": 4
+    },
+    {
+      "effectId": "effect:w:3:glowing",
+      "slot": 3,
+      "formId": "0083DA6A",
+      "editorId": "mod_Legendary_Weapon3_Glowing",
+      "occurrences": 1
+    },
+    {
+      "effectId": "effect:w:3:intelligence",
+      "slot": 3,
+      "formId": "0079AD68",
+      "editorId": "mod_Legendary_Weapon3_StatIntelligence",
+      "occurrences": 4
+    },
+    {
+      "effectId": "effect:w:3:lightweight",
+      "slot": 3,
+      "formId": "00524152",
+      "editorId": "mod_Legendary_Weapon3_Weight",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:3:luck",
+      "slot": 3,
+      "formId": "0079AD69",
+      "editorId": "mod_Legendary_Weapon3_StatLuck",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:3:lucky",
+      "slot": 3,
+      "formId": "0052414C",
+      "editorId": "mod_Legendary_Weapon3_CritSpeed",
+      "occurrences": 4
+    },
+    {
+      "effectId": "effect:w:3:nimble",
+      "slot": 3,
+      "formId": "004ED02E",
+      "editorId": "mod_Legendary_Weapon3_Guns_MoveSpeedSights",
+      "occurrences": 1
+    },
+    {
+      "effectId": "effect:w:3:perception",
+      "slot": 3,
+      "formId": "005299FA",
+      "editorId": "mod_Legendary_Weapon3_StatPerception",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:3:resilient",
+      "slot": 3,
+      "formId": "004F5777",
+      "editorId": "mod_Legendary_Weapon3_Guns_ResistReload",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:3:steadfast",
+      "slot": 3,
+      "formId": "004F5772",
+      "editorId": "mod_Legendary_Weapon3_Guns_ResistSights",
+      "occurrences": 2
+    },
+    {
+      "effectId": "effect:w:3:swift",
+      "slot": 3,
+      "formId": "00524150",
+      "editorId": "mod_Legendary_Weapon3_Guns_ReloadSpeed",
+      "occurrences": 5
+    },
+    {
+      "effectId": "effect:w:3:v-a-t-s-optimized",
+      "slot": 3,
+      "formId": "00524154",
+      "editorId": "mod_Legendary_Weapon3_VATSCostAP",
+      "occurrences": 1
+    },
+    {
+      "effectId": "effect:w:4:polished",
+      "slot": 4,
+      "formId": "00792979",
+      "editorId": "mod_Legendary_Weapon4_Polished",
+      "occurrences": 2
+    }
+  ],
+  "occurrences": [
+    {
+      "equipmentId": "weapon:10mm-pistol",
+      "level": 45,
+      "effectId": "effect:w:1:executioners",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:10mm-pistol",
+      "level": 45,
+      "effectId": "effect:w:1:quad",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:10mm-pistol",
+      "level": 45,
+      "effectId": "effect:w:2:last-shot",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:10mm-pistol",
+      "level": 45,
+      "effectId": "effect:w:2:vital",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:10mm-submachine-gun",
+      "level": 50,
+      "effectId": "effect:w:1:juggernauts",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:44-pistol",
+      "level": 45,
+      "effectId": "effect:w:1:two-shot",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:44-pistol",
+      "level": 45,
+      "effectId": "effect:w:2:vital",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:44-pistol",
+      "level": 45,
+      "effectId": "effect:w:3:steadfast",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:all-rise",
+      "level": 50,
+      "effectId": "effect:w:1:juggernauts",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:all-rise",
+      "level": 50,
+      "effectId": "effect:w:2:steady",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:all-rise",
+      "level": 50,
+      "effectId": "effect:w:3:lucky",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:auto-grenade-launcher",
+      "level": 50,
+      "effectId": "effect:w:1:furious",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:auto-grenade-launcher",
+      "level": 50,
+      "effectId": "effect:w:1:instigating",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:auto-grenade-launcher",
+      "level": 50,
+      "effectId": "effect:w:1:junkies",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:auto-grenade-launcher",
+      "level": 50,
+      "effectId": "effect:w:2:crippling",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:auto-grenade-launcher",
+      "level": 50,
+      "effectId": "effect:w:2:rapid",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:auto-grenade-launcher",
+      "level": 50,
+      "effectId": "effect:w:3:durability",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:broadsider",
+      "level": 45,
+      "effectId": "effect:w:1:aristocrats",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:broadsider",
+      "level": 45,
+      "effectId": "effect:w:1:quad",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:broadsider",
+      "level": 45,
+      "effectId": "effect:w:1:two-shot",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:broadsider",
+      "level": 45,
+      "effectId": "effect:w:2:explosive",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:broadsider",
+      "level": 45,
+      "effectId": "effect:w:2:v-a-t-s-enhanced",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:broadsider",
+      "level": 45,
+      "effectId": "effect:w:3:intelligence",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:broadsider",
+      "level": 45,
+      "effectId": "effect:w:3:swift",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:broadsider",
+      "level": 45,
+      "effectId": "effect:w:4:polished",
+      "slot": 4,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:bunker-buster",
+      "level": 50,
+      "effectId": "effect:w:1:anti-armor",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:bunker-buster",
+      "level": 50,
+      "effectId": "effect:w:2:last-shot",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:bunker-buster",
+      "level": 50,
+      "effectId": "effect:w:3:durability",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:combat-shotgun",
+      "level": 50,
+      "effectId": "effect:w:1:two-shot",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:combat-shotgun",
+      "level": 50,
+      "effectId": "effect:w:2:crippling",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:combat-shotgun",
+      "level": 50,
+      "effectId": "effect:w:3:lucky",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:cryolator",
+      "level": 45,
+      "effectId": "effect:w:1:juggernauts",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:cryolator",
+      "level": 45,
+      "effectId": "effect:w:2:explosive",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:cryolator",
+      "level": 45,
+      "effectId": "effect:w:3:intelligence",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "level": 45,
+      "effectId": "effect:w:1:bloodied",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "level": 45,
+      "effectId": "effect:w:1:executioners",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "level": 45,
+      "effectId": "effect:w:1:mutants",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "level": 45,
+      "effectId": "effect:w:1:quad",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "level": 45,
+      "effectId": "effect:w:1:two-shot",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "level": 45,
+      "effectId": "effect:w:2:bashers",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "level": 45,
+      "effectId": "effect:w:2:explosive",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "level": 45,
+      "effectId": "effect:w:2:vital",
+      "slot": 2,
+      "count": 2
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "level": 45,
+      "effectId": "effect:w:3:charisma",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:double-barrel-shotgun",
+      "level": 45,
+      "effectId": "effect:w:3:steadfast",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:drill",
+      "level": 50,
+      "effectId": "effect:w:1:ferals",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:drill",
+      "level": 50,
+      "effectId": "effect:w:2:heavy-hitters",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:drill",
+      "level": 50,
+      "effectId": "effect:w:3:defenders",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:flamer",
+      "level": 50,
+      "effectId": "effect:w:1:bloodied",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:flamer",
+      "level": 50,
+      "effectId": "effect:w:1:quad",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:flamer",
+      "level": 50,
+      "effectId": "effect:w:2:vital",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:flamer",
+      "level": 50,
+      "effectId": "effect:w:3:lightweight",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:1:aristocrats",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:1:hunters",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:1:juggernauts",
+      "slot": 1,
+      "count": 2
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:1:quad",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:2:explosive",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:2:last-shot",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:2:rapid",
+      "slot": 2,
+      "count": 2
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:2:vital",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:3:ghosts",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:3:lucky",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:3:perception",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:3:swift",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "level": 50,
+      "effectId": "effect:w:1:aristocrats",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "level": 50,
+      "effectId": "effect:w:1:gourmands",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "level": 50,
+      "effectId": "effect:w:1:instigating",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "level": 50,
+      "effectId": "effect:w:1:vampires",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "level": 50,
+      "effectId": "effect:w:2:inertial",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "level": 50,
+      "effectId": "effect:w:2:last-shot",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "level": 50,
+      "effectId": "effect:w:2:rapid",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "level": 50,
+      "effectId": "effect:w:3:luck",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "level": 50,
+      "effectId": "effect:w:3:resilient",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gatling-plasma",
+      "level": 50,
+      "effectId": "effect:w:3:v-a-t-s-optimized",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gauss-rifle",
+      "level": 45,
+      "effectId": "effect:w:1:instigating",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gauss-rifle",
+      "level": 45,
+      "effectId": "effect:w:1:quad",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gauss-rifle",
+      "level": 45,
+      "effectId": "effect:w:2:crippling",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:gauss-rifle",
+      "level": 45,
+      "effectId": "effect:w:2:hitmans",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:hunting-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:anti-armor",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:hunting-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:mutants",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:hunting-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:vampires",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:hunting-rifle",
+      "level": 50,
+      "effectId": "effect:w:2:last-shot",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:hunting-rifle",
+      "level": 50,
+      "effectId": "effect:w:2:rapid",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:hunting-rifle",
+      "level": 50,
+      "effectId": "effect:w:3:durability",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:laser-gun",
+      "level": 45,
+      "effectId": "effect:w:1:instigating",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:laser-gun",
+      "level": 45,
+      "effectId": "effect:w:2:crippling",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:laser-gun",
+      "level": 45,
+      "effectId": "effect:w:3:ghosts",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:lever-action-rifle",
+      "level": 45,
+      "effectId": "effect:w:1:bloodied",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:lever-action-rifle",
+      "level": 45,
+      "effectId": "effect:w:1:instigating",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:lever-action-rifle",
+      "level": 45,
+      "effectId": "effect:w:2:inertial",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:lever-action-rifle",
+      "level": 45,
+      "effectId": "effect:w:2:rapid",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:light-machine-gun",
+      "level": 50,
+      "effectId": "effect:w:1:executioners",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:light-machine-gun",
+      "level": 50,
+      "effectId": "effect:w:1:junkies",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:light-machine-gun",
+      "level": 50,
+      "effectId": "effect:w:2:inertial",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:light-machine-gun",
+      "level": 50,
+      "effectId": "effect:w:3:lucky",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:light-machine-gun",
+      "level": 50,
+      "effectId": "effect:w:4:polished",
+      "slot": 4,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:minigun",
+      "level": 45,
+      "effectId": "effect:w:1:bloodied",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:minigun",
+      "level": 45,
+      "effectId": "effect:w:1:two-shot",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:minigun",
+      "level": 45,
+      "effectId": "effect:w:2:hitmans",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:minigun",
+      "level": 45,
+      "effectId": "effect:w:2:rapid",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:minigun",
+      "level": 45,
+      "effectId": "effect:w:3:ghosts",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:minigun",
+      "level": 45,
+      "effectId": "effect:w:3:swift",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:missile-launcher",
+      "level": 50,
+      "effectId": "effect:w:1:two-shot",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:missile-launcher",
+      "level": 50,
+      "effectId": "effect:w:2:crippling",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:missile-launcher",
+      "level": 50,
+      "effectId": "effect:w:3:swift",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:plasma-gun",
+      "level": 45,
+      "effectId": "effect:w:1:furious",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:plasma-gun",
+      "level": 45,
+      "effectId": "effect:w:2:explosive",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:plasma-gun",
+      "level": 45,
+      "effectId": "effect:w:3:resilient",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:anti-armor",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:aristocrats",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:stalkers",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:two-shot",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "effectId": "effect:w:2:bashers",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "effectId": "effect:w:2:crippling",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "effectId": "effect:w:2:vital",
+      "slot": 2,
+      "count": 2
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "effectId": "effect:w:3:ghosts",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "effectId": "effect:w:3:intelligence",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "effectId": "effect:w:3:nimble",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:railway-rifle",
+      "level": 50,
+      "effectId": "effect:w:3:perception",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:submachine-gun",
+      "level": 45,
+      "effectId": "effect:w:1:bloodied",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:anti-armor",
+      "slot": 1,
+      "count": 2
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:aristocrats",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:instigating",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:juggernauts",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:1:two-shot",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:2:bashers",
+      "slot": 2,
+      "count": 2
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:2:crippling",
+      "slot": 2,
+      "count": 2
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:2:last-shot",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:3:agility",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:3:charisma",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:3:glowing",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:3:intelligence",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:tesla-rifle",
+      "level": 50,
+      "effectId": "effect:w:3:lightweight",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:1:executioners",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:1:gourmands",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:1:juggernauts",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:1:quad",
+      "slot": 1,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:2:last-shot",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:2:v-a-t-s-enhanced",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:2:vital",
+      "slot": 2,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:3:charisma",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:3:luck",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-gatling-laser",
+      "level": 45,
+      "effectId": "effect:w:3:swift",
+      "slot": 3,
+      "count": 1
+    },
+    {
+      "equipmentId": "weapon:ultracite-laser-gun",
+      "level": 50,
+      "effectId": "effect:w:1:two-shot",
+      "slot": 1,
+      "count": 1
+    }
+  ]
+}

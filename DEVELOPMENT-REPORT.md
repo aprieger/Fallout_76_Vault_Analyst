@@ -133,3 +133,7 @@ See [PHASE7.3.6.md](PHASE7.3.6.md) and [PHASE7.3-REMAINING.md](PHASE7.3-REMAININ
 ## Phase 7.3.7
 
 See [PHASE7.3.7.md](PHASE7.3.7.md). Functional partial generalized native reference evaluation for all 27 original weapon types; 23 exact curve-bearing types (53 rows), six primary ballistic arithmetic references (11 rows), prior six pistol results unchanged. 21 native pending values reproduced; zero approved and zero new pending. 0/61 definitive and 0/61 provisional owned grades, zero reviewed reference grades. 310 Node + 31 Python passed locally, fixed-time legacy/coverage byte-identical. Source/patch/criteria/benchmark and owned configuration gates remain. No Phase 7.4.
+
+## Phase 7.3.8
+
+See [PHASE7.3.8.md](PHASE7.3.8.md). 44/44 effects, 150/150 occurrences native identity, 142 isolated numeric occurrences, 38 field projections and 2/2 Polished curves. 143 stricter static matches are not verified legal compatibility (0/150). 21 exact claim reproductions + seven additional parameter checks, 41 pending unchanged, zero approved/new pending. 323 Node +36 Python passed, fixed-time regression identical. Zero definitive/provisional owned grades and reviewed reference grades. No Phase 7.4 or disposal changes.

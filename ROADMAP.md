@@ -1,6 +1,6 @@
 # Vault Analyst — outcome-driven development roadmap
 
-**Checkpoint: 2026-12-12 | Phase 7.3.7 generalized native base evaluation partial implementation delivered | app version 0.6.0 | no production weapon grades yet.**
+**Checkpoint: 2026-12-12 | Phase 7.3.8 native legendary mechanics partial implementation delivered | app version 0.6.0 | no production weapon grades yet.**
 
 This is the current execution plan, not a replacement for the approved `PHASE7.0.1.md`, `PHASE7.1.md`, `PHASE7.2.md` and `PHASE7.3.md` contracts. Historical reports are retained; `HANDOFF.md` and `reports/handoff/` supersede their stale status statements. Do not start Phase 7.4 until the weapon gate passes or the user explicitly accepts a documented partial release.
 
@@ -16,12 +16,12 @@ Deliver evidence-supported contextual weapon evaluation, including understandabl
 | Approved real mechanical models / benchmarks / usable claims | 0 / 0 / 0 | enough to support complete evaluated contexts |
 | Weapon/effect identification | 61/61; 150/150 | preserve 100% |
 | Distinct observed weapons / effects | 27 / 44 | prioritize sample dependencies, not whole catalog |
-| Verified weapon-effect compatibility | 0/150 | report per occurrence; proposed weapon-only tracking target >=143/150, not a replacement for global >=514/541 |
-| Fourth-star weapon contributions | 0/2 supported; 2/2 represented | assess both or explain explicit blockers |
+| Verified weapon-effect compatibility | 0/150 (150 raw target/slot, 143 stricter static matches; neither legal approval) | report per occurrence; proposed weapon-only tracking target >=143/150, not a replacement for global >=514/541 |
+| Fourth-star weapon contributions | 0/2 full contributions; 2/2 native Polished curves linked | assess both or explain explicit blockers |
 | Base / build grades | 0 / 0 (122 build assessments) | separate from configuration coverage |
 | Calibration | not established | >=85% exact and >=95% within-one-grade on independently reviewed determinate holdout; report denominator, abstentions |
 | Safety | 61 REVIEW; all SELL/SCRIP/SCRAP blocked | no unsupported scores or disposal, retain controls/history |
-| Regression | 310 Node + 31 Python passing | 7.3.6 Windows locked build, 301 Node + 26 Python and all six native references passed; updated Windows acceptance and <=5s representative evaluation outstanding |
+| Regression | 323 Node + 36 Python passing | 7.3.6 Windows locked build, 301 Node + 26 Python and all six native references passed; updated Windows acceptance and <=5s representative evaluation outstanding |
 
 Evidence baseline: `reports/handoff/acquisition.json`, `weapon-coverage.json` and logs in the same directory. Full sample legacy aggregate evaluation is byte-identical to `reports/phase7.3/legacy-evaluation.json` at its original fixed timestamp. Active release remains `7.2-knowledge.1`, patch unconfirmed; locally observed executable/code version 1.7.28.16 and Startup data version 1.7.28.17 are not publication approval. See `reports/phase7.3.4/` for the new actual reference calculation and unchanged cohort coverage.
 
@@ -33,7 +33,9 @@ See **[PHASE7.3-REMAINING.md](PHASE7.3-REMAINING.md)** for the dedicated remaini
 
 Phase 7.3.7 now resolves 27/27 original native weapon identities and template traces (61/61 rows), including exact named templates. 23/27 exact-level curve inputs (53 rows), 22/27 unchanged direct curve inputs (52 rows), 24/27 native capacity fields (58 rows), 25/27 direct AP fields (59 rows), six ordinary ballistic primary arithmetic references (11 rows). Prior six pistol comparisons and 10mm timing remain unchanged. No definitive or provisional owned grade; no reviewed reference grade. All 21 native pending numeric values reproduced, no new candidates; inactive candidate remains 41 pending, zero approved. Active release unchanged. See [PHASE7.3.7.md](PHASE7.3.7.md) and `reports/phase7.3.7/`.
 
-Continue 7.3.7 supported role models and 7.3.6 first reviewed grade in parallel where practical. Current narrow gaps are linked launcher payloads, special timing/projectile semantics, named intrinsic/legendary operations, exact installed mods or proven invariance, and complete reviewed theoretical criteria/benchmarks plus publication/source review. Gameplay optional; do not request additional bulk extraction or add another infrastructure phase. Progress legendary mechanics once actual role dependencies support it. No Phase 7.4.
+Phase 7.3.8 adds native legendary evidence for all 44 types/150 occurrences, with 40 types/142 occurrences carrying isolated numeric evidence, 38 occurrence-level field projections and both Polished fourth-star curves. 150 raw target/slot matches, 143 stricter static matches, zero verified legal compatibility. Existing 41 pending claims unchanged: 21 exact values reproduced plus seven parameter corroborations, 13 unresolved, zero approved. See [PHASE7.3.8.md](PHASE7.3.8.md) and `reports/phase7.3.8/`.
+
+Continue first reviewed legal theoretical reference and full role models, then exact owned evaluation within supported scopes in 7.3.9. Resolve intrinsic restrictions, typed damage, conditional stacking and installed mods or proven invariance. No default substitutions or publication bypass. Gameplay optional; no broad acquisition or additional preparatory phase. No Phase 7.4.
 
 ## Anti-stagnation rules
 
@@ -60,3 +62,5 @@ Every future development delivery appends a row to this table and updates the sc
 | 7.3.6 ESM-first | Six default/Quad capacity comparisons, four candidate endpoint pairs, gated real-reference scoring route; no grade delta | 0/61 | 301 Node + 26 Python; build pass | `reports/phase7.3.6/`; review exact role criteria, legality, benchmarks and publication evidence |
 
 | 7.3.7 native bases | 27 exact identities/traces, 23 curve-bearing types, 6 primary ballistic arithmetic references, 21 existing native candidate values reproduced; zero grade delta | 0/61 | 310 Node + 31 Python; build pass | `reports/phase7.3.7/`; complete role models, exact legal/owned configuration and reviewed benchmarks/publication |
+
+| 7.3.8 native legendary mechanics | 44 effects/150 occurrences matched, 142 isolated numeric occurrences, 38 field projections, both fourth-star curves, seven additional candidate parameter checks; no grade delta | 0/61 | 323 Node + 36 Python; build pass | `reports/phase7.3.8/`; exact legal scope, stacking, criteria/benchmarks and owned mods remain |
