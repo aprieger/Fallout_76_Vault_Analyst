@@ -1,0 +1,18 @@
+{
+  "checkpoint": "7.3.9",
+  "source": "User-provided Windows console log",
+  "npmCi": "passed",
+  "build": "passed",
+  "node": {
+    "passed": 331,
+    "failed": 0,
+    "durationMs": 5212.6676
+  },
+  "python": {
+    "passed": 36,
+    "failed": 0,
+    "durationSeconds": 0.347
+  },
+  "representativeEvaluationSeconds": null,
+  "newIncrementWindowsValidated": false
+}

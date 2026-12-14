@@ -178,7 +178,11 @@ def decode_effect(ix, tables, row):
 
 
 def evaluate(cache):
-    snaps, ix, tables, archive_hash = load_pinned_reference_cache(cache)
+    return evaluate_loaded(load_pinned_reference_cache(cache))
+
+
+def evaluate_loaded(loaded):
+    snaps, ix, tables, archive_hash = loaded
     cohort = json.loads((ROOT/'data/weapon-effect-cohort.json').read_text(encoding='utf8'))
     base = json.loads((ROOT/'data/weapon-base-cohort.json').read_text(encoding='utf8'))
     need(len(cohort['effects'])==44 and sum(r['occurrences'] for r in cohort['effects'])==150,'Wrong original effects cohort')

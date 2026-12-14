@@ -1,0 +1,7 @@
+Fixed-time original weapon coverage: byte-identical to Phase 7.3.8.
+Fixed-time full legacy inventory evaluation: byte-identical to Phase 7.3.8.
+Active and candidate release status: byte-identical to Phase 7.3.8.
+Combined native base/effect evidence: structurally identical to checked-in Phase 7.3.7/8 evidence.
+Combined pistol evidence: structurally identical to current standalone decoder; all numerical calculations and candidate endpoints identical to archived 7.3.6; only the historical explanatory blocker wording differs.
+Original export SHA-256 unchanged: 2efe7385623db4455825f970aa8deb6a1fecd25d6d8a87e7c8051e59cbc4fb24.
+Native inventory comparison cold process wall time 3.23 seconds (Linux, one run; not native Windows acceptance).

@@ -6,10 +6,15 @@ export interface Criterion{ id:string;weight:number;critical:boolean;applicable:
 export interface ScoreContext{contextId:string;methodologyId:string;boundedGradeApproved:boolean;configurationComplete:boolean;benchmarkValidated:boolean}
 const clamp=(n:number)=>Math.min(100,Math.max(0,n));
 export function gradeFor(score:number):Grade{requireValid(finite(score)&&score>=0&&score<=100,'Invalid normalized score');return score>=90?'S':score>=75?'A':score>=60?'B':score>=40?'C':'D';}
+/** Pure descriptive linear position. This is arithmetic, not benchmark approval. */
+export function linearPosition(value:number,lower:number,upper:number,direction:'higher'|'lower'):number{
+ requireValid([value,lower,upper].every(finite)&&upper>lower&&finite(upper-lower)&&['higher','lower'].includes(direction),'Invalid linear position');
+ return clamp(100*((direction==='higher'?(value-lower):(upper-value))/(upper-lower)));
+}
 export function normalizeMetric(value:number,unit:Unit,b:Benchmark,scope:{contextId:string;methodologyId:string;gameVersion:string}):number{
  assertSafeJson(b);requireValid(id(b.id)&&id(b.metric)&&units.includes(b.unit)&&finite(b.lower)&&finite(b.upper)&&b.upper>b.lower&&Number.isFinite(b.upper-b.lower)&&['higher','lower'].includes(b.direction)&&b.status==='verified'&&strings(b.evidenceIds)&&b.evidenceIds.length>0,'Invalid/unverified benchmark');
  requireValid(finite(value)&&unit===b.unit&&b.contextId===scope.contextId&&b.methodologyId===scope.methodologyId&&b.gameVersion===scope.gameVersion,'Metric scope or unit mismatch');
- return clamp(100*(b.direction==='higher'?(value-b.lower):(b.upper-value))/(b.upper-b.lower));
+ return linearPosition(value,b.lower,b.upper,b.direction);
 }
 export function unknownGrade(contextId:string,methodologyId:string,reason:string):GradeAssessment{return {grade:null,score:null,scoreRange:null,status:'unknown',confidenceBand:'unknown',coverage:null,contextId,methodologyId,evidenceIds:[],sourceIds:[],ruleIds:[],reasons:[reason],assumptions:[],missingKnowledge:[reason]};}
 export function scoreCriteria(criteria:readonly Criterion[],ctx:ScoreContext):GradeAssessment{

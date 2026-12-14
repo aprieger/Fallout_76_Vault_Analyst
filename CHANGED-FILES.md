@@ -63,3 +63,11 @@ Removed: None
 - `web/service.mjs`
 - `web/service.test.mjs`
 - `web/style.css`
+
+## Phase 7.3.9
+
+Compared with the supplied 7.3.8 source archive, local tree `7d7647fc4f7687d97378e9007485b1d321498e08`.
+
+- New: `weapon-inventory-grading.ts`, `weapon-inventory-grading.mjs`, `tools/game-data/reference_inventory.py`, `phase7-inventory-grading.test.mjs`, `PHASE7.3.9.md`, `reports/phase7.3.9/`, generated `dist/weapon-inventory-grading.js`.
+- Updated: `evaluation.ts`, `weapon-evaluation.ts`, `scoring.ts`, their generated `dist/` modules, three existing native Python decoder entry points, `package.json`, roadmap, handoff, remaining plan, README and development report.
+- No knowledge dataset, release manifest, package lock, importer, safety policy or private state changed.

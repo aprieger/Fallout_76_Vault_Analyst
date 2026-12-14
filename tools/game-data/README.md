@@ -43,3 +43,7 @@ Header names above are an example, not a verified fo76dm schema. No third-party 
 
 ## Tests
 `py -3 -m unittest discover -s tools/game-data -v` and the existing `npm run build`, `npm test`. Automated tests use synthetic fixtures; the supplied real snapshots and archive were also validated locally during handoff. No proprietary data is included in fixtures.
+
+## Exact targeted acquisition
+
+Use `extract-targeted --esm PATH --version FOUR_PART_VERSION --records TYPE:FORMID ... --output NEW.json`; optional `--expected-sha256` rejects a different master. Only exact typed matches retained, missing listed in source metadata. Use `extract-targets.ps1` for the ten known Phase 7.3 dependencies; see [task contract](../../PHASE7.3-TASKS.md). Keep a different master hash separate. No whole cache needed.

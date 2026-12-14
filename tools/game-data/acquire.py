@@ -10,7 +10,7 @@ import struct
 import sys
 import zlib
 
-TYPES = {'WEAP', 'OMOD', 'KYWD', 'MGEF', 'PERK', 'CURV', 'PROJ', 'AMMO', 'EXPL', 'ENCH', 'COBJ'}
+TYPES = {'WEAP', 'OMOD', 'KYWD', 'MGEF', 'PERK', 'CURV', 'PROJ', 'AMMO', 'EXPL', 'ENCH', 'COBJ', 'GLOB', 'SPEL', 'AVIF', 'FLST', 'DMGT'}
 MAX_RECORD = 32 * 1024 * 1024
 MAX_RECORDS = 1000000
 MAX_JSON = 256 * 1024 * 1024
@@ -78,7 +78,11 @@ def unpack_record(raw, flags):
     return out
 
 
-def scan(path, selected=TYPES):
+def scan(path, selected=TYPES, exact_records=None):
+    """Optional exact (type, FormID integer) selection; still scan all headers."""
+    if exact_records is not None:
+        if not exact_records or any(t not in selected or not 0 < i <= 0xffffffff for t,i in exact_records):
+            raise ValueError("Invalid exact record selection")
     records = []
     seen = set()
     counts = {}
@@ -106,7 +110,7 @@ def scan(path, selected=TYPES):
                 if f.tell()+size > limit:
                     raise ValueError('Record exceeds group')
                 counts[tag] = counts.get(tag, 0)+1
-                if tag not in selected:
+                if tag not in selected or (exact_records is not None and (tag,form) not in exact_records):
                     f.seek(size, 1)
                     continue
                 # Unselected records are bounded by the enclosing file/group sizes.
@@ -236,6 +240,7 @@ def map_candidates(snapshot,catalog):
 def main():
     p=argparse.ArgumentParser(description=__doc__); s=p.add_subparsers(dest='command',required=True)
     a=s.add_parser('extract'); a.add_argument('--esm',type=Path,required=True); a.add_argument('--version',required=True); a.add_argument('--types',nargs='+',choices=sorted(TYPES),default=['WEAP','OMOD']); a.add_argument('--output',type=Path,required=True)
+    a=s.add_parser('extract-targeted'); a.add_argument('--esm',type=Path,required=True); a.add_argument('--version',required=True); a.add_argument('--records',nargs='+',required=True); a.add_argument('--expected-sha256'); a.add_argument('--output',type=Path,required=True)
     a=s.add_parser('import-csv'); a.add_argument('--csv',type=Path,required=True); a.add_argument('--type',choices=sorted(TYPES),required=True); a.add_argument('--version',required=True); a.add_argument('--source-id',required=True); a.add_argument('--source-revision',required=True); a.add_argument('--id-column',required=True); a.add_argument('--editor-column',required=True); a.add_argument('--name-column',required=True); a.add_argument('--output',type=Path,required=True)
     a=s.add_parser('index'); a.add_argument('snapshot',type=Path); a.add_argument('--output',type=Path,required=True)
     a=s.add_parser('select'); a.add_argument('snapshot',type=Path); a.add_argument('--form-ids',nargs='+',required=True); a.add_argument('--output',type=Path,required=True)
@@ -249,6 +254,21 @@ def main():
         h=file_hash(args.esm); records,counts=scan(args.esm,set(args.types))
         if file_hash(args.esm)!=h: raise ValueError('Master changed during extraction')
         data=envelope(records,{'kind':'native-esm-raw-v1','types':sorted(set(args.types))},args.version,h,counts)
+    elif args.command=='extract-targeted':
+        if args.esm.name.lower()!='seventysix.esm': raise ValueError('Expected SeventySix.esm')
+        targets=set()
+        for target in args.records:
+            if not re.fullmatch(r'[A-Z0-9_]{4}:[0-9A-Fa-f]{8}',target): raise ValueError('Expected TYPE:8-digit FormID')
+            t,i=target.split(':'); key=(t,int(i,16))
+            if t not in TYPES or not key[1] or key in targets: raise ValueError('Invalid or duplicate target')
+            targets.add(key)
+        h=file_hash(args.esm)
+        if args.expected_sha256 is not None and h!=args.expected_sha256: raise ValueError('Master hash does not match expected snapshot')
+        records,counts=scan(args.esm,{t for t,i in targets},targets)
+        if file_hash(args.esm)!=h: raise ValueError('Master changed during extraction')
+        found={(r['type'],int(r['formId'],16)) for r in records}
+        fmt=lambda pairs: [f'{t}:{i:08X}' for t,i in sorted(pairs)]
+        data=envelope(records,{'kind':'native-esm-targeted-v1','types':sorted({t for t,i in targets}),'requested':fmt(targets),'missing':fmt(targets-found)},args.version,h,counts)
     elif args.command=='import-csv':
         h=file_hash(args.csv); records=import_csv(args.csv,args.type,args.id_column,args.editor_column,args.name_column)
         if file_hash(args.csv)!=h: raise ValueError('CSV changed during import')

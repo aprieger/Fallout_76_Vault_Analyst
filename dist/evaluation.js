@@ -1,6 +1,7 @@
 import { resolveConfiguration } from './configuration.js';
 import { foundationIntelligence } from './intelligence.js';
-import { weaponUnknowns } from './weapon-evaluation.js';
+import { weaponUnknowns, createReviewedReferenceEvaluator } from './weapon-evaluation.js';
+import { validateKnowledgeBundle } from './knowledge-claims.js';
 import { validateKnowledge, validateMetadata, freshness, isTimestamp, uniqueStrings, isObject, unitNumber, normalize, nonempty } from './knowledge.js';
 import { checkCompatibility, validateCompatibility } from './compatibility.js';
 import { validateArchetypes, validateProfiles, validateSynergies, preferenceFit, observeSynergies } from './builds.js';
@@ -21,6 +22,16 @@ export function validateEvaluationKnowledge(k, r) {
     for (const [key, actual] of Object.entries({ catalogRevision: k.metadata.catalogVersion, mechanicsRevision: k.metadata.mechanicsRevision, compatibilityRevision: k.compatibility.revision, archetypeRevision: k.archetypes.revision, synergyRevision: k.synergies.revision, ratingsRevision: k.ratings.revision, assessmentRevision: k.assessments.revision }))
         if (r[key] !== actual)
             errors.push('Ruleset revision mismatch: ' + key);
+    if (k.reviewedWeapons) {
+        try {
+            validateKnowledgeBundle(k.reviewedWeapons.bundle, { equipment: k.catalog, effects: k.legendary });
+            if (!isTimestamp(k.reviewedWeapons.asOf))
+                throw Error('Invalid reviewed weapon clock');
+        }
+        catch (e) {
+            errors.push('Invalid reviewed weapon knowledge: ' + (e instanceof Error ? e.message : 'invalid'));
+        }
+    }
     return errors;
 }
 const validPrefs = (p) => isObject(p) && uniqueStrings(p.protectedItemIds) && uniqueStrings(p.desiredItemIds) && uniqueStrings(p.desiredSetFamilies) && typeof p.collectionGoalsKnown === 'boolean';
@@ -33,6 +44,9 @@ export function createEvaluationEngine(knowledge, rules) {
         throw Error('Invalid evaluation data: ' + errors.join('; '));
     const k = structuredClone(knowledge), r = structuredClone(rules);
     const itemMap = new Map(k.catalog.map(i => [i.id, i])), effectMap = new Map(k.legendary.map(e => [e.id, e]));
+    // Optional explicitly selected reviewed bundle; current checked-in production path remains disabled.
+    // Snapshot input hashing includes this entire optional knowledge object.
+    const reviewed = k.reviewedWeapons ? createReviewedReferenceEvaluator(k.reviewedWeapons.bundle, { equipment: k.catalog, effects: k.legendary }, k.reviewedWeapons.asOf, k.reviewedWeapons.plan) : null;
     const versions = { catalog: r.catalogRevision, mechanics: r.mechanicsRevision, compatibility: r.compatibilityRevision, archetypes: r.archetypeRevision, synergies: r.synergyRevision, ratings: r.ratingsRevision, assessments: r.assessmentRevision, ruleset: r.version };
     return { evaluateItem(item, profiles, prefs, context) {
             if (!validContext(context) || !validPrefs(prefs))
@@ -133,6 +147,14 @@ export function createEvaluationEngine(knowledge, rules) {
             warnings.push('Advisory only. Real-inventory scrap recommendations disabled. Scrapping does not guarantee mod learning or rewards.');
             const legacy = { itemId: item.id, rulesetVersion: r.version, catalogRevision: r.catalogRevision, mechanicsRevision: r.mechanicsRevision, versions, evaluatedAt: context.evaluatedAt, context, combat, buildCompatibility, trade, collectibility, utility, setContribution, recommendation: policy.recommendation, recommendationReasons: policy.reasons, recommendationRuleId: policy.ruleId, warnings: [...new Set(warnings)], confidence, scrapBlockers: policy.scrapBlockers, sourceEvidence: k.sources.filter(s => evidence.has(s.id)).sort((a, b) => a.id < b.id ? -1 : a.id > b.id ? 1 : 0), knowledgeObservations: observations, compatibility: compatible, equipmentObservation: equipment ? { id: equipment.id, name: equipment.name, category: equipment.category, tags: equipment.tags, family: equipment.family, slot: equipment.slot, unique: equipment.unique, restrictions: equipment.restrictions, specialMechanics: equipment.specialMechanics, setBonus: equipment.setBonus } : null, equipmentMatch: { status: item.match?.status ?? 'unmatched', canonicalId: equipment?.id ?? null, confidence: matchConfidence(item.match), method: item.match?.method ?? null, candidates: item.match?.candidates ?? [] }, effectObservations, buildObservations, communityRatings, assessmentIssues, profileSnapshots: active, preferenceSnapshot: prefs, reviewReasons: [...new Set(review)], protectionReasons: protection };
             const resolvedConfiguration = resolveConfiguration(item);
-            return structuredClone({ ...legacy, resolvedConfiguration, intelligence: weaponUnknowns(item, foundationIntelligence(item, legacy, resolvedConfiguration), resolvedConfiguration) });
+            let intelligence = weaponUnknowns(item, foundationIntelligence(item, legacy, resolvedConfiguration), resolvedConfiguration);
+            if (item.category === 'weapon' && reviewed && k.reviewedWeapons?.asOf === context.evaluatedAt) {
+                const grade = reviewed.evaluateOwned(resolvedConfiguration, context.gameVersion);
+                // Never replace the detailed unknown with a less informative failed attempt.
+                // Only an actual reviewed result or supported interval is projected; policy is unchanged.
+                if (grade.grade !== null || grade.scoreRange !== null)
+                    intelligence = { ...intelligence, configuration: grade };
+            }
+            return structuredClone({ ...legacy, resolvedConfiguration, intelligence });
         } };
 }

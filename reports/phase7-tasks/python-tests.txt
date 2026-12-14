@@ -1,0 +1,43 @@
+test_bad_compression (test_acquire.Acquisition.test_bad_compression) ... ok
+test_bad_field (test_acquire.Acquisition.test_bad_field) ... ok
+test_checksum_tamper (test_acquire.Acquisition.test_checksum_tamper) ... ok
+test_cli_extract_summary (test_acquire.Acquisition.test_cli_extract_summary) ... ok
+test_csv_and_mapping (test_acquire.Acquisition.test_csv_and_mapping) ... ok
+test_csv_duplicate (test_acquire.Acquisition.test_csv_duplicate) ... ok
+test_diff_and_no_overwrite (test_acquire.Acquisition.test_diff_and_no_overwrite) ... ok
+test_different_selection_not_diffable (test_acquire.Acquisition.test_different_selection_not_diffable) ... ok
+test_duplicate (test_acquire.Acquisition.test_duplicate) ... ok
+test_filter (test_acquire.Acquisition.test_filter) ... ok
+test_nested_compressed_and_extended (test_acquire.Acquisition.test_nested_compressed_and_extended) ... ok
+test_scan_limit_counts_only_selected (test_acquire.Acquisition.test_scan_limit_counts_only_selected) ... ok
+test_selected_record_limit_retained (test_acquire.Acquisition.test_selected_record_limit_retained) ... ok
+test_snapshot_gate (test_acquire.Acquisition.test_snapshot_gate) ... ok
+test_snapshot_roundtrip (test_acquire.Acquisition.test_snapshot_roundtrip) ... ok
+test_targeted_exact_types_and_missing (test_acquire.Acquisition.test_targeted_exact_types_and_missing) ... ok
+test_targeted_expected_hash_and_duplicate_reject (test_acquire.Acquisition.test_targeted_expected_hash_and_duplicate_reject) ... ok
+test_truncated (test_acquire.Acquisition.test_truncated) ... ok
+test_archive (test_normalize_curves.Curves.test_archive) ... ok
+test_duplicate (test_normalize_curves.Curves.test_duplicate) ... ok
+test_exact (test_normalize_curves.Curves.test_exact) ... ok
+test_path (test_normalize_curves.Curves.test_path) ... ok
+test_damage_trace_nested_and_no_promotion (test_reference_10mm.ReferenceDecoder.test_damage_trace_nested_and_no_promotion) ... ok
+test_duplicate_field (test_reference_10mm.ReferenceDecoder.test_duplicate_field) ... ok
+test_exact_field (test_reference_10mm.ReferenceDecoder.test_exact_field) ... ok
+test_mod_property_layout (test_reference_10mm.ReferenceDecoder.test_mod_property_layout) ... ok
+test_pistol_reference_missing_native_records_abstains (test_reference_10mm.ReferenceDecoder.test_pistol_reference_missing_native_records_abstains) ... ok
+test_wrong_record_type (test_reference_10mm.ReferenceDecoder.test_wrong_record_type) ... ok
+test_collection_alternatives_are_not_all_installed (test_reference_base.GeneralizedReferenceDecoder.test_collection_alternatives_are_not_all_installed) ... ok
+test_curve_path_and_exact_level (test_reference_base.GeneralizedReferenceDecoder.test_curve_path_and_exact_level) ... ok
+test_exact_default_template_and_optional_rejection (test_reference_base.GeneralizedReferenceDecoder.test_exact_default_template_and_optional_rejection) ... ok
+test_missing_native_records_abstain (test_reference_base.GeneralizedReferenceDecoder.test_missing_native_records_abstain) ... ok
+test_named_template_requires_keyword_and_exact_mod (test_reference_base.GeneralizedReferenceDecoder.test_named_template_requires_keyword_and_exact_mod) ... ok
+test_effect_curve_rejects_ambiguous_and_missing_points (test_reference_effects.NativeEffectDecoder.test_effect_curve_rejects_ambiguous_and_missing_points) ... ok
+test_literal_and_global_conditions_are_distinct (test_reference_effects.NativeEffectDecoder.test_literal_and_global_conditions_are_distinct) ... ok
+test_mgef_exact_layout_and_perk_link (test_reference_effects.NativeEffectDecoder.test_mgef_exact_layout_and_perk_link) ... ok
+test_perk_entry_point_and_literal_float (test_reference_effects.NativeEffectDecoder.test_perk_entry_point_and_literal_float) ... ok
+test_wrong_native_identity_does_not_resolve (test_reference_effects.NativeEffectDecoder.test_wrong_native_identity_does_not_resolve) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 10.694s
+
+OK

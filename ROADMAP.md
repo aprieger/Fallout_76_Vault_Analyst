@@ -1,6 +1,8 @@
 # Vault Analyst — outcome-driven development roadmap
 
-**Checkpoint: 2026-12-12 | Phase 7.3.8 native legendary mechanics partial implementation delivered | app version 0.6.0 | no production weapon grades yet.**
+**Checkpoint: 2026-12-14 | Phase 7.3 task-based completion | app version 0.6.0 | no production weapon grades yet.**
+
+Current task contract: [PHASE7.3-TASKS.md](PHASE7.3-TASKS.md). Sustained DPS only MVP; recommended best legal ordinary mods while keeping locked legendary rolls. Factory base and exact installed grades remain distinct. New actual 10mm bounded comparison and typed-target extractor; Windows 7.3.9 baseline passed. Historical exact-configuration gate remains unchanged.
 
 This is the current execution plan, not a replacement for the approved `PHASE7.0.1.md`, `PHASE7.1.md`, `PHASE7.2.md` and `PHASE7.3.md` contracts. Historical reports are retained; `HANDOFF.md` and `reports/handoff/` supersede their stale status statements. Do not start Phase 7.4 until the weapon gate passes or the user explicitly accepts a documented partial release.
 
@@ -12,7 +14,7 @@ Deliver evidence-supported contextual weapon evaluation, including understandabl
 |---|---:|---|
 | Original sample weapon grades | 0/61 | >=55/61 (90.16%) |
 | Provisional configuration ranges | 0/61 | report separately; never count as definitive |
-| Reference-only calculations / reviewed reference grades | 27 cohort base references (23 exact curve-bearing; 6 primary ballistic arithmetic; 1 cycle); prior six pistol comparisons / 0 | report separately; never count as definitive |
+| Reference-only calculations / reviewed reference grades | 27 cohort base references (23 exact curve-bearing; 6 primary ballistic arithmetic; 1 cycle); 24 descriptive metric bands across six pistol references; 3 owned display-only capacity bands / 0 | report separately; never count as definitive |
 | Approved real mechanical models / benchmarks / usable claims | 0 / 0 / 0 | enough to support complete evaluated contexts |
 | Weapon/effect identification | 61/61; 150/150 | preserve 100% |
 | Distinct observed weapons / effects | 27 / 44 | prioritize sample dependencies, not whole catalog |
@@ -21,7 +23,7 @@ Deliver evidence-supported contextual weapon evaluation, including understandabl
 | Base / build grades | 0 / 0 (122 build assessments) | separate from configuration coverage |
 | Calibration | not established | >=85% exact and >=95% within-one-grade on independently reviewed determinate holdout; report denominator, abstentions |
 | Safety | 61 REVIEW; all SELL/SCRIP/SCRAP blocked | no unsupported scores or disposal, retain controls/history |
-| Regression | 323 Node + 36 Python passing | 7.3.6 Windows locked build, 301 Node + 26 Python and all six native references passed; updated Windows acceptance and <=5s representative evaluation outstanding |
+| Regression | 334 Node + 38 Python passing locally | 7.3.9 Windows locked build and 331 Node +36 Python passed; this increment and <=5s representative evaluation outstanding |
 
 Evidence baseline: `reports/handoff/acquisition.json`, `weapon-coverage.json` and logs in the same directory. Full sample legacy aggregate evaluation is byte-identical to `reports/phase7.3/legacy-evaluation.json` at its original fixed timestamp. Active release remains `7.2-knowledge.1`, patch unconfirmed; locally observed executable/code version 1.7.28.16 and Startup data version 1.7.28.17 are not publication approval. See `reports/phase7.3.4/` for the new actual reference calculation and unchanged cohort coverage.
 
@@ -35,7 +37,7 @@ Phase 7.3.7 now resolves 27/27 original native weapon identities and template tr
 
 Phase 7.3.8 adds native legendary evidence for all 44 types/150 occurrences, with 40 types/142 occurrences carrying isolated numeric evidence, 38 occurrence-level field projections and both Polished fourth-star curves. 150 raw target/slot matches, 143 stricter static matches, zero verified legal compatibility. Existing 41 pending claims unchanged: 21 exact values reproduced plus seven parameter corroborations, 13 unresolved, zero approved. See [PHASE7.3.8.md](PHASE7.3.8.md) and `reports/phase7.3.8/`.
 
-Continue first reviewed legal theoretical reference and full role models, then exact owned evaluation within supported scopes in 7.3.9. Resolve intrinsic restrictions, typed damage, conditional stacking and installed mods or proven invariance. No default substitutions or publication bypass. Gameplay optional; no broad acquisition or additional preparatory phase. No Phase 7.4.
+Phase 7.3.9 adds an exact reviewed-owned configuration bridge and fixed-cohort `weapon:grade` command, 24 descriptive native metric bands, 3 display-only capacity bands and direct native comparisons on 59/61 rows. Full grades remain zero; no candidate claims promoted. Combined native run 3.23s on Linux. See [PHASE7.3.9.md](PHASE7.3.9.md) and `reports/phase7.3.9/`. Complete actual reviewed full role model/benchmark and exact owned configurations or proved invariance before acceptance. No default substitutions or publication bypass, mandatory gameplay or new preparatory phase. Do not start Phase 7.4.
 
 ## Anti-stagnation rules
 
@@ -64,3 +66,7 @@ Every future development delivery appends a row to this table and updates the sc
 | 7.3.7 native bases | 27 exact identities/traces, 23 curve-bearing types, 6 primary ballistic arithmetic references, 21 existing native candidate values reproduced; zero grade delta | 0/61 | 310 Node + 31 Python; build pass | `reports/phase7.3.7/`; complete role models, exact legal/owned configuration and reviewed benchmarks/publication |
 
 | 7.3.8 native legendary mechanics | 44 effects/150 occurrences matched, 142 isolated numeric occurrences, 38 field projections, both fourth-star curves, seven additional candidate parameter checks; no grade delta | 0/61 | 323 Node + 36 Python; build pass | `reports/phase7.3.8/`; exact legal scope, stacking, criteria/benchmarks and owned mods remain |
+
+| 7.3.9 inventory grading integration | 24 descriptive reference metric bands; 3 display-only capacity bands; 59/61 actual owned rows linked to direct native field comparisons; exact reviewed configuration bridge; no full grade delta | 0/61 | 331 Node + 36 Python; build pass | `reports/phase7.3.9/`; 3.23s Linux combined run; exact configuration and approved full-role benchmarks still required |
+
+| 7.3 task completion | Actual 10mm two receiver × two magazine references for two rolls; best evaluated 249.13 / 372.62 DPS; 10 exact missing target links; no grade delta | 0/61 | 334 Node +38 Python Linux; 7.3.9 Windows 331+36 | `reports/phase7-tasks/`; targeted local extraction, timing/legality/benchmark review |

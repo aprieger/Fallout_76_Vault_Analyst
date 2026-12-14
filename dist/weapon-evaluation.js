@@ -15,6 +15,18 @@ export function weaponUnknowns(item, base, config) {
     const unknown = (context, extra = []) => ({ ...unknownGrade(context, WEAPON_METHOD, 'Weapon evidence gate not satisfied'), missingKnowledge: ordered([...missing, ...extra]) });
     return { ...base, basePotential: unknown('base', ['legal_reference_configuration']), configuration: unknown('configuration', config.unresolved), builds: Object.fromEntries(Object.keys(base.builds).map(id => [id, unknown(id, [...config.unresolved, 'reviewed_build_assumptions'])])), effectContributions: config.effects.map(e => ({ ...e, contextId: 'configuration', marginalScoreRange: null, fit: unknown('configuration', ['legal_neutral_counterfactual', 'effect_activation_and_stacking']), synergyIds: [] })) };
 }
+/** Exact imported configuration equality only. A default template is never a fallback.
+ * The caller must obtain config from a trusted configuration resolver, not display-card guesses. */
+export function exactOwnedReference(config, references) {
+    if (!config.equipmentId || !Number.isSafeInteger(config.level) || config.level <= 0 || config.fingerprint === null || !config.fingerprint || config.unresolved.length || config.fireMode === null || config.installedModIds === null || config.intrinsicMechanicIds === null || config.effects.some(e => e.effectId === null))
+        return null;
+    if (new Set(config.effects.map(e => e.slot)).size !== config.effects.length || new Set(config.effects.map(e => e.effectId)).size !== config.effects.length)
+        return null;
+    const slots = (effects) => [...effects].sort((a, b) => a.slot - b.slot);
+    const tuple = (r) => canonicalJson([r.equipmentId, r.level, r.variantId, r.installedModIds, r.intrinsicMechanicIds, slots(r.effects)]);
+    const candidates = references.filter(r => tuple(r) === tuple(config));
+    return candidates.length === 1 ? candidates[0] : null;
+}
 /** Exact canonical plan binding in a reviewed scenario. Free-text descriptions and
  * caller assertions alone never approve weights, criticality, timing or context. */
 export function reviewedReferencePlanBinding(plan) {
@@ -164,7 +176,15 @@ function createReferenceEvaluator(bundle, registry, asOf, plan, mode) {
         const upgrade = { replacementEffectIds: to?.effects.filter(e => e.slot === slot).map(e => e.effectId) ?? [], replacementModIds: [], legalEligibility: eligibility, current: currentGrade, projected, resources: null, tradeRestrictionChange: null, reasons: ['Reference legality is not proof of player crafting access or binding consequences', mode === 'synthetic' ? 'Synthetic only' : 'Reviewed theoretical reference only; not owned configuration or disposal'] };
         return { legalEligibility: eligibility, current: currentGrade, projected, marginalScoreRange, upgrade };
     }
-    return { evaluate, compare };
+    function evaluateOwned(config, targetVersion) {
+        if (targetVersion === null || targetVersion !== patch)
+            return unknown('Owned evaluation patch mismatch');
+        const ref = exactOwnedReference(config, b.benchmarks.references);
+        if (!ref)
+            return unknown('Exact owned configuration is unresolved or not uniquely reviewed');
+        return evaluate(ref.id);
+    }
+    return { evaluate, compare, evaluateOwned };
 }
 /** Actual coverage is calculated from emitted weapon results, never from claim frequency. */
 export function weaponCoverage(items, results) {

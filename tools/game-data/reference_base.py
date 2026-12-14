@@ -253,7 +253,11 @@ def decode_base_reference(ix, tables, row):
 
 
 def evaluate(cache):
-    snaps, ix, tables, archive_hash = load_pinned_reference_cache(cache)
+    return evaluate_loaded(load_pinned_reference_cache(cache))
+
+
+def evaluate_loaded(loaded):
+    snaps, ix, tables, archive_hash = loaded
     cohort = json.loads((ROOT / 'data/weapon-base-cohort.json').read_text(encoding='utf8'))
     rows = cohort['records']
     need(len(rows) == 27 and len({r['equipmentId'] for r in rows}) == 27 and

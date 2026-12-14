@@ -2,7 +2,15 @@
 
 Read **ROADMAP.md** first.
 
-## Latest checkpoint — Phase 7.3.8 functional partial increment
+## Latest checkpoint — Phase 7.3 task-based completion
+
+Read [PHASE7.3-TASKS.md](PHASE7.3-TASKS.md). User chose sustained DPS only MVP and asked about replaceable ordinary mods; recommended optimized potential, separate factory and installed grades. 7.3.9 baseline Windows 331+36 passed. New `weapon:potential` calculates 8 bounded native 10mm cases (not global optimum or legal proof), best tested 249.13 standard / 372.62 isolated Quad DPS. Exact targeted extraction script requests 10 known links; run locally and keep different master hashes separate. New local 334+38 pass; original 61 report byte-identical. No real grade published, safety unchanged; next scoped timing, legality and benchmark review. No phase increment.
+
+## Prior checkpoint — Phase 7.3.9 inventory grading integration (partial)
+
+Read [PHASE7.3.9.md](PHASE7.3.9.md), ROADMAP and remaining plan. New `npm run weapon:grade -- CACHE ORIGINAL_EXPORT` verifies original export and reuses one native cache load with existing reference evaluators, importer, scoring and evaluation. 24 descriptive reference metric bands (6 x 4), 3 owned display-only capacity bands (2 S, 1 D), 59/61 rows with direct native comparisons (58 capacity, 59 AP, 3 nominal damage); 38 isolated effect occurrence projections, 8 display-field comparisons. No full grades: definitive 0/61, provisional 0/61, independently reviewed full references 0. Opt-in `EvaluationKnowledge.reviewedWeapons` bridges exact trusted configuration to existing reviewed scorer; pending bundle abstains, ordinary production scoring remains disabled. 41 candidate claims pending unchanged, 0 approved/new. No data acquisition or gameplay requirement. 331 Node +36 Python tests pass on Linux, original reports and active/candidate validation byte-identical; combined command 3.23s Linux, Windows locked acceptance outstanding. No state, override, policy, or remote changes. Next material work: exact installed mods/intrinsics or proved invariance and fully reviewed scoped role benchmark/model; do not count narrow descriptive metrics toward acceptance. No Phase 7.4.
+
+## Prior checkpoint — Phase 7.3.8 functional partial increment
 
 Read [PHASE7.3.8.md](PHASE7.3.8.md), ROADMAP and remaining plan. New `npm run weapon:effects -- CACHE [ORIGINAL_EXPORT]` evaluates actual native OMOD/ENCH/MGEF/PERK/CURV evidence: 44/44 identities, 150/150 occurrences, 40 types/142 occurrences with isolated numeric evidence, 38 field projections, both Polished curves. Raw target/slot 150, stricter static 143, verified legal compatibility 0. Four trace-only effects; missing global Executioner's threshold and unresolved stacking/owned mods remain. Prior base/pistol and fixed-time legacy outputs unchanged. 21 existing native claims reproduced, seven additional parameter corroborations; 41 pending, zero approved/new pending. Active release unchanged. 323 Node +36 Python pass on Linux; Windows locked TS5.9.3 still outstanding. No state/override/policy changes or Phase 7.4. Retain existing private cache and export outside source ZIP. Next first reviewed legal reference, exact configuration and supported contextual grading, not a new acquisition phase.
 

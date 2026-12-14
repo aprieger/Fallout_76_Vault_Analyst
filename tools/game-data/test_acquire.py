@@ -64,6 +64,21 @@ class Acquisition(unittest.TestCase):
         subprocess.run([sys.executable,str(script),'extract','--esm',str(self.path),'--version','1.2.3.4','--types','WEAP','--output',str(out)],check=True,capture_output=True)
         subprocess.run([sys.executable,str(script),'summary',str(out),'--output',str(summary)],check=True,capture_output=True)
         result=json.loads(summary.read_text()); self.assertEqual(result['selectedRecordCounts'],{'WEAP':1}); self.assertNotIn('records',result); self.assertFalse(result['productionEligible'])
+    def test_targeted_exact_types_and_missing(self):
+        self.make(rec(b'GLOB',1,field(b'FLTV',struct.pack('<f',.4)))+rec(b'SPEL',2,b'')+rec(b'GLOB',3,b''))
+        out=self.path.with_suffix('.json')
+        cmd=[sys.executable,str(Path(a.__file__)),'extract-targeted','--esm',str(self.path),'--version','1.2.3.4','--records','GLOB:00000001','SPEL:00000003','--output',str(out)]
+        subprocess.run(cmd,check=True,capture_output=True)
+        result=a.load(out)
+        self.assertEqual([r['formId'] for r in result['records']],['00000001'])
+        self.assertEqual(result['source']['missing'],['SPEL:00000003'])
+        self.assertFalse(result['productionEligible'])
+    def test_targeted_expected_hash_and_duplicate_reject(self):
+        self.make(rec(b'GLOB',1,b'')); out=self.path.with_suffix('.json')
+        cmd=[sys.executable,str(Path(a.__file__)),'extract-targeted','--esm',str(self.path),'--version','1.2.3.4','--output',str(out),'--records','GLOB:00000001']
+        for extra in [['--expected-sha256','0'*64],['GLOB:00000001'],['NOPE:00000001']]:
+            self.assertNotEqual(subprocess.run(cmd+extra,capture_output=True).returncode,0)
+            self.assertFalse(out.exists())
     def test_different_selection_not_diffable(self):
         self.assertRaises(ValueError,a.compare,{'source':{'types':['WEAP']}},{'source':{'types':['OMOD']}})
 

@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "cohort": {
+    "weaponRecords": 61,
+    "distinctTypes": 27,
+    "installedModsResolved": 0,
+    "effectOccurrences": 150,
+    "distinctEffects": 44,
+    "fourthStarOccurrences": 2
+  },
+  "snapshotVersion": "1.7.28.16",
+  "sourceSha256": "d60b875c08cf37f4afcc6bb698581b2b1d475806e0e0de227a4bbe796af039ed",
+  "productionEligible": false,
+  "counts": {
+    "capacityComparisons": 58,
+    "apComparisons": 59,
+    "nominalDamageComparisons": 3,
+    "rowsWithComparison": 59,
+    "rowsWithReferenceBands": 3,
+    "isolatedFieldProjections": 38,
+    "effectDisplayComparisons": 8,
+    "referenceMetricBands": 24,
+    "ownedDisplayCapacityBands": 3,
+    "reviewedReferenceGrades": 0
+  },
+  "displayCapacityBandCounts": {
+    "S": 2,
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "D": 1
+  },
+  "coverage": {
+    "records": 61,
+    "matchedEquipment": 61,
+    "distinctEquipment": 27,
+    "effectOccurrences": 150,
+    "matchedEffects": 150,
+    "distinctEffects": 44,
+    "fourthStarOccurrences": 2,
+    "fourthStarAssessments": 2,
+    "fourthStarSupportedContributions": 0,
+    "definitiveConfigurationGrades": 0,
+    "provisionalRanges": 0,
+    "baseGrades": 0,
+    "coverage": 0,
+    "target": 55,
+    "targetMet": false,
+    "blockers": {
+      "approved_criterion_graph": 61,
+      "approved_role_benchmark": 61,
+      "installed_mods": 61,
+      "intrinsic_mechanics": 61,
+      "reviewed_current_weapon_model": 61,
+      "stat_adjustment_state": 61,
+      "variant": 59,
+      "fire_mode": 2
+    }
+  },
+  "peer": {
+    "methodologyId": "native-pistol-peer-position-7.3.9",
+    "status": "reference-only",
+    "productionEligible": false,
+    "reviewed": false,
+    "grade": null,
+    "score": null,
+    "scope": "Six explicitly selected ordinary ballistic pistol default templates at highest native eligible level; not exhaustive role or owned configuration coverage",
+    "snapshotVersion": "1.7.28.16",
+    "sourceSha256": "d60b875c08cf37f4afcc6bb698581b2b1d475806e0e0de227a4bbe796af039ed",
+    "bands": [
+      {
+        "metric": "nominalDamagePerAttack",
+        "lower": {
+          "equipmentId": "weapon:pipe-pistol",
+          "level": 50,
+          "value": 66
+        },
+        "upper": {
+          "equipmentId": "weapon:single-action-revolver",
+          "level": 50,
+          "value": 218
+        },
+        "referenceCount": 6,
+        "results": [
+          {
+            "equipmentId": "weapon:10mm-pistol",
+            "level": 45,
+            "value": 77,
+            "normalizedPosition": 7.236842105263158,
+            "metricBand": "D"
+          },
+          {
+            "equipmentId": "weapon:pipe-pistol",
+            "level": 50,
+            "value": 66,
+            "normalizedPosition": 0,
+            "metricBand": "D"
+          },
+          {
+            "equipmentId": "weapon:44-pistol",
+            "level": 45,
+            "value": 161,
+            "normalizedPosition": 62.5,
+            "metricBand": "B"
+          },
+          {
+            "equipmentId": "weapon:western-revolver",
+            "level": 50,
+            "value": 194,
+            "normalizedPosition": 84.21052631578947,
+            "metricBand": "A"
+          },
+          {
+            "equipmentId": "weapon:pipe-revolver",
+            "level": 50,
+            "value": 171,
+            "normalizedPosition": 69.07894736842105,
+            "metricBand": "B"
+          },
+          {
+            "equipmentId": "weapon:single-action-revolver",
+            "level": 50,
+            "value": 218,
+            "normalizedPosition": 100,
+            "metricBand": "S"
+          }
+        ]
+      },
+      {
+        "metric": "capacity",
+        "lower": {
+          "equipmentId": "weapon:44-pistol",
+          "level": 45,
+          "value": 6
+        },
+        "upper": {
+          "equipmentId": "weapon:pipe-pistol",
+          "level": 50,
+          "value": 12
+        },
+        "referenceCount": 6,
+        "results": [
+          {
+            "equipmentId": "weapon:10mm-pistol",
+            "level": 45,
+            "value": 12,
+            "normalizedPosition": 100,
+            "metricBand": "S"
+          },
+          {
+            "equipmentId": "weapon:pipe-pistol",
+            "level": 50,
+            "value": 12,
+            "normalizedPosition": 100,
+            "metricBand": "S"
+          },
+          {
+            "equipmentId": "weapon:44-pistol",
+            "level": 45,
+            "value": 6,
+            "normalizedPosition": 0,
+            "metricBand": "D"
+          },
+          {
+            "equipmentId": "weapon:western-revolver",
+            "level": 50,
+            "value": 6,
+            "normalizedPosition": 0,
+            "metricBand": "D"
+          },
+          {
+            "equipmentId": "weapon:pipe-revolver",
+            "level": 50,
+            "value": 6,
+            "normalizedPosition": 0,
+            "metricBand": "D"
+          },
+          {
+            "equipmentId": "weapon:single-action-revolver",
+            "level": 50,
+            "value": 6,
+            "normalizedPosition": 0,
+            "metricBand": "D"
+          }
+        ]
+      },
+      {
+        "metric": "nominalDamagePerMagazine",
+        "lower": {
+          "equipmentId": "weapon:pipe-pistol",
+          "level": 50,
+          "value": 792
+        },
+        "upper": {
+          "equipmentId": "weapon:single-action-revolver",
+          "level": 50,
+          "value": 1308
+        },
+        "referenceCount": 6,
+        "results": [
+          {
+            "equipmentId": "weapon:10mm-pistol",
+            "level": 45,
+            "value": 924,
+            "normalizedPosition": 25.581395348837212,
+            "metricBand": "D"
+          },
+          {
+            "equipmentId": "weapon:pipe-pistol",
+            "level": 50,
+            "value": 792,
+            "normalizedPosition": 0,
+            "metricBand": "D"
+          },
+          {
+            "equipmentId": "weapon:44-pistol",
+            "level": 45,
+            "value": 966,
+            "normalizedPosition": 33.72093023255814,
+            "metricBand": "D"
+          },
+          {
+            "equipmentId": "weapon:western-revolver",
+            "level": 50,
+            "value": 1164,
+            "normalizedPosition": 72.09302325581395,
+            "metricBand": "B"
+          },
+          {
+            "equipmentId": "weapon:pipe-revolver",
+            "level": 50,
+            "value": 1026,
+            "normalizedPosition": 45.348837209302324,
+            "metricBand": "C"
+          },
+          {
+            "equipmentId": "weapon:single-action-revolver",
+            "level": 50,
+            "value": 1308,
+            "normalizedPosition": 100,
+            "metricBand": "S"
+          }
+        ]
+      },
+      {
+        "metric": "nominalDamagePerAP",
+        "lower": {
+          "equipmentId": "weapon:10mm-pistol",
+          "level": 45,
+          "value": 5.133333333333334
+        },
+        "upper": {
+          "equipmentId": "weapon:pipe-revolver",
+          "level": 50,
+          "value": 11.875000019661254
+        },
+        "referenceCount": 6,
+        "results": [
+          {
+            "equipmentId": "weapon:10mm-pistol",
+            "level": 45,
+            "value": 5.133333333333334,
+            "normalizedPosition": 0,
+            "metricBand": "D"
+          },
+          {
+            "equipmentId": "weapon:pipe-pistol",
+            "level": 50,
+            "value": 5.641025650365401,
+            "normalizedPosition": 7.530664754780377,
+            "metricBand": "D"
+          },
+          {
+            "equipmentId": "weapon:44-pistol",
+            "level": 45,
+            "value": 8.944444459253623,
+            "normalizedPosition": 56.5306963877228,
+            "metricBand": "C"
+          },
+          {
+            "equipmentId": "weapon:western-revolver",
+            "level": 50,
+            "value": 8.818181818181818,
+            "normalizedPosition": 54.65782656270067,
+            "metricBand": "C"
+          },
+          {
+            "equipmentId": "weapon:pipe-revolver",
+            "level": 50,
+            "value": 11.875000019661254,
+            "normalizedPosition": 100,
+            "metricBand": "S"
+          },
+          {
+            "equipmentId": "weapon:single-action-revolver",
+            "level": 50,
+            "value": 7.569444425645526,
+            "normalizedPosition": 36.13514588688607,
+            "metricBand": "D"
+          }
+        ]
+      }
+    ],
+    "explanation": [
+      "Metric bands use the existing S/A/B/C/D thresholds on a linear position between the six native standard pistol minimum and maximum values.",
+      "The endpoints are real snapshot values, not approved combat benchmarks. A D means low position on this particular metric only.",
+      "No aggregate weapon grade, configuration grade, runtime DPS, confidence estimate or disposition is implied. Quad projections are excluded from peer anchors and bands."
+    ]
+  },
+  "notes": [
+    "Comparisons are displayed observations against exact-level native templates or isolated single-effect projections. No modifiers are applied to display stats.",
+    "Native field values and displayed values may differ in adjustment, rounding or patch; neither matches nor differences establish legal installed configurations.",
+    "Display capacity bands apply only to exact-level selected pistol peers; they are descriptive positions of the exported count, not legal or combat grades.",
+    "The reference metric bands are not owned grades. Full configuration, build, scenario and marginal effect grades remain governed by reviewed mechanical evidence. No action eligibility is changed."
+  ],
+  "asOf": "2026-12-12T18:00:00Z"
+}

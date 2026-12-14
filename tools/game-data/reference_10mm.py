@@ -105,7 +105,11 @@ def load_pinned_reference_cache(cache):
     return snaps,ix,tables,archive_hash
 
 def evaluate(cache):
-    snaps,ix,tables,archive_hash=load_pinned_reference_cache(cache)
+    return evaluate_loaded(cache, load_pinned_reference_cache(cache))
+
+
+def evaluate_loaded(cache, loaded):
+    snaps,ix,tables,archive_hash= loaded
     w=ix['weap']['00004822']; q=ix['omod']['004F6AB1']
     need(w['editorId']=='10mm' and q['editorId']=='mod_Legendary_Weapon1_Guns_AmmoCapacity4x','Identity mismatch')
     b=field(w,'DNAM',170); rg=field(w,'RGW3',53)
