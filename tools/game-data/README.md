@@ -47,3 +47,7 @@ Header names above are an example, not a verified fo76dm schema. No third-party 
 ## Exact targeted acquisition
 
 Use `extract-targeted --esm PATH --version FOUR_PART_VERSION --records TYPE:FORMID ... --output NEW.json`; optional `--expected-sha256` rejects a different master. Only exact typed matches retained, missing listed in source metadata. Use `extract-targets.ps1` for the ten known Phase 7.3 dependencies; see [task contract](../../PHASE7.3-TASKS.md). Keep a different master hash separate. No whole cache needed.
+
+### Third targeted batch: explosion payload curves
+
+Use `reference_targets.py CACHE FIRST_JSON --followup SECOND_JSON --explosions THIRD_JSON` to validate the three exact returned snapshots and resolve explosion payload curve inputs against the pinned archive. The output is research-only: no implicit combination of static/curve damage, no grade or DPS, and no assumption that a named template uses its base ammunition projectile. Bunker Buster has an explicit alternate projectile reference. The next extraction is limited to `AVIF:00097341 AVIF:00919EE2 PROJ:0006FEB0` using the existing `extract-targeted` CLI. Preserve raw snapshots privately; never commit them.
