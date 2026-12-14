@@ -1,0 +1,2 @@
+Original cohort report byte-identical to 7.3.9. Linux original grading wall time: 2.95 seconds
+Sustained report byte-identical on rerun; Linux wall time: 2.63 seconds

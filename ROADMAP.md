@@ -1,18 +1,24 @@
 # Vault Analyst — outcome-driven development roadmap
 
+## Latest checkpoint — sustained DPS and complete locked-roll scenarios (December 14, 2026)
+
+See [PHASE7.3-SUSTAINED-CHECKPOINT.md](PHASE7.3-SUSTAINED-CHECKPOINT.md) for updated master checklist, full methodology, source corroboration, numbers, blockers and Windows reproduction. User-approved primary metric is optimized legal ordinary-mod potential with existing legendary roll locked, sustained DPS at 100%; installed configuration is optional and separate. `npm run weapon:sustained -- CACHE ORIGINAL_EXPORT` scans 19 receiver and 8 magazine roots, calculates 24 isolated-reference and 36 complete-roll scenario candidates for the 10mm, with proposed local ceiling grades only. Native NPE loadout corroborates Fast Trigger and Reload co-occurrence. Two original rows have scoped locked-roll calculations (Executioner's/Vital and Quad/Last Shot); neither is a definitive or provisional full grade. Current acceptance: **0/61 definitive optimized, 0/61 provisional full, 0 reviewed reference; target >=55/61 unchanged.** 27/27 curve inputs, all 20 targeted records acquired, no outstanding identified FormIDs. Build with bundled locked TS 5.9.3 passed; Node 338/338, Python 52/52. Original grade report byte-identical; Windows clean install/<=5s acceptance still outstanding. No change to active knowledge release, approval, safety or state. No Phase 7.4.
+
+Historical checkpoint descriptions below remain for provenance; the latest checklist above supersedes them where they conflict.
+
 **Checkpoint: 2026-12-14 | Phase 7.3 task-based completion | app version 0.6.0 | no production weapon grades yet.**
 
 Current task contract: [PHASE7.3-TASKS.md](PHASE7.3-TASKS.md). Sustained DPS only MVP; recommended best legal ordinary mods while keeping locked legendary rolls. Factory base and exact installed grades remain distinct. New actual 10mm bounded comparison and typed-target extractor; Windows 7.3.9 baseline passed. Historical exact-configuration gate remains unchanged.
 
-This is the current execution plan, not a replacement for the approved `PHASE7.0.1.md`, `PHASE7.1.md`, `PHASE7.2.md` and `PHASE7.3.md` contracts. Historical reports are retained; `HANDOFF.md` and `reports/handoff/` supersede their stale status statements. Do not start Phase 7.4 until the weapon gate passes or the user explicitly accepts a documented partial release.
+This is the current execution plan, not a replacement for the approved `PHASE7.0.1.md`, `PHASE7.1.md`, `PHASE7.2.md` and `PHASE7.3.md` contracts. Historical reports are retained; `HANDOFF.md` and `reports/handoff/` supersede their stale status statements. Do not start Phase 7.4 until Phase 7.3 acceptance requirements pass.
 
 ## Goal and scoreboard
 
-Deliver evidence-supported contextual weapon evaluation, including understandable base/configuration/build grades, effect contributions, legal upgrades and explicit unknowns. The primary outcome is **verified definitive configuration grades on the original 61 inventory weapon records**, not code volume, number of claims, matching, synthetic tests or raw records. Keep the original sample fixed; report a new sample separately. No count inflation from reference-only grades, synthetic fixtures, partial metrics or provisional ranges.
+Deliver evidence-supported contextual weapon evaluation, including understandable base/configuration/build grades, effect contributions, legal upgrades and explicit unknowns. The primary outcome is **verified definitive optimized-potential grades on the original 61 inventory weapon records**, not code volume, number of claims, matching, synthetic tests or raw records. Keep the original sample fixed; report a new sample separately. No count inflation from reference-only grades, synthetic fixtures, partial metrics or provisional ranges.
 
 | Metric | Verified checkpoint | Target / rule |
 |---|---:|---|
-| Original sample weapon grades | 0/61 | >=55/61 (90.16%) |
+| Original sample definitive optimized-potential grades | 0/61 | >=55/61 (90.16%) |
 | Provisional configuration ranges | 0/61 | report separately; never count as definitive |
 | Reference-only calculations / reviewed reference grades | 27 cohort base references (23 exact curve-bearing; 6 primary ballistic arithmetic; 1 cycle); 24 descriptive metric bands across six pistol references; 3 owned display-only capacity bands / 0 | report separately; never count as definitive |
 | Approved real mechanical models / benchmarks / usable claims | 0 / 0 / 0 | enough to support complete evaluated contexts |

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node generate-data.mjs && tsc && node validate-data.mjs",
-    "test": "node --test test.mjs knowledge.test.mjs evaluation.test.mjs optimization.test.mjs community.test.mjs cli-regression.test.mjs web/service.test.mjs phase7-foundation.test.mjs phase7-knowledge.test.mjs phase7-weapons.test.mjs phase7-research.test.mjs phase7-observations.test.mjs phase7-reference.test.mjs phase7-base-reference.test.mjs phase7-effect-reference.test.mjs phase7-inventory-grading.test.mjs phase7-potential.test.mjs",
+    "test": "node --test test.mjs knowledge.test.mjs evaluation.test.mjs optimization.test.mjs community.test.mjs cli-regression.test.mjs web/service.test.mjs phase7-foundation.test.mjs phase7-knowledge.test.mjs phase7-weapons.test.mjs phase7-research.test.mjs phase7-observations.test.mjs phase7-reference.test.mjs phase7-base-reference.test.mjs phase7-effect-reference.test.mjs phase7-inventory-grading.test.mjs phase7-potential.test.mjs phase7-sustained.test.mjs",
     "import": "node cli.mjs",
     "coverage": "node coverage.mjs",
     "evaluate": "node evaluate.mjs",
@@ -25,7 +25,8 @@
     "weapon:base": "node weapon-base-reference.mjs",
     "weapon:effects": "node weapon-effect-reference.mjs",
     "weapon:grade": "node weapon-inventory-grading.mjs",
-    "weapon:potential": "node weapon-potential.mjs"
+    "weapon:potential": "node weapon-potential.mjs",
+    "weapon:sustained": "node weapon-sustained.mjs"
   },
   "devDependencies": {
     "typescript": "^5.8.3"
