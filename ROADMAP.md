@@ -1,6 +1,6 @@
 # Vault Analyst — outcome-driven development roadmap
 
-**Checkpoint: 2026-12-12 | Phase 7.3.6 ESM-first partial implementation delivered | app version 0.6.0 | no production weapon grades yet.**
+**Checkpoint: 2026-12-12 | Phase 7.3.7 generalized native base evaluation partial implementation delivered | app version 0.6.0 | no production weapon grades yet.**
 
 This is the current execution plan, not a replacement for the approved `PHASE7.0.1.md`, `PHASE7.1.md`, `PHASE7.2.md` and `PHASE7.3.md` contracts. Historical reports are retained; `HANDOFF.md` and `reports/handoff/` supersede their stale status statements. Do not start Phase 7.4 until the weapon gate passes or the user explicitly accepts a documented partial release.
 
@@ -12,7 +12,7 @@ Deliver evidence-supported contextual weapon evaluation, including understandabl
 |---|---:|---|
 | Original sample weapon grades | 0/61 | >=55/61 (90.16%) |
 | Provisional configuration ranges | 0/61 | report separately; never count as definitive |
-| Reference-only calculations / reviewed reference grades | 6 capacity comparisons (12 configs; one DPS comparison) / 0 | report separately; never count as definitive |
+| Reference-only calculations / reviewed reference grades | 27 cohort base references (23 exact curve-bearing; 6 primary ballistic arithmetic; 1 cycle); prior six pistol comparisons / 0 | report separately; never count as definitive |
 | Approved real mechanical models / benchmarks / usable claims | 0 / 0 / 0 | enough to support complete evaluated contexts |
 | Weapon/effect identification | 61/61; 150/150 | preserve 100% |
 | Distinct observed weapons / effects | 27 / 44 | prioritize sample dependencies, not whole catalog |
@@ -21,7 +21,7 @@ Deliver evidence-supported contextual weapon evaluation, including understandabl
 | Base / build grades | 0 / 0 (122 build assessments) | separate from configuration coverage |
 | Calibration | not established | >=85% exact and >=95% within-one-grade on independently reviewed determinate holdout; report denominator, abstentions |
 | Safety | 61 REVIEW; all SELL/SCRIP/SCRAP blocked | no unsupported scores or disposal, retain controls/history |
-| Regression | 301 Node + 26 Python passing | 7.3.5 Windows locked build and 296 tests passed; updated Windows acceptance and <=5s representative evaluation outstanding |
+| Regression | 310 Node + 31 Python passing | 7.3.6 Windows locked build, 301 Node + 26 Python and all six native references passed; updated Windows acceptance and <=5s representative evaluation outstanding |
 
 Evidence baseline: `reports/handoff/acquisition.json`, `weapon-coverage.json` and logs in the same directory. Full sample legacy aggregate evaluation is byte-identical to `reports/phase7.3/legacy-evaluation.json` at its original fixed timestamp. Active release remains `7.2-knowledge.1`, patch unconfirmed; locally observed executable/code version 1.7.28.16 and Startup data version 1.7.28.17 are not publication approval. See `reports/phase7.3.4/` for the new actual reference calculation and unchanged cohort coverage.
 
@@ -29,9 +29,11 @@ Evidence baseline: `reports/handoff/acquisition.json`, `weapon-coverage.json` an
 
 See **[PHASE7.3-REMAINING.md](PHASE7.3-REMAINING.md)** for the dedicated remaining plan (7.3.6–7.3.10). Earlier 7.3.1–7.3.5 deliveries remain historical and partial; no grade was published. The user approved ESM-first theoretical grading: gameplay measurements are optional corroboration, not a mandatory gate. This does not waive schema, legal configuration, supported formula, benchmark, source review or publication requirements.
 
-## Next implementation: first reviewed theoretical reference
+## Current implementation and next mechanical work
 
-7.3.6 resolves six selected native default ballistic pistols, six conditional Quad projections and four candidate min/max endpoint pairs using the actual ESM and curves. The existing 10mm cycle remains a theoretical model; the other five have no supported DPS timing model. The isolated reviewed-reference scoring path requires approved legal native configurations, exact reviewed criterion plans and benchmarks; active production grading is unchanged. Candidate release has 41 pending claims, zero approved. Original 0/61 unchanged. The fresh standard pistol and both original rolls show 77 damage; original 2.5% adjustment cause remains unknown. No more gameplay or extraction is required for the current task. Next: complete the first exact reviewed role criterion plan, legality and benchmark review using the existing candidate evidence and resolve patch/source approval. See PHASE7.3.6.md. Do not expand infrastructure or start Phase 7.4.
+Phase 7.3.7 now resolves 27/27 original native weapon identities and template traces (61/61 rows), including exact named templates. 23/27 exact-level curve inputs (53 rows), 22/27 unchanged direct curve inputs (52 rows), 24/27 native capacity fields (58 rows), 25/27 direct AP fields (59 rows), six ordinary ballistic primary arithmetic references (11 rows). Prior six pistol comparisons and 10mm timing remain unchanged. No definitive or provisional owned grade; no reviewed reference grade. All 21 native pending numeric values reproduced, no new candidates; inactive candidate remains 41 pending, zero approved. Active release unchanged. See [PHASE7.3.7.md](PHASE7.3.7.md) and `reports/phase7.3.7/`.
+
+Continue 7.3.7 supported role models and 7.3.6 first reviewed grade in parallel where practical. Current narrow gaps are linked launcher payloads, special timing/projectile semantics, named intrinsic/legendary operations, exact installed mods or proven invariance, and complete reviewed theoretical criteria/benchmarks plus publication/source review. Gameplay optional; do not request additional bulk extraction or add another infrastructure phase. Progress legendary mechanics once actual role dependencies support it. No Phase 7.4.
 
 ## Anti-stagnation rules
 
@@ -56,3 +58,5 @@ Every future development delivery appends a row to this table and updates the sc
 | 7.3.5 validation | 52 pistol roots / 89 linked OMODs traced; observed-input candidate 190.60→277.06; same +45.36%; no grade delta | 0/61 | 296 Node + 25 Python; baseline Windows 295 Node | `reports/phase7.3.5/`; fresh standard card/context, matched timing, independent decode and anchors |
 
 | 7.3.6 ESM-first | Six default/Quad capacity comparisons, four candidate endpoint pairs, gated real-reference scoring route; no grade delta | 0/61 | 301 Node + 26 Python; build pass | `reports/phase7.3.6/`; review exact role criteria, legality, benchmarks and publication evidence |
+
+| 7.3.7 native bases | 27 exact identities/traces, 23 curve-bearing types, 6 primary ballistic arithmetic references, 21 existing native candidate values reproduced; zero grade delta | 0/61 | 310 Node + 31 Python; build pass | `reports/phase7.3.7/`; complete role models, exact legal/owned configuration and reviewed benchmarks/publication |

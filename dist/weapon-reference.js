@@ -36,7 +36,7 @@ export function compareTenMm(e) {
             'Attack delay is treated as interattack interval; raw reload animation is treated as reload duration; no startup, target resistance, misses, criticals, AP cap or reload buffs.',
             'Linked ammo-health perk is not applied to capacity a second time. No runtime equivalence is asserted.',
             'Shared magazine-cycle convention uses N/r, not (N-1)/r. This is a candidate physical model, not measured DPS.'],
-        assessment: unknownGrade('reference:10mm-standard-quad', 'reference:static-7.3.4', 'No reviewed runtime formula, complete benchmark or publication approval'),
+        assessment: unknownGrade('reference:10mm-standard-quad', 'reference:static-7.3.4', 'No reviewed theoretical criterion plan, complete benchmark or publication approval'),
         blockers: e.blockers };
 }
 /** Compare only displayed observations; neither record is asserted to have standard mods. */

@@ -89,7 +89,7 @@ def startup_metadata(cache):
                          'actualOverridePresence':None,'effectiveLoadOrder':None}
     return result
 
-def evaluate(cache):
+def load_pinned_reference_cache(cache):
     snaps={k:load(cache/f'{k}-{VERSION}.json') for k in ('weap','omod','kywd','curv','ench','mgef','perk')}
     baseline=json.loads((Path(__file__).resolve().parents[2]/'reports/handoff/acquisition.json').read_text(encoding='utf8'))
     for k,s in snaps.items():
@@ -98,6 +98,14 @@ def evaluate(cache):
              and s['source']['kind']=='native-esm-raw-v1' and s['source']['types']==[k.upper()]
              and len(s['records'])==s['recordCounts'][k.upper()], 'Wrong native snapshot')
     ix={k:{r['formId']:r for r in s['records']} for k,s in snaps.items()}
+    archive=cache/f'curves-{VERSION}.zip'
+    archive_hash=file_hash(archive)
+    need(archive_hash==baseline['curves']['archiveSha256'],'Not the pinned curve archive')
+    tables,_=read_curves(archive)
+    return snaps,ix,tables,archive_hash
+
+def evaluate(cache):
+    snaps,ix,tables,archive_hash=load_pinned_reference_cache(cache)
     w=ix['weap']['00004822']; q=ix['omod']['004F6AB1']
     need(w['editorId']=='10mm' and q['editorId']=='mod_Legendary_Weapon1_Guns_AmmoCapacity4x','Identity mismatch')
     b=field(w,'DNAM',170); rg=field(w,'RGW3',53)
@@ -148,10 +156,7 @@ def evaluate(cache):
     need(any(f['tag']=='OBTS' and bytes.fromhex(f['hex']).endswith(bytes.fromhex('b16a4f00000001')) for f in debug['fields']),'Missing developer template corroboration')
     curve=ix['curv'][fid(field(w,'CVT0',4))]
     path=path_key(field(curve,'JASF').rstrip(b'\0').decode('ascii'))
-    archive=cache/f'curves-{VERSION}.zip'
-    archive_hash=file_hash(archive)
-    need(archive_hash==baseline['curves']['archiveSha256'],'Not the pinned curve archive')
-    tables,_=read_curves(archive);values,sha=tables[path]
+    values,sha=tables[path]
     damage=exact_point(values,45)
     need(damage is not None,'No exact level-45 point')
     # Do not infer a final runtime value from a static curve or timing field.
@@ -201,7 +206,7 @@ def evaluate(cache):
             'damageCurvePoint':damage,'attackDelaySeconds':struct.unpack_from('<f',b,36)[0],
             'reloadAnimationSeconds':struct.unpack_from('<f',rg,20)[0],
             'projectiles':rg[52],'grade':None,
-            'blockers':['archive override and load order unverified','snapshot omits record form version; exact layout needs independent decoder check','Quad linked ammo-health perk runtime interaction unresolved; no double application','controlled measurements and reviewed benchmarks absent']}
+            'blockers':['archive override and load order unverified','snapshot omits record form version; exact layout needs independent decoder check','Quad linked ammo-health perk runtime interaction unresolved; no double application','reviewed theoretical criteria and benchmarks absent; gameplay measurements optional']}
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)

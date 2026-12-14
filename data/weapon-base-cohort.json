@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "inventorySha256": "2efe7385623db4455825f970aa8deb6a1fecd25d6d8a87e7c8051e59cbc4fb24",
+  "records": [
+    {"equipmentId":"weapon:light-machine-gun","formId":"0007CAB1","editorId":"MG42","level":50,"count":2},
+    {"equipmentId":"weapon:double-barrel-shotgun","formId":"00092217","editorId":"DoubleBarrelShotgun","level":45,"count":5},
+    {"equipmentId":"weapon:ultracite-gatling-laser","formId":"002EF66E","editorId":"Ultracite_GatlingLaser","level":45,"count":4},
+    {"equipmentId":"weapon:gatling-laser","formId":"000E27BC","editorId":"GatlingLaser","level":45,"count":5},
+    {"equipmentId":"weapon:auto-grenade-launcher","formId":"00182634","editorId":"AutoGrenadeLauncher","level":50,"count":3},
+    {"equipmentId":"weapon:railway-rifle","formId":"000FE268","editorId":"RailwayRifle","level":50,"count":4},
+    {"equipmentId":"weapon:all-rise","formId":"000FF964","editorId":"SuperSledge","level":50,"count":1,"namedMod":"0047187E","namedEditorId":"mod_Custom_AllRise","templateKeyword":"if_tmp_AllRise","familyId":"weapon:super-sledge"},
+    {"equipmentId":"weapon:tesla-rifle","formId":"0010F0EC","editorId":"DLC01LightningGun","level":50,"count":6},
+    {"equipmentId":"weapon:drill","formId":"00081DD5","editorId":"Drill","level":50,"count":1},
+    {"equipmentId":"weapon:cryolator","formId":"00171B2B","editorId":"Cryolator","level":45,"count":1},
+    {"equipmentId":"weapon:plasma-gun","formId":"00100AE9","editorId":"PlasmaGun","level":45,"count":1},
+    {"equipmentId":"weapon:submachine-gun","formId":"0015B043","editorId":"SubmachineGun","level":45,"count":1},
+    {"equipmentId":"weapon:gatling-plasma","formId":"0001EC47","editorId":"GatlingPlasma","level":50,"count":4},
+    {"equipmentId":"weapon:bunker-buster","formId":"0003F6F8","editorId":"MissileLauncher","level":50,"count":1,"namedMod":"00471880","namedEditorId":"mod_Custom_BunkerBuster","templateKeyword":"if_tmp_BunkerBuster","familyId":"weapon:missile-launcher"},
+    {"equipmentId":"weapon:gauss-rifle","formId":"000D1EB0","editorId":"GaussRifle","level":45,"count":2},
+    {"equipmentId":"weapon:flamer","formId":"000E5881","editorId":"Flamer","level":50,"count":2},
+    {"equipmentId":"weapon:hunting-rifle","formId":"0004F46A","editorId":"HuntingRifle","level":50,"count":3},
+    {"equipmentId":"weapon:broadsider","formId":"000FD11B","editorId":"Broadsider","level":45,"count":3},
+    {"equipmentId":"weapon:minigun","formId":"0001F669","editorId":"Minigun","level":45,"count":2},
+    {"equipmentId":"weapon:lever-action-rifle","formId":"00110E32","editorId":"DLC03_LeverGun","level":45,"count":2},
+    {"equipmentId":"weapon:10mm-pistol","formId":"00004822","editorId":"10mm","level":45,"count":2},
+    {"equipmentId":"weapon:laser-gun","formId":"0009983B","editorId":"LaserGun","level":45,"count":1},
+    {"equipmentId":"weapon:10mm-submachine-gun","formId":"0010DB0F","editorId":"10mmSMG","level":50,"count":1},
+    {"equipmentId":"weapon:combat-shotgun","formId":"0014831C","editorId":"CombatShotgun","level":50,"count":1},
+    {"equipmentId":"weapon:missile-launcher","formId":"0003F6F8","editorId":"MissileLauncher","level":50,"count":1},
+    {"equipmentId":"weapon:ultracite-laser-gun","formId":"00186171","editorId":"UltraciteLaserGun","level":50,"count":1},
+    {"equipmentId":"weapon:44-pistol","formId":"000CE97D","editorId":"44","level":45,"count":1}
+  ]
+}

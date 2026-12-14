@@ -1,10 +1,10 @@
-# Vault Analyst v0.6.0 — Phase 7.3.4 development preview
+# Vault Analyst v0.6.0 — Phase 7.3.7 development preview
 
 A local TypeScript library and CLI for importing Fallout 76 Invent-O-Matic-Extractor 3.02 JSON exports, matching equipment and effects, and producing deterministic, explainable evaluations. **Read-only, advisory, no game process interaction.** Phase 4 adds a local, advisory cleanup workflow. No real inventory scrap candidates can be produced by the production evaluator.
 
 ## Current development checkpoint
 
-Start with [ROADMAP.md](ROADMAP.md) and [HANDOFF.md](HANDOFF.md). Live game extraction and curve linkage are validated against 1.7.28.16 observations; production weapon grades remain 0/61. The next deliverable is a real mechanical vertical slice, not additional general acquisition infrastructure. Current audit evidence is in `reports/handoff/`.
+Start with [ROADMAP.md](ROADMAP.md) and [HANDOFF.md](HANDOFF.md). Phase 7.3.7 generalizes native base reference calculations to all 27 original weapon types using the existing 1.7.28.16 snapshot and exact curve cache; 23 types have exact linked damage curve inputs. Production weapon grades remain 0/61. See [PHASE7.3.7.md](PHASE7.3.7.md) and `reports/phase7.3.7/`. Run `npm run weapon:base -- CACHE [ORIGINAL_EXPORT]` for the new reference-only report. The optional export must be the original fixed cohort. Continue role models and reviewed grading, not more acquisition infrastructure. Gameplay validation is optional for theoretical calculations. No private caches are distributed.
 
 ## Phase 7.1 foundation (historical development snapshot)
 

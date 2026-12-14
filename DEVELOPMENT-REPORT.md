@@ -128,3 +128,8 @@ See [PHASE7.3.5.md](PHASE7.3.5.md) for the actual validation increment, evidence
 ## Phase 7.3.6
 
 See [PHASE7.3.6.md](PHASE7.3.6.md) and [PHASE7.3-REMAINING.md](PHASE7.3-REMAINING.md). ESM-first implementation, 327 passing tests, 0/61 definitive grades; active release unchanged.
+
+
+## Phase 7.3.7
+
+See [PHASE7.3.7.md](PHASE7.3.7.md). Functional partial generalized native reference evaluation for all 27 original weapon types; 23 exact curve-bearing types (53 rows), six primary ballistic arithmetic references (11 rows), prior six pistol results unchanged. 21 native pending values reproduced; zero approved and zero new pending. 0/61 definitive and 0/61 provisional owned grades, zero reviewed reference grades. 310 Node + 31 Python passed locally, fixed-time legacy/coverage byte-identical. Source/patch/criteria/benchmark and owned configuration gates remain. No Phase 7.4.

@@ -1,0 +1,449 @@
+{
+  "schemaVersion": 1,
+  "reviewKind": "local-numerical-evidence-check-not-publication",
+  "candidateRevision": "7.3.6-candidates.1",
+  "sourceSha256": "d60b875c08cf37f4afcc6bb698581b2b1d475806e0e0de227a4bbe796af039ed",
+  "referenceResultSha256": "f7e39267e0e95804304c382f8b4b82152c386c46563e4cd93bb2eb19026e51b1",
+  "counts": {
+    "not-resolved-in-base-weapon-scope": 20,
+    "snapshot-value-reproduced": 21
+  },
+  "pendingBefore": 41,
+  "pendingAfter": 41,
+  "approvedAfter": 0,
+  "newPendingClaims": 0,
+  "outcomes": [
+    {
+      "claimId": "claim:world-pets:bloodied:full_bonus_health_pct:20261201",
+      "property": "full_bonus_health_pct",
+      "claimedValue": 20,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:world-pets:rapid:charge_time_reduction_applies:20261201",
+      "property": "charge_time_reduction_applies",
+      "claimedValue": true,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:world-pets:icemens:frozen_target_damage_bonus_pct:20261201",
+      "property": "frozen_target_damage_bonus_pct",
+      "claimedValue": 50,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:world-pets:cryologists:cryo_damage_bonus_pct:20261201",
+      "property": "cryo_damage_bonus_pct",
+      "claimedValue": 30,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:world-pets:pyro-technicians:fire_damage_bonus_pct:20261201",
+      "property": "fire_damage_bonus_pct",
+      "claimedValue": 30,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:world-pets:poisoners:poison_damage_bonus_pct:20261201",
+      "property": "poison_damage_bonus_pct",
+      "claimedValue": 30,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:world-pets:hazmat:radiation_damage_bonus_pct:20261201",
+      "property": "radiation_damage_bonus_pct",
+      "claimedValue": 30,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:world-pets:icemens:compatibility:20261201",
+      "property": "compatibility",
+      "claimedValue": true,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:world-pets:cryologists:compatibility:20261201",
+      "property": "compatibility",
+      "claimedValue": true,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:world-pets:pyro-technicians:compatibility:20261201",
+      "property": "compatibility",
+      "claimedValue": true,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:world-pets:poisoners:compatibility:20261201",
+      "property": "compatibility",
+      "claimedValue": true,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:world-pets:hazmat:compatibility:20261201",
+      "property": "compatibility",
+      "claimedValue": true,
+      "gameVersion": "1.7.28.12",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "December 1 patch fact does not establish exact post-hotfix patch, effect operation or item-specific compatibility."
+    },
+    {
+      "claimId": "claim:patch66-backwoods:mutants:damage_reduction_cap_fraction",
+      "property": "damage_reduction_cap_fraction",
+      "claimedValue": 0.05,
+      "gameVersion": "1.7.23.30",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "Historical armor patch fact; outside the present weapon increment."
+    },
+    {
+      "claimId": "claim:patch66-backwoods:vanguards:damage_reduction_cap_fraction",
+      "property": "damage_reduction_cap_fraction",
+      "claimedValue": 0.1,
+      "gameVersion": "1.7.23.30",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "Historical armor patch fact; outside the present weapon increment."
+    },
+    {
+      "claimId": "claim:patch66-backwoods:vanguards:full_bonus_max_health_count",
+      "property": "full_bonus_max_health_count",
+      "claimedValue": 1000,
+      "gameVersion": "1.7.23.30",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "Historical armor patch fact; outside the present weapon increment."
+    },
+    {
+      "claimId": "claim:patch66-backwoods:bolstering:damage_reduction_cap_fraction",
+      "property": "damage_reduction_cap_fraction",
+      "claimedValue": 0.1,
+      "gameVersion": "1.7.23.30",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "Historical armor patch fact; outside the present weapon increment."
+    },
+    {
+      "claimId": "claim:patch66-backwoods:bolstering:full_bonus_health_pct",
+      "property": "full_bonus_health_pct",
+      "claimedValue": 5,
+      "gameVersion": "1.7.23.30",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "Historical armor patch fact; outside the present weapon increment."
+    },
+    {
+      "claimId": "claim:patch66-backwoods:overeaters:max_health_bonus_cap",
+      "property": "max_health_bonus_cap",
+      "claimedValue": 40,
+      "gameVersion": "1.7.23.30",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "Historical armor patch fact; outside the present weapon increment."
+    },
+    {
+      "claimId": "claim:patch70-slasher:unyielding:full_bonus_health_pct",
+      "property": "full_bonus_health_pct",
+      "claimedValue": 20,
+      "gameVersion": "1.7.26.13",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "Historical armor patch fact; outside the present weapon increment."
+    },
+    {
+      "claimId": "claim:patch70-slasher:unyielding:health_threshold_inclusive",
+      "property": "health_threshold_inclusive",
+      "claimedValue": true,
+      "gameVersion": "1.7.26.13",
+      "result": "not-resolved-in-base-weapon-scope",
+      "published": false,
+      "reason": "Historical armor patch fact; outside the present weapon increment."
+    },
+    {
+      "claimId": "claim:esm736:10mm-pistol:base:damage",
+      "property": "damage",
+      "scopeId": "scope:esm736:10mm-pistol:base",
+      "claimedValue": 77,
+      "observedValue": 77,
+      "level": 45,
+      "weapon": "00004822",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:10mm-pistol:base:magazine_capacity",
+      "property": "magazine_capacity",
+      "scopeId": "scope:esm736:10mm-pistol:base",
+      "claimedValue": 12,
+      "observedValue": 12,
+      "level": 45,
+      "weapon": "00004822",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:10mm-pistol:base:projectile_count",
+      "property": "projectile_count",
+      "scopeId": "scope:esm736:10mm-pistol:base",
+      "claimedValue": 1,
+      "observedValue": 1,
+      "level": 45,
+      "weapon": "00004822",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:10mm-pistol:base:ap_cost",
+      "property": "ap_cost",
+      "scopeId": "scope:esm736:10mm-pistol:base",
+      "claimedValue": 15,
+      "observedValue": 15,
+      "level": 45,
+      "weapon": "00004822",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:10mm-pistol:quad:magazine_capacity_multiplier",
+      "property": "magazine_capacity_multiplier",
+      "scopeId": "scope:esm736:10mm-pistol:quad",
+      "claimedValue": 4,
+      "observedValue": 4,
+      "level": 45,
+      "weapon": "00004822",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:pipe-pistol:base:damage",
+      "property": "damage",
+      "scopeId": "scope:esm736:pipe-pistol:base",
+      "claimedValue": 66,
+      "observedValue": 66,
+      "level": 50,
+      "weapon": "00024F55",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:pipe-pistol:base:magazine_capacity",
+      "property": "magazine_capacity",
+      "scopeId": "scope:esm736:pipe-pistol:base",
+      "claimedValue": 12,
+      "observedValue": 12,
+      "level": 50,
+      "weapon": "00024F55",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:pipe-pistol:base:projectile_count",
+      "property": "projectile_count",
+      "scopeId": "scope:esm736:pipe-pistol:base",
+      "claimedValue": 1,
+      "observedValue": 1,
+      "level": 50,
+      "weapon": "00024F55",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:44-pistol:base:damage",
+      "property": "damage",
+      "scopeId": "scope:esm736:44-pistol:base",
+      "claimedValue": 161,
+      "observedValue": 161,
+      "level": 45,
+      "weapon": "000CE97D",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:44-pistol:base:magazine_capacity",
+      "property": "magazine_capacity",
+      "scopeId": "scope:esm736:44-pistol:base",
+      "claimedValue": 6,
+      "observedValue": 6,
+      "level": 45,
+      "weapon": "000CE97D",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:44-pistol:base:projectile_count",
+      "property": "projectile_count",
+      "scopeId": "scope:esm736:44-pistol:base",
+      "claimedValue": 1,
+      "observedValue": 1,
+      "level": 45,
+      "weapon": "000CE97D",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:western-revolver:base:damage",
+      "property": "damage",
+      "scopeId": "scope:esm736:western-revolver:base",
+      "claimedValue": 194,
+      "observedValue": 194,
+      "level": 50,
+      "weapon": "00113D6A",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:western-revolver:base:magazine_capacity",
+      "property": "magazine_capacity",
+      "scopeId": "scope:esm736:western-revolver:base",
+      "claimedValue": 6,
+      "observedValue": 6,
+      "level": 50,
+      "weapon": "00113D6A",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:western-revolver:base:projectile_count",
+      "property": "projectile_count",
+      "scopeId": "scope:esm736:western-revolver:base",
+      "claimedValue": 1,
+      "observedValue": 1,
+      "level": 50,
+      "weapon": "00113D6A",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:western-revolver:base:ap_cost",
+      "property": "ap_cost",
+      "scopeId": "scope:esm736:western-revolver:base",
+      "claimedValue": 22,
+      "observedValue": 22,
+      "level": 50,
+      "weapon": "00113D6A",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:pipe-revolver:base:damage",
+      "property": "damage",
+      "scopeId": "scope:esm736:pipe-revolver:base",
+      "claimedValue": 171,
+      "observedValue": 171,
+      "level": 50,
+      "weapon": "0014831B",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:pipe-revolver:base:magazine_capacity",
+      "property": "magazine_capacity",
+      "scopeId": "scope:esm736:pipe-revolver:base",
+      "claimedValue": 6,
+      "observedValue": 6,
+      "level": 50,
+      "weapon": "0014831B",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:pipe-revolver:base:projectile_count",
+      "property": "projectile_count",
+      "scopeId": "scope:esm736:pipe-revolver:base",
+      "claimedValue": 1,
+      "observedValue": 1,
+      "level": 50,
+      "weapon": "0014831B",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:single-action-revolver:base:damage",
+      "property": "damage",
+      "scopeId": "scope:esm736:single-action-revolver:base",
+      "claimedValue": 218,
+      "observedValue": 218,
+      "level": 50,
+      "weapon": "001C7A69",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:single-action-revolver:base:magazine_capacity",
+      "property": "magazine_capacity",
+      "scopeId": "scope:esm736:single-action-revolver:base",
+      "claimedValue": 6,
+      "observedValue": 6,
+      "level": 50,
+      "weapon": "001C7A69",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    },
+    {
+      "claimId": "claim:esm736:single-action-revolver:base:projectile_count",
+      "property": "projectile_count",
+      "scopeId": "scope:esm736:single-action-revolver:base",
+      "claimedValue": 1,
+      "observedValue": 1,
+      "level": 50,
+      "weapon": "001C7A69",
+      "result": "snapshot-value-reproduced",
+      "published": false,
+      "reason": "Numerical value reproduced from pinned native snapshot; not independent review, exact legal reference publication or confirmed current patch. Scope IDs still describe provisional drafts."
+    }
+  ]
+}
