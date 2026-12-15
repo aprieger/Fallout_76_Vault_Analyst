@@ -15,7 +15,7 @@ TIMING={0,4,76}; NUMERIC=TIMING|{12,28,106}
 # Pinned xEdit enum: aim model, scope, sound, cosmetic, sneak-only properties.
 SAFE = SAFE | {22,*range(33,50),52,53,54,55,56,57,58,59,66,67,68,69,70,71,72,74,78,89,101,103,107,108,113,114}
 
-def choice(ix,mid,default,slot,ballistic=False,ammo=None):
+def choice(ix,mid,default,slot,ballistic=False,ammo=None,specialized=False,projectile=None):
     r=ix['omod'][mid]; out={'root':mid,'editorId':r['editorId'],'slot':slot,'rootHash':r['payloadSha256'],'operations':[],'blocker':None,'recordHashes':{}}
     try:
         need(not r['flags']&(4|16|256) and not r['editorId'].lower().startswith(('zzz','deprecated','testaudio') if ballistic else ('zzz',)),'retired_or_template_root')
@@ -35,17 +35,19 @@ def choice(ix,mid,default,slot,ballistic=False,ammo=None):
                 need(curve=='00000000','linked_combat_curve:'+str(k))
                 if k in NUMERIC:
                     value=f32(b,p['offset']+12)
-                    need(ty==1 and ((k==106 and fn==2 and v2 in (0,v)) or (k==0 and (fn==0 or (ballistic and fn==2)) and v2==0) or (k!=106 and fn==1 and v2==0)),'unsupported_numeric_operation:'+str(k))
+                    need(ty==1 and ((k==106 and fn==2 and v2 in (0,v)) or (k==0 and (fn==0 or (ballistic and fn==2) or (specialized and fn==1)) and v2==0) or (specialized and k==4 and fn==0 and v2==0) or (k!=106 and fn==1 and v2==0)),'unsupported_numeric_operation:'+str(k))
                 elif ballistic and k==61 and ty==4 and fn==0 and v==ammo and v2==1:
                     continue # same ammo as native default, no conversion
+                elif specialized and k==80 and ty==4 and fn==0 and v==projectile and v2==1:
+                    continue # unchanged factory projectile; no payload inference
                 elif k==25:
-                    need(ty==2 and fn==0 and v==v2==1,'unsupported_automatic_flag');value=1
+                    need(ty==2 and fn==0 and v==v2 and (v==1 or specialized and v==0),'unsupported_automatic_flag');value=v
                 elif k==77:
                     # Automatic base properties adjust elemental channels. These
                     # exact five adjustments are irrelevant ONLY to a physical-only gun.
-                    need(id=='0080FC13' and ty==6 and fn==1 and v in (395905,395906,395907,395908,395909) and v2==0xbe99999a,'unresolved_typed_damage');value=f32(b,p['offset']+16)
+                    need(ty==6 and fn==1 and ((id=='0080FC13' and v in (395905,395906,395907,395908,395909) and v2==0xbe99999a) or (specialized and id=='0083EB31' and v==395905 and v2==0x3f800000)),'unresolved_typed_damage');value=f32(b,p['offset']+16)
                 elif k==65:
-                    need(ty==4 and fn==2 and v2==1 and v in (0x7b23c8,0x1f4425),'unresolved_enchantment');value=v
+                    need(ty==4 and fn==2 and v2==1 and (v in (0x7b23c8,0x1f4425) or specialized and id=='00147AFF' and v==7885876),'unresolved_enchantment');value=v
                 elif k==94:
                     need(id in ('00524411','00524412') and ty==6 and fn==2 and v==0x97341 and v2==0x41c80000,'unresolved_actor_value');value=25
                 else:raise ValueError('unresolved_property:'+str(k))
@@ -56,8 +58,8 @@ def choice(ix,mid,default,slot,ballistic=False,ammo=None):
         out['blocker']=str(e)
     return out
 
-def evaluate(cache):
-    loaded=load_pinned_reference_cache(cache);snaps,ix,tables,archive=loaded
+def evaluate(cache,loaded=None):
+    loaded=loaded or load_pinned_reference_cache(cache);snaps,ix,tables,archive=loaded
     ref=evaluate_loaded(cache,loaded);pistols=[]
     for form,editor,equipment in PISTOLS:
         native=next(p for p in ref['pistolReferences'] if p['equipmentId']==equipment)

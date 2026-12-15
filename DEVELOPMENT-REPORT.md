@@ -1,5 +1,10 @@
 # Phase 4 development report — v0.4.0
 
+## Phase 7.3 — Specialized and unified checkpoint (December 14, 2026)
+
+See [PHASE7.3-SPECIALIZED-CHECKPOINT.md](PHASE7.3-SPECIALIZED-CHECKPOINT.md). Current latest implementation: 16 further original identities traced, 12 with scoped reference candidates, 25 new scoped original complete-roll rows (35/61 combined, 36/62 general 3.1), both Polished rolls scoped. `npm run weapon:unified -- CACHE --acceptance ORIGINAL_EXPORT` reads the native cache once; `--general SUPPORTED_EXPORT` uses the same candidate engines without the original checksum. `npm run weapon:specialized -- CACHE --acceptance ORIGINAL_EXPORT` emits details. 421 Linux tests pass; unified 2.03 s locally; Windows validation pending. No definitive grades or approved claims (0/61, 0/41), target 55/61 unchanged. Existing reports byte-identical. Prioritize legality, exact mechanical review, first definitive model and independent benchmark, not indefinite sensitivity expansion. No Phase 7.4 or disposal change.
+
+
 Status: implemented and locally tested CLI/library workflow, pending user integration/acceptance. No Phase 5 work. No production gameplay actions or scrap candidates. Canonical catalog and ruleset unchanged.
 
 ## Baseline and regression

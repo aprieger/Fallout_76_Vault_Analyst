@@ -11,8 +11,8 @@ IDS=['weapon:railway-rifle','weapon:submachine-gun','weapon:10mm-submachine-gun'
 REC='00024004';MAG='0005D4D7'
 EFFECTS=['quad','rapid','swift','anti-armor','executioners','last-shot','vital','bloodied','juggernauts','aristocrats','junkies','polished','furious','two-shot','bashers','ghosts','intelligence','stalkers','nimble','crippling','perception','inertial','lucky']
 
-def evaluate(cache):
-    snaps,ix,tables,archive=load_pinned_reference_cache(cache)
+def evaluate(cache,loaded=None):
+    snaps,ix,tables,archive=loaded or load_pinned_reference_cache(cache)
     rows=json.loads((ROOT/'data/weapon-base-cohort.json').read_text())['records']
     effects={e['effectId'].split(':')[-1]:decode_effect(ix,tables,e) for e in json.loads((ROOT/'data/weapon-effect-cohort.json').read_text())['effects'] if e['effectId'].split(':')[-1] in EFFECTS}
     refs=[]
