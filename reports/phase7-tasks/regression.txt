@@ -1,1 +1,0 @@
-Original pinned 61-weapon weapon:grade report byte-identical to reports/phase7.3.9/inventory-grading.json.

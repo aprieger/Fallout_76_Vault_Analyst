@@ -91,7 +91,7 @@ def startup_metadata(cache):
 
 def load_pinned_reference_cache(cache):
     snaps={k:load(cache/f'{k}-{VERSION}.json') for k in ('weap','omod','kywd','curv','ench','mgef','perk')}
-    baseline=json.loads((Path(__file__).resolve().parents[2]/'reports/handoff/acquisition.json').read_text(encoding='utf8'))
+    baseline=json.loads((Path(__file__).resolve().parents[2]/'evidence/handoff/acquisition.json').read_text(encoding='utf8'))
     for k,s in snaps.items():
         need(s['snapshotSha256']==baseline['snapshots'][k.upper()]['snapshotSha256'], 'Not the pinned handoff snapshot')
         need(s['inputSha256']==MASTER and s['observedClientVersion']==VERSION

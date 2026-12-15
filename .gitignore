@@ -22,3 +22,15 @@ knowledge-cache/
 external-tools/
 *.esm
 *.ba2
+
+# Local generated outputs; committed JSON lives in data/, evidence/, test-fixtures/.
+/reports/
+/dist/
+/src/catalog.ts
+/src/gear-data.ts
+/catalog.ts
+/gear-data.ts
+/*.json
+!/package.json
+!/package-lock.json
+!/tsconfig.json

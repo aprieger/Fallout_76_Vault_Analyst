@@ -18,7 +18,7 @@ try{
  const result=compareTenMm(evidence);
  const theoreticalPistolReferences=comparePistolReferences(evidence);
  // Historical user attestation applies only to the exact pinned source/curve bytes.
- const attestation=JSON.parse(readFileSync(new URL('./reports/phase7.3.5/user-validation.json',import.meta.url),'utf8'));
+ const attestation=JSON.parse(readFileSync(new URL('./evidence/phase7.3.5/user-validation.json',import.meta.url),'utf8'));
  const archiveInspection=attestation.esmSha256===evidence.sourceSha256&&
   attestation.startupCurveZipSha256===evidence.archiveSha256&&attestation.curveSha256===evidence.curveSha256
   ?attestation:null;

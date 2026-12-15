@@ -54,4 +54,4 @@ Use `reference_targets.py CACHE FIRST_JSON --followup SECOND_JSON --explosions T
 
 ## 10mm legality evidence — targeted recipe output search
 
-See [certification checkpoint](../../PHASE7.3-CERTIFICATION-CHECKPOINT.md) for the pinned version/hash, Windows script `extract-10mm-recipes.ps1`, exact output selection and separate five-record dependency request. No bulk COBJ export. `reference_legality.py CACHE --review RECIPE_JSON` produces unreviewed recipe linkage evidence only. Recipe linkage is not full attachment legality, player recipe ownership or permission to score.
+See [certification checkpoint](../../docs/archive/PHASE7.3-CERTIFICATION-CHECKPOINT.md) for the pinned version/hash, Windows script `extract-10mm-recipes.ps1`, exact output selection and separate five-record dependency request. No bulk COBJ export. `reference_legality.py CACHE --review RECIPE_JSON` produces unreviewed recipe linkage evidence only. Recipe linkage is not full attachment legality, player recipe ownership or permission to score.

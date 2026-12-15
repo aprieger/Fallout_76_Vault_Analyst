@@ -1,1 +1,0 @@
-Validated pinned release, reviewed knowledge sidecar, catalog, sources, compatibility, profiles, ratings, assessments and ruleset revisions.

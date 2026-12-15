@@ -1,21 +1,34 @@
-# Vault Analyst v0.6.0 — Phase 7.3.8 development preview
+# Vault Analyst v0.6.0 — Phase 7.3 continuation
+
+> **Latest checkpoint — December 15, 2026:** Phase 7.3 continuation (38/61 original and 39/62 general scoped rolls; 0 definitive grades) passed Windows validation: 379 Node + 63 Python tests, clean locked install and build, 2.317-second acceptance run. Repository maintenance has now separated source, evidence, test fixtures and historical docs; the cleaned build passes the same 442 tests on Linux with TypeScript 5.9.3, and all three continuation outputs exactly match the supplied Windows JSON. See [repository cleanup](docs/REPOSITORY-CLEANUP.md) and [continuation report](docs/archive/PHASE7.3-CONTINUATION.md). The cleaned layout still needs a Windows smoke run. No change to grading, release, safety, or phase scope. Earlier checkpoint statements below are historical.
 
 ## Phase 7.3 — Specialized and unified checkpoint (December 14, 2026)
 
-See [PHASE7.3-SPECIALIZED-CHECKPOINT.md](PHASE7.3-SPECIALIZED-CHECKPOINT.md). Current latest implementation: 16 further original identities traced, 12 with scoped reference candidates, 25 new scoped original complete-roll rows (35/61 combined, 36/62 general 3.1), both Polished rolls scoped. `npm run weapon:unified -- CACHE --acceptance ORIGINAL_EXPORT` reads the native cache once; `--general SUPPORTED_EXPORT` uses the same candidate engines without the original checksum. `npm run weapon:specialized -- CACHE --acceptance ORIGINAL_EXPORT` emits details. 421 Linux tests pass; unified 2.03 s locally; Windows validation pending. No definitive grades or approved claims (0/61, 0/41), target 55/61 unchanged. Existing reports byte-identical. Prioritize legality, exact mechanical review, first definitive model and independent benchmark, not indefinite sensitivity expansion. No Phase 7.4 or disposal change.
+See [docs/archive/PHASE7.3-SPECIALIZED-CHECKPOINT.md](docs/archive/PHASE7.3-SPECIALIZED-CHECKPOINT.md). Current latest implementation: 16 further original identities traced, 12 with scoped reference candidates, 25 new scoped original complete-roll rows (35/61 combined, 36/62 general 3.1), both Polished rolls scoped. `npm run weapon:unified -- CACHE --acceptance ORIGINAL_EXPORT` reads the native cache once; `--general SUPPORTED_EXPORT` uses the same candidate engines without the original checksum. `npm run weapon:specialized -- CACHE --acceptance ORIGINAL_EXPORT` emits details. 421 Linux tests pass; unified 2.03 s locally; Windows validation pending. No definitive grades or approved claims (0/61, 0/41), target 55/61 unchanged. Existing reports byte-identical. Prioritize legality, exact mechanical review, first definitive model and independent benchmark, not indefinite sensitivity expansion. No Phase 7.4 or disposal change.
 
 
 A local TypeScript library and CLI for importing Fallout 76 Invent-O-Matic-Extractor 3.02 JSON exports, matching equipment and effects, and producing deterministic, explainable evaluations. **Read-only, advisory, no game process interaction.** Phase 4 adds a local, advisory cleanup workflow. No real inventory scrap candidates can be produced by the production evaluator.
 
 ## Current development checkpoint
 
-Start with [ROADMAP.md](ROADMAP.md), [HANDOFF.md](HANDOFF.md) and [PHASE7.3-TASKS.md](PHASE7.3-TASKS.md). Task-based sustained-DPS MVP: `npm run weapon:potential -- CACHE` compares two receivers and two magazines for two fixed 10mm rolls. Reference-only, not exhaustive legal potential or a grade. `tools/game-data/extract-targets.ps1` requests ten exact native links. Phase 7.3.9 adds `npm run weapon:grade -- CACHE ORIGINAL_EXPORT` for actual native metric comparisons and descriptive single-metric bands; 59/61 original rows have direct native field comparisons, 24 reference metric bands, 3 display-only capacity bands. Full owned grades 0/61, provisional 0/61, reviewed full reference grades 0. See [PHASE7.3.9.md](PHASE7.3.9.md). Optional `--private-detail` emits grouped roll details; keep private. Phase 7.3.8 resolves native legendary identities for all 44 effects/150 occurrences; isolated numeric evidence covers 142 occurrences and both Polished curves. `npm run weapon:effects -- CACHE [ORIGINAL_EXPORT]` reports native reference-only results. The optional export must be the original fixed cohort. Phase 7.3.7 base evaluator remains available via `npm run weapon:base -- CACHE [ORIGINAL_EXPORT]`. Production weapon grades remain 0/61; static attachment matches are not approved legal compatibility. See [PHASE7.3.8.md](PHASE7.3.8.md) and `reports/phase7.3.8/`. Gameplay validation optional; no raw private caches distributed.
+Start with [ROADMAP.md](ROADMAP.md), [HANDOFF.md](HANDOFF.md) and [PHASE7.3-TASKS.md](PHASE7.3-TASKS.md). Task-based sustained-DPS MVP: `npm run weapon:potential -- CACHE` compares two receivers and two magazines for two fixed 10mm rolls. Reference-only, not exhaustive legal potential or a grade. `tools/game-data/extract-targets.ps1` requests ten exact native links. Phase 7.3.9 adds `npm run weapon:grade -- CACHE ORIGINAL_EXPORT` for actual native metric comparisons and descriptive single-metric bands; 59/61 original rows have direct native field comparisons, 24 reference metric bands, 3 display-only capacity bands. Full owned grades 0/61, provisional 0/61, reviewed full reference grades 0. See [docs/archive/PHASE7.3.9.md](docs/archive/PHASE7.3.9.md). Optional `--private-detail` emits grouped roll details; keep private. Phase 7.3.8 resolves native legendary identities for all 44 effects/150 occurrences; isolated numeric evidence covers 142 occurrences and both Polished curves. `npm run weapon:effects -- CACHE [ORIGINAL_EXPORT]` reports native reference-only results. The optional export must be the original fixed cohort. Phase 7.3.7 base evaluator remains available via `npm run weapon:base -- CACHE [ORIGINAL_EXPORT]`. Production weapon grades remain 0/61; static attachment matches are not approved legal compatibility. See [docs/archive/PHASE7.3.8.md](docs/archive/PHASE7.3.8.md) and `evidence/phase7.3.8/`. Gameplay validation optional; no raw private caches distributed.
 
 ## Phase 7.1 foundation (historical development snapshot)
 
-See [PHASE7.1.md](PHASE7.1.md) for the implementation and acceptance report, and [PHASE7.0.1.md](PHASE7.0.1.md) for the technical specification. Phase 7.1 adds optional unrated V2 intelligence, structured configuration observations, synthetic-tested scoring/mechanical infrastructure and pure versioned-run contracts. Existing Phase 6 application, CLI, protections and legacy recommendation policy are retained. No production mechanical ratings, SELL, SCRIP or scrap candidates are activated.
+See [docs/archive/PHASE7.1.md](docs/archive/PHASE7.1.md) for the implementation and acceptance report, and [docs/archive/PHASE7.0.1.md](docs/archive/PHASE7.0.1.md) for the technical specification. Phase 7.1 adds optional unrated V2 intelligence, structured configuration observations, synthetic-tested scoring/mechanical infrastructure and pure versioned-run contracts. Existing Phase 6 application, CLI, protections and legacy recommendation policy are retained. No production mechanical ratings, SELL, SCRIP or scrap candidates are activated.
 
 Run `npm run build`, `npm test`, or `npm run test:foundation` after installing locked dependencies. Data JSON files are pinned by `data/knowledge-release.json`; intentional future data updates must update the reviewed manifest. No automatic state migration is performed.
+
+## Repository layout
+
+- `src/`: TypeScript implementation; `src/catalog.ts` and `src/gear-data.ts` are generated during build.
+- Root `.mjs` files: stable CLI entry points and JS orchestration. `web/`: UI and local server.
+- `data/`: immutable/pinned knowledge data and releases. `evidence/`: retained native reference evidence and attestations. `test-fixtures/`: reproducible regression inputs and expected outputs.
+- `tests/`: Node regression tests; `web/service.test.mjs` and Python tests under `tools/game-data/` remain colocated.
+- `tools/`: acquisition, research, validation and packaging helpers. `docs/archive/`: historical specs and checkpoint reports (old output paths may refer to the backed-up project).
+- `reports/`, `dist/`, `knowledge-cache/`, `private/`, `node_modules/`: local-only, excluded from source packages.
+
+See [repository maintenance and migration](docs/REPOSITORY-CLEANUP.md). From a fresh extraction, run `npm ci`, `npm run build`, and `npm test` before launching. Keep your old cache and private state; do not extract the new source over an old working tree. For local reports use a directory under `reports/` (create it first). For a new source-only ZIP: `python tools/package-source.py ../Vault_Analyst_Source.zip`.
 
 ## Getting started
 
@@ -79,7 +92,7 @@ Available archetype IDs: `general-purpose`, `full-health-ranged`, `low-health-ra
 
 ## Data and evaluation semantics
 
-`data/*.json` and `data/rulesets/*.json` are the source of truth; `catalog.ts`, `gear-data.ts`, and `dist/` are generated. Run `npm run build` after edits; it generates TypeScript, compiles, and runs semantic validation. Do not hand-edit generated files. Bump affected dataset revisions, pin those revisions in a new ruleset, update the generator to select it, and add tests. Keep old revisions if historical replay is required. The engine snapshots the validated data, returns the exact revisions and context, and has no internal clock or nondeterministic scoring.
+`data/*.json` and `data/rulesets/*.json` are the source of truth; `src/catalog.ts`, `src/gear-data.ts`, and `dist/` are generated. Run `npm run build` after edits; it generates TypeScript, compiles, and runs semantic validation. Do not hand-edit generated files. Bump affected dataset revisions, pin those revisions in a new ruleset, update the generator to select it, and add tests. Keep old revisions if historical replay is required. The engine snapshots the validated data, returns the exact revisions and context, and has no internal clock or nondeterministic scoring.
 
 **A match is not a mechanic certification.** A provisional identity, stale patch, unresolved effect, unknown compatibility, incomplete protection flags, low confidence or unresolved restriction moves the item toward REVIEW. A partially verified fact can be described without authorizing a complete score. The number 0 is reserved for a measured negative preference/goal result or an approved scale; missing evidence is `null`. The confidence value is a conservative evidence gate (0–1), not a calibrated probability. In particular, confidence zero means insufficient complete evidence for a decision.
 
@@ -87,11 +100,11 @@ Build fit is a limited equal-weight explicit category/tag/requested-effect prefe
 
 Production `recommend()` and `evaluateItem()` never emit `SCRAP_CANDIDATE`. The separately named `evaluateSyntheticPolicy()` exists only to test all-low fixture policy and requires a synthetic ruleset. Never use it with real items. There is no action execution, game memory access or mod-learning guarantee.
 
-See `DEVELOPMENT-REPORT.md`, `SOURCE-VERIFICATION.md`, `INTEGRATE.md` and `data/rulesets/CHANGELOG.md` for results, decisions, remaining work and the manual GitHub workflow.
+See `docs/archive/DEVELOPMENT-REPORT.md`, `SOURCE-VERIFICATION.md`, `docs/archive/INTEGRATE.md` and `data/rulesets/CHANGELOG.md` for results, decisions, remaining work and the manual GitHub workflow.
 
 ## Phase 4: local optimization
 
-Run `npm run optimize -- <export.ini> <state.private.json> <command> [request.private.json]`. Use a separate state file for each distinct export; create its parent directory first. State files, detailed requests and exports are private and must not be committed. A report is aggregate by default. Set `detailed: true` only when you intend to see or export private item details. See [PHASE4.md](PHASE4.md) for the complete request schema, examples, policy, lifecycle, persistence, reporting, versioning and limitations.
+Run `npm run optimize -- <export.ini> <state.private.json> <command> [request.private.json]`. Use a separate state file for each distinct export; create its parent directory first. State files, detailed requests and exports are private and must not be committed. A report is aggregate by default. Set `detailed: true` only when you intend to see or export private item details. See [docs/archive/PHASE4.md](docs/archive/PHASE4.md) for the complete request schema, examples, policy, lifecycle, persistence, reporting, versioning and limitations.
 
 ```bash
 npm run optimize -- /path/to/itemsmod.ini /path/to/workflow.private.json report
@@ -102,7 +115,7 @@ Validation above is tailored to the representative 1,095-record export. It never
 
 ## Phase 5 — governed community knowledge
 
-See [PHASE5.md](PHASE5.md) for event schemas, moderation, source quality, publication, aggregation, shared builds and PowerShell examples. Phase 5 is a local single-writer foundation, not an authenticated public community service. No new ratings, market observations or numeric assessments are asserted as real. Evaluation remains unchanged unless a community store is explicitly supplied. Production scrap stays disabled.
+See [docs/archive/PHASE5.md](docs/archive/PHASE5.md) for event schemas, moderation, source quality, publication, aggregation, shared builds and PowerShell examples. Phase 5 is a local single-writer foundation, not an authenticated public community service. No new ratings, market observations or numeric assessments are asserted as real. Evaluation remains unchanged unless a community store is explicitly supplied. Production scrap stays disabled.
 
 ```powershell
 npm run community -- --help
@@ -113,15 +126,15 @@ npm run evaluate -- "C:\private\itemsmod.ini" --community-store community.privat
 node compare-community.mjs "C:\private\itemsmod.ini" community.private.json 2026-12-07T20:00:00Z
 ```
 
-The seed is an optional reviewed source reference, not a set of approved game claims. Do not re-import it into the same store. Keep all local stores, backups, request files, and inventory exports private. See `reports/` for aggregate regression and synthetic validation outputs.
+The seed is an optional reviewed source reference, not a set of approved game claims. Do not re-import it into the same store. Keep all local stores, backups, request files, and inventory exports private. Generate aggregate regression and synthetic validation outputs locally under `reports/`; old outputs remain in the backed-up checkpoint.
 
 ## Phase 6 graphical application (0.6.0)
 
-See [PHASE6.md](PHASE6.md) for Windows startup, user guide, architecture, validation, and outstanding limitations. Run `npm ci`, `npm run build`, `npm test`, then `npm start` and open http://127.0.0.1:4176/. This is a partial local MVP, not a public deployment.
+See [docs/archive/PHASE6.md](docs/archive/PHASE6.md) for Windows startup, user guide, architecture, validation, and outstanding limitations. Run `npm ci`, `npm run build`, `npm test`, then `npm start` and open http://127.0.0.1:4176/. This is a partial local MVP, not a public deployment.
 
 ### Phase 7.2 knowledge foundation
 
-See [PHASE7.2.md](PHASE7.2.md) for release status, review contract, Windows commands and outstanding live-patch evidence gate. After building, `npm run test:knowledge` runs synthetic knowledge tests; `npm run knowledge:release -- status` describes the checked-in release; `npm run knowledge:gaps -- --input PATH --aggregate` reports research priorities without imported item identities. Explicit private release publication and rollback are documented separately. Pending claims do not change legacy evaluations or enable production scoring.
+See [docs/archive/PHASE7.2.md](docs/archive/PHASE7.2.md) for release status, review contract, Windows commands and outstanding live-patch evidence gate. After building, `npm run test:knowledge` runs synthetic knowledge tests; `npm run knowledge:release -- status` describes the checked-in release; `npm run knowledge:gaps -- --input PATH --aggregate` reports research priorities without imported item identities. Explicit private release publication and rollback are documented separately. Pending claims do not change legacy evaluations or enable production scoring.
 
 ## Phase 7.3 weapon evaluation preview
 
@@ -129,11 +142,11 @@ See [PHASE7.3.md](PHASE7.3.md) for implementation, Windows verification and outs
 
 ### Phase 7.3.2 observational weapon evidence
 
-Run `npm run weapon:observe -- FILE` for aggregate displayed statistics, parsed advertised legendary parameters and narrow hypothetical conditional examples. This output is not production scoring, clean base stats, or verified DPS. See `PHASE7.3.2.md`. Treat inventory-specific aggregate output as private if sharing externally.
+Run `npm run weapon:observe -- FILE` for aggregate displayed statistics, parsed advertised legendary parameters and narrow hypothetical conditional examples. This output is not production scoring, clean base stats, or verified DPS. See `docs/archive/PHASE7.3.2.md`. Treat inventory-specific aggregate output as private if sharing externally.
 
 ### Phase 7.3.3 experimental game data acquisition
 
-`npm run game:data -- --help` exposes the optional Python 3.10+ static-file acquisition CLI. See [local extraction workflow](tools/game-data/README.md) and [Phase 7.3.3 report](PHASE7.3.3.md). Raw data stays in ignored `knowledge-cache/`. Neither extraction nor external CSV import grants mechanical approval or changes active scoring.
+`npm run game:data -- --help` exposes the optional Python 3.10+ static-file acquisition CLI. See [local extraction workflow](tools/game-data/README.md) and [Phase 7.3.3 report](docs/archive/PHASE7.3.3.md). Raw data stays in ignored `knowledge-cache/`. Neither extraction nor external CSV import grants mechanical approval or changes active scoring.
 
 ### Phase 7.3.4 curve linkage
 
@@ -142,7 +155,7 @@ See [curve normalization](tools/game-data/CURVES.md). The supplied archive conta
 
 ### Phase 7.3.4 — local mechanical reference
 
-`npm run weapon:reference -- "C:\path\knowledge-cache" "C:\path\itemsmod.ini"` uses the existing pinned seven ESM snapshots and curve ZIP (optional inventory). Emits a 10mm/Quad static reference calculation and grouped card cross-check; no game changes, no publication, no grade. See [PHASE7.3.4.md](PHASE7.3.4.md) and [ROADMAP.md](ROADMAP.md). Keep caches and inventory private; source deliverables do not redistribute them.
+`npm run weapon:reference -- "C:\path\knowledge-cache" "C:\path\itemsmod.ini"` uses the existing pinned seven ESM snapshots and curve ZIP (optional inventory). Emits a 10mm/Quad static reference calculation and grouped card cross-check; no game changes, no publication, no grade. See [docs/archive/PHASE7.3.4.md](docs/archive/PHASE7.3.4.md) and [ROADMAP.md](ROADMAP.md). Keep caches and inventory private; source deliverables do not redistribute them.
 
 ### Phase 7.3.5
 
@@ -150,20 +163,20 @@ See [curve normalization](tools/game-data/CURVES.md). The supplied archive conta
 
 ### Phase 7.3.6 ESM-first checkpoint
 
-See [remaining plan](PHASE7.3-REMAINING.md) and [implementation report](PHASE7.3.6.md). Existing `npm run weapon:reference -- CACHE [ORIGINAL_INVENTORY]` now includes six native default pistol references and conditional Quad projections. Only the 10mm has a candidate cycle DPS calculation. Candidate endpoints and pending claims are not grades. Validate inactive candidate with `npm run knowledge:release -- validate --data-dir data/release-candidates/7.3.6-esm-first --as-of 2026-12-13T03:43:00Z`. Exporter 3.1 observations are separate; production importer remains pinned to 3.02. No further gameplay is mandatory for theoretical scoring.
+See [remaining plan](docs/archive/PHASE7.3-REMAINING.md) and [implementation report](docs/archive/PHASE7.3.6.md). Existing `npm run weapon:reference -- CACHE [ORIGINAL_INVENTORY]` now includes six native default pistol references and conditional Quad projections. Only the 10mm has a candidate cycle DPS calculation. Candidate endpoints and pending claims are not grades. Validate inactive candidate with `npm run knowledge:release -- validate --data-dir data/release-candidates/7.3.6-esm-first --as-of 2026-12-13T03:43:00Z`. Exporter 3.1 observations are separate; production importer remains pinned to 3.02. No further gameplay is mandatory for theoretical scoring.
 
 ## Latest checkpoint — sustained DPS and complete locked-roll scenarios (December 14, 2026)
 
-See [PHASE7.3-SUSTAINED-CHECKPOINT.md](PHASE7.3-SUSTAINED-CHECKPOINT.md) for updated master checklist, full methodology, source corroboration, numbers, blockers and Windows reproduction. User-approved primary metric is optimized legal ordinary-mod potential with existing legendary roll locked, sustained DPS at 100%; installed configuration is optional and separate. `npm run weapon:sustained -- CACHE ORIGINAL_EXPORT` scans 19 receiver and 8 magazine roots, calculates 24 isolated-reference and 36 complete-roll scenario candidates for the 10mm, with proposed local ceiling grades only. Native NPE loadout corroborates Fast Trigger and Reload co-occurrence. Two original rows have scoped locked-roll calculations (Executioner's/Vital and Quad/Last Shot); neither is a definitive or provisional full grade. Current acceptance: **0/61 definitive optimized, 0/61 provisional full, 0 reviewed reference; target >=55/61 unchanged.** 27/27 curve inputs, all 20 targeted records acquired, no outstanding identified FormIDs. Build with bundled locked TS 5.9.3 passed; Node 338/338, Python 52/52. Original grade report byte-identical; Windows clean install/<=5s acceptance still outstanding. No change to active knowledge release, approval, safety or state. No Phase 7.4.
+See [docs/archive/PHASE7.3-SUSTAINED-CHECKPOINT.md](docs/archive/PHASE7.3-SUSTAINED-CHECKPOINT.md) for updated master checklist, full methodology, source corroboration, numbers, blockers and Windows reproduction. User-approved primary metric is optimized legal ordinary-mod potential with existing legendary roll locked, sustained DPS at 100%; installed configuration is optional and separate. `npm run weapon:sustained -- CACHE ORIGINAL_EXPORT` scans 19 receiver and 8 magazine roots, calculates 24 isolated-reference and 36 complete-roll scenario candidates for the 10mm, with proposed local ceiling grades only. Native NPE loadout corroborates Fast Trigger and Reload co-occurrence. Two original rows have scoped locked-roll calculations (Executioner's/Vital and Quad/Last Shot); neither is a definitive or provisional full grade. Current acceptance: **0/61 definitive optimized, 0/61 provisional full, 0 reviewed reference; target >=55/61 unchanged.** 27/27 curve inputs, all 20 targeted records acquired, no outstanding identified FormIDs. Build with bundled locked TS 5.9.3 passed; Node 338/338, Python 52/52. Original grade report byte-identical; Windows clean install/<=5s acceptance still outstanding. No change to active knowledge release, approval, safety or state. No Phase 7.4.
 
 ### 2026-12-14 — Phase 7.3 expanded candidate checkpoint
 
-See [PHASE7.3-EXPANDED-CHECKPOINT.md](PHASE7.3-EXPANDED-CHECKPOINT.md) for implementation, evidence, reproducible commands, results and master checklist. `npm run weapon:expanded -- CACHE --acceptance ORIGINAL_EXPORT` evaluates the pinned cohort; `--general SUPPORTED_EXPORT` is the new candidate-only arbitrary supported-schema mode. Standalone `CACHE` produces reference comparisons. 105 scoped 10mm pairs per hypothesis; six pistol sensitivities; 398 Linux tests pass; old report unchanged. 2/61 scoped owned candidates, 0/61 definitive grades; independent calibration and complete legality/timing outstanding. Current increment Windows rerun pending. No production activation, no disposal changes, no Phase 7.4.
+See [docs/archive/PHASE7.3-EXPANDED-CHECKPOINT.md](docs/archive/PHASE7.3-EXPANDED-CHECKPOINT.md) for implementation, evidence, reproducible commands, results and master checklist. `npm run weapon:expanded -- CACHE --acceptance ORIGINAL_EXPORT` evaluates the pinned cohort; `--general SUPPORTED_EXPORT` is the new candidate-only arbitrary supported-schema mode. Standalone `CACHE` produces reference comparisons. 105 scoped 10mm pairs per hypothesis; six pistol sensitivities; 398 Linux tests pass; old report unchanged. 2/61 scoped owned candidates, 0/61 definitive grades; independent calibration and complete legality/timing outstanding. Current increment Windows rerun pending. No production activation, no disposal changes, no Phase 7.4.
 
 ### Phase 7.3 — Ballistic checkpoint (2026-12-14)
 
-See [PHASE7.3-BALLISTIC-CHECKPOINT.md](PHASE7.3-BALLISTIC-CHECKPOINT.md) for implementation, exact assumptions, coverage, tests, and Windows commands. Six additional ballistic primary-channel references and 3.1 observed-schema import support; 8 new scoped complete-roll rows plus 2 previous pistol rows, 0/61 definitive. 408/408 tests pass locally. Windows validation pending; no production grading promotion or Phase 7.4.
+See [docs/archive/PHASE7.3-BALLISTIC-CHECKPOINT.md](docs/archive/PHASE7.3-BALLISTIC-CHECKPOINT.md) for implementation, exact assumptions, coverage, tests, and Windows commands. Six additional ballistic primary-channel references and 3.1 observed-schema import support; 8 new scoped complete-roll rows plus 2 previous pistol rows, 0/61 definitive. 408/408 tests pass locally. Windows validation pending; no production grading promotion or Phase 7.4.
 
 ## Phase 7.3 — mechanical certification checkpoint
 
-See [PHASE7.3-CERTIFICATION-CHECKPOINT.md](PHASE7.3-CERTIFICATION-CHECKPOINT.md). Targeted 10mm attachment audit (70 roots, 111 requested created-object IDs), five exact missing native dependencies, and independent factorial stacking review (6,104 calculations). 434 Linux tests pass; prior unified and legacy reports unchanged. Actual COBJ acquisition and reviewed role benchmark pending; original coverage 35/61 scoped, 0/61 definitive (target 55/61). Future weapon optimizer unchanged. No Phase 7.4 or disposal policy change.
+See [docs/archive/PHASE7.3-CERTIFICATION-CHECKPOINT.md](docs/archive/PHASE7.3-CERTIFICATION-CHECKPOINT.md). Targeted 10mm attachment audit (70 roots, 111 requested created-object IDs), five exact missing native dependencies, and independent factorial stacking review (6,104 calculations). 434 Linux tests pass; prior unified and legacy reports unchanged. Actual COBJ acquisition and reviewed role benchmark pending; original coverage 35/61 scoped, 0/61 definitive (target 55/61). Future weapon optimizer unchanged. No Phase 7.4 or disposal policy change.

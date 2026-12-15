@@ -1,0 +1,62 @@
+{
+  "snapshotVersion": "1.7.28.16",
+  "verifiedManifestFiles": 21,
+  "cohorts": {
+    "acceptance": {
+      "mode": "acceptance",
+      "weaponRows": 61,
+      "rowsWithScopedCandidates": 38,
+      "remainingWithoutScopedCandidates": 23,
+      "byScope": {
+        "pistol": 2,
+        "ballistic": 9,
+        "specialized": 27
+      },
+      "definitiveOptimizedPotentialGrades": 0,
+      "definitiveInstalledGrades": 0,
+      "target": 55
+    },
+    "general": {
+      "mode": "general",
+      "weaponRows": 62,
+      "rowsWithScopedCandidates": 39,
+      "remainingWithoutScopedCandidates": 23,
+      "byScope": {
+        "pistol": 3,
+        "ballistic": 9,
+        "specialized": 27
+      },
+      "definitiveOptimizedPotentialGrades": 0,
+      "definitiveInstalledGrades": 0,
+      "target": null
+    }
+  },
+  "attachmentCounts": {
+    "locallyDecodedRoots": 58,
+    "recipeRecords": 62,
+    "rootsWithRecipeLinks": 61,
+    "uniqueCreatedObjects": 61,
+    "unresolvedLocalRoots": 3
+  },
+  "factorialCounts": {
+    "rolls": 8,
+    "factorialCases": 64,
+    "candidateCalculations": 7336,
+    "rollsWithCommonWinner": 6
+  },
+  "robustnessRecords": 917,
+  "nodeTestsPassed": 379,
+  "pythonTestsPassed": 63,
+  "totalTestsPassed": 442,
+  "priorWindowsCertificationParity": true,
+  "priorWindowsUnifiedAcceptanceParity": true,
+  "priorWindowsUnifiedGeneralParity": true,
+  "legacyInventoryGradingParity": true,
+  "linuxAcceptanceSeconds": 3.24,
+  "lockedWindowsCurrentIncrementValidated": false,
+  "approvedClaims": 0,
+  "approvedBenchmark": null,
+  "holdoutAgreement": null,
+  "productionEligible": false,
+  "grade": null
+}

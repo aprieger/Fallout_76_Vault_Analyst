@@ -15,13 +15,13 @@ TIMING={0,4,76}; NUMERIC=TIMING|{12,28,106}
 # Pinned xEdit enum: aim model, scope, sound, cosmetic, sneak-only properties.
 SAFE = SAFE | {22,*range(33,50),52,53,54,55,56,57,58,59,66,67,68,69,70,71,72,74,78,89,101,103,107,108,113,114}
 
-def choice(ix,mid,default,slot,ballistic=False,ammo=None,specialized=False,projectile=None):
+def choice(ix,mid,default,slot,ballistic=False,ammo=None,specialized=False,projectile=None,acquired_10mm=False,changed_layout=False):
     r=ix['omod'][mid]; out={'root':mid,'editorId':r['editorId'],'slot':slot,'rootHash':r['payloadSha256'],'operations':[],'blocker':None,'recordHashes':{}}
     try:
         need(not r['flags']&(4|16|256) and not r['editorId'].lower().startswith(('zzz','deprecated','testaudio') if ballistic else ('zzz',)),'retired_or_template_root')
         def slots(m):
             b=field(m,'DATA');return [fid(b,p) for p in range(24,24+4*u32(b,20),4)]
-        need(slots(r)==slots(ix['omod'][default]),'changed_child_slots')
+        need(changed_layout or slots(r)==slots(ix['omod'][default]),'changed_child_slots')
         def walk(id):
             need(id not in out['recordHashes'] and len(out['recordHashes'])<128,'repeated_or_excessive_include')
             m=ix['omod'][id];out['recordHashes'][id]=m['payloadSha256'];b=field(m,'DATA')
@@ -35,7 +35,15 @@ def choice(ix,mid,default,slot,ballistic=False,ammo=None,specialized=False,proje
                 need(curve=='00000000','linked_combat_curve:'+str(k))
                 if k in NUMERIC:
                     value=f32(b,p['offset']+12)
-                    need(ty==1 and ((k==106 and fn==2 and v2 in (0,v)) or (k==0 and (fn==0 or (ballistic and fn==2) or (specialized and fn==1)) and v2==0) or (specialized and k==4 and fn==0 and v2==0) or (k!=106 and fn==1 and v2==0)),'unsupported_numeric_operation:'+str(k))
+                    need(ty==1 and ((k==106 and fn==2 and v2 in (0,v)) or (k==0 and (fn==0 or (ballistic and fn==2) or ((specialized or acquired_10mm and id=='004709B1') and fn==1)) and v2==0) or (specialized and k==4 and fn==0 and v2==0) or (k!=106 and fn==1 and v2==0)),'unsupported_numeric_operation:'+str(k))
+                elif acquired_10mm and k==7 and id in ('0052441C','0052441D'):
+                    need(ty==1 and fn==1 and v==v2==0x3e800000,'unexpected bash operand');continue
+                elif acquired_10mm and k==61 and id in ('00470A07','00470A08'):
+                    need(ty==4 and fn==0 and v==0x4709B2 and v2==1,'unexpected Prime ammunition');value=v
+                elif acquired_10mm and k==80 and id in ('003C3457','001F6580'):
+                    need(ty==4 and fn==0 and v==({'003C3457':0x3E0B77,'001F6580':0x1F1C3C}[id]) and v2==1,'unexpected projectile override');value=v
+                elif acquired_10mm and k==94 and id in ('004709B1','006B90D2'):
+                    need(ty==6 and fn==2 and v==0x58D36 and v2==({'004709B1':0x42820000,'006B90D2':0x42480000}[id]),'unexpected Scorched operand');value=f32(b,p['offset']+16)
                 elif ballistic and k==61 and ty==4 and fn==0 and v==ammo and v2==1:
                     continue # same ammo as native default, no conversion
                 elif specialized and k==80 and ty==4 and fn==0 and v==projectile and v2==1:

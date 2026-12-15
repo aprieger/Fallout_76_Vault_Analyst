@@ -1,1 +1,0 @@
-Linux locked TypeScript 5.9.3 build passed. 356 Node and 52 Python tests passed. Ballistic acceptance repeat bytes identical; expanded acceptance bytes identical to Expanded checkpoint; legacy bytes identical to phase7.3.9. Actual v3.1 export parsed 62 weapon rows (aggregate only). 6790 arithmetic checks, max error 5.684341886080802e-14. Windows current increment pending.

@@ -18,8 +18,8 @@ def optional_id(r,tag):
     value=fid(bytes.fromhex(vals[0]['hex']))
     return value if value!='00000000' else None
 
-def audit(cache):
-    snaps,ix,_,archive=load_pinned_reference_cache(cache)
+def audit(cache,loaded=None):
+    snaps,ix,_,archive=loaded or load_pinned_reference_cache(cache)
     w=ix['weap'][WEAPON];need(w['editorId']=='10mm' and TARGET in id_array(w,'KWDA'),'Wrong weapon target')
     ts=templates(w);ds=[t for t in ts if t['default']];need(len(ds)==1,'Ambiguous factory')
     defaults={mod_data(ix['omod'][m['formId']])[2]:m['formId'] for m in ds[0]['includes']}

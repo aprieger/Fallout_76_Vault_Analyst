@@ -27,7 +27,7 @@ def validate_target(d):
 
 def pinned_index(cache, name):
     d=load(cache/f'{name}-{VERSION}.json')
-    baseline=json.loads((ROOT/'reports/handoff/acquisition.json').read_text(encoding='utf8'))
+    baseline=json.loads((ROOT/'evidence/handoff/acquisition.json').read_text(encoding='utf8'))
     need(d['snapshotSha256']==baseline['snapshots'][name.upper()]['snapshotSha256'] and d['inputSha256']==MASTER and d['observedClientVersion']==VERSION, 'Wrong original snapshot')
     return {r['formId']:r for r in d['records']}
 

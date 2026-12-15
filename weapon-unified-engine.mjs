@@ -1,6 +1,6 @@
 /** Aggregate disjoint sensitivity scopes without mixing benchmark populations or grading. */
 import {isDeepStrictEqual} from 'node:util';
-export function unifyReports(expanded,ballistic,specialized){
+export function unifyReports(expanded,ballistic,specialized,includeDetails=false){
  const reports=[['pistol',expanded],['ballistic',ballistic],['specialized',specialized]];
  const check=v=>{if(!v||typeof v!=='object')return;if(Object.hasOwn(v,'grade')&&v.grade!==null||Object.hasOwn(v,'productionEligible')&&v.productionEligible!==false)throw Error('Nested grade or production promotion');for(const child of Object.values(v))check(child);};for(const [,r] of reports)check(r);
  const versions=new Set(reports.map(([,r])=>JSON.stringify([r.snapshotVersion,r.sourceSha256,r.archiveSha256])));
@@ -15,7 +15,7 @@ export function unifyReports(expanded,ballistic,specialized){
   const population=c=>{const m=new Map();for(const g of c.groups)m.set(key(g),(m.get(key(g))??0)+g.count);return [...m.entries()].sort(([a],[b])=>a.localeCompare(b));};
   if(!cohorts.every(c=>isDeepStrictEqual(population(c),population(cohorts[0]))))throw Error('Different grouped inventory populations');
   const groups=population(cohorts[0]).map(([k,count])=>{const [equipmentId,level,effects]=JSON.parse(k);const results=[];for(const [i,[scope]] of reports.entries())for(const g of cohorts[i].groups.filter(x=>key(x)===k&&x.reason===null)){
-   const scenarios=g.scenarios??[g.result];results.push({scope,count:g.count,scenarios:scenarios.filter(Boolean).map(s=>({scenario:s.scenario??s.roll,alternatives:s.alternatives.map(a=>({hypothesis:a.hypothesis,best:a.best??a.bestEvaluatedCandidate??null}))}))});}
+   const scenarios=g.scenarios??[g.result];results.push({scope,count:g.count,scenarios:scenarios.filter(Boolean).map(s=>({scenario:s.scenario??s.roll,...(includeDetails?{inactiveEffects:s.inactiveEffects??[]}:{}),alternatives:s.alternatives.map(a=>({hypothesis:a.hypothesis,best:a.best??a.bestEvaluatedCandidate??null}))}))});}
    if(new Set(results.map(x=>x.scope)).size>1)throw Error('Double-counted scoped candidate rows');const scopedCount=results.reduce((a,b)=>a+b.count,0);if(scopedCount>count)throw Error('Invalid group counts');return {equipmentId,level,effects,count,scopedCount,results,grade:null,productionEligible:false};});
   const total=groups.reduce((a,g)=>a+g.count,0),scoped=groups.reduce((a,g)=>a+g.scopedCount,0);if(total!==cohorts[0].weaponRows)throw Error('Invalid population count');
   cohort={mode:cohorts[0].mode,weaponRows:total,rowsWithScopedCandidates:scoped,remainingWithoutScopedCandidates:total-scoped,byScope:Object.fromEntries(reports.map(([scope])=>[scope,groups.flatMap(g=>g.results).filter(r=>r.scope===scope).reduce((a,b)=>a+b.count,0)])),definitiveOptimizedPotentialGrades:0,definitiveInstalledGrades:0,target:cohorts[0].mode==='acceptance'?55:null,groups};

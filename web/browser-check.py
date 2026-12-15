@@ -3,6 +3,7 @@ import json, os, subprocess, tempfile, time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 root=Path(__file__).resolve().parent.parent
+(root/'reports/phase6').mkdir(parents=True,exist_ok=True)
 with tempfile.TemporaryDirectory() as temp:
     env=dict(os.environ, VAULT_DATA_DIR=temp, PORT='4176')
     server=subprocess.Popen(['node','web/server.mjs'],cwd=root,env=env)
