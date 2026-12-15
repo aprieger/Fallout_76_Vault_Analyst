@@ -1,0 +1,22 @@
+{
+  "mode": "acceptance",
+  "weaponRows": 61,
+  "rowsWithScopedCandidates": 2,
+  "definitiveOptimizedPotentialGrades": 0,
+  "definitiveInstalledGrades": 0,
+  "provisionalFullGrades": 0,
+  "reviewedReferenceGrades": 0,
+  "unsupportedRows": 59,
+  "target": 55,
+  "productionEligible": false,
+  "snapshotVersion": "1.7.28.16",
+  "referenceWeapons": 6,
+  "candidateEvaluations": 1680,
+  "counterfactuals": 10,
+  "nodeTests": 346,
+  "pythonTests": 52,
+  "windowsCurrentIncrement": "pending",
+  "legacyLinuxSeconds": 1.77,
+  "expandedLinuxSeconds": 1.37,
+  "approvedClaims": 0
+}

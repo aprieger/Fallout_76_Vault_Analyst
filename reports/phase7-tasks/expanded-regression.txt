@@ -1,0 +1,9 @@
+TypeScript 5.9.3
+Build PASS
+Node 346/346
+Python 52/52
+Legacy report byte-identical to phase7.3.9/inventory-grading.json
+Legacy Linux 1.77s
+Expanded Linux 1.37s
+Expanded repeat byte-identical
+Current Windows pending; prior 390/390 and 1.6658952s

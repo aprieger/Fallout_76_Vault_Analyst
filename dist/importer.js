@@ -10,8 +10,8 @@ export function parseInventory(text, catalog = [], importId = globalThis.crypto.
     if (new TextEncoder().encode(text).length > 25 * 1024 * 1024)
         throw Error('Export exceeds 25 MiB limit');
     const root = JSON.parse(text.replace(/^\uFEFF/, ''));
-    if (!obj(root) || root.modName !== 'Invent-O-Matic-Extractor' || String(root.version) !== '3.02' || !obj(root.characterInventories))
-        throw Error('Unsupported exporter/schema; expected Invent-O-Matic-Extractor 3.02');
+    if (!obj(root) || root.modName !== 'Invent-O-Matic-Extractor' || !['3.02', '3.1'].includes(String(root.version)) || !obj(root.characterInventories))
+        throw Error('Unsupported exporter/schema; expected Invent-O-Matic-Extractor 3.02 or 3.1');
     const items = [];
     const issues = [];
     const characters = [];
@@ -45,6 +45,12 @@ export function parseInventory(text, catalog = [], importId = globalThis.crypto.
                     warn('Invalid star count');
                 const flag = integer(row.filterFlag, 0);
                 let category = flag === null ? 'unknown' : categories[flag] ?? 'unknown';
+                // 3.1 observed flag 6 on a weapon. Require exact catalog identity; never globally mask flags.
+                if (String(root.version) === '3.1' && flag === 6) {
+                    const weaponMatch = matchEquipment(originalName ?? '', 'weapon', catalog, effectCatalog);
+                    if (weaponMatch.method === 'exact-or-normalized' && weaponMatch.status === 'matched')
+                        category = 'weapon';
+                }
                 if (category === 'unknown')
                     warn('Unknown category flag');
                 const identity = matchEquipment(originalName ?? '', category, catalog, effectCatalog);
@@ -113,5 +119,5 @@ export function parseInventory(text, catalog = [], importId = globalThis.crypto.
             }
         }
     }
-    return { importId, schemaVersion: 'iom-3.02-v1', exporterVersion: String(root.version), characters, items, issues };
+    return { importId, schemaVersion: String(root.version) === '3.1' ? 'iom-3.1-v1' : 'iom-3.02-v1', exporterVersion: String(root.version), characters, items, issues };
 }
