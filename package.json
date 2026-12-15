@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node generate-data.mjs && tsc && node validate-data.mjs",
-    "test": "node --test test.mjs knowledge.test.mjs evaluation.test.mjs optimization.test.mjs community.test.mjs cli-regression.test.mjs web/service.test.mjs phase7-foundation.test.mjs phase7-knowledge.test.mjs phase7-weapons.test.mjs phase7-research.test.mjs phase7-observations.test.mjs phase7-reference.test.mjs phase7-base-reference.test.mjs phase7-effect-reference.test.mjs phase7-inventory-grading.test.mjs phase7-potential.test.mjs phase7-sustained.test.mjs phase7-expanded.test.mjs phase7-ballistic.test.mjs phase7-specialized.test.mjs",
+    "test": "node --test test.mjs knowledge.test.mjs evaluation.test.mjs optimization.test.mjs community.test.mjs cli-regression.test.mjs web/service.test.mjs phase7-foundation.test.mjs phase7-knowledge.test.mjs phase7-weapons.test.mjs phase7-research.test.mjs phase7-observations.test.mjs phase7-reference.test.mjs phase7-base-reference.test.mjs phase7-effect-reference.test.mjs phase7-inventory-grading.test.mjs phase7-potential.test.mjs phase7-sustained.test.mjs phase7-expanded.test.mjs phase7-ballistic.test.mjs phase7-specialized.test.mjs phase7-certification.test.mjs",
     "import": "node cli.mjs",
     "coverage": "node coverage.mjs",
     "evaluate": "node evaluate.mjs",
@@ -30,7 +30,8 @@
     "weapon:expanded": "node weapon-expanded.mjs",
     "weapon:ballistic": "node weapon-ballistic.mjs",
     "weapon:specialized": "node weapon-specialized.mjs",
-    "weapon:unified": "node weapon-unified.mjs"
+    "weapon:unified": "node weapon-unified.mjs",
+    "weapon:certification": "node weapon-certification.mjs"
   },
   "devDependencies": {
     "typescript": "^5.8.3"

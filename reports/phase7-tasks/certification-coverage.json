@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "snapshotVersion": "1.7.28.16",
+  "originalWeaponRows": 61,
+  "scopedCompleteRollRows": 35,
+  "generalScopedRows": 36,
+  "generalWeaponRows": 62,
+  "remainingWithoutScoped": 26,
+  "definitiveOptimizedPotentialGrades": 0,
+  "definitiveInstalledGrades": 0,
+  "provisionalFullGrades": 0,
+  "reviewedReferenceGrades": 0,
+  "approvedClaims": 0,
+  "pendingClaimPopulation": 41,
+  "target": 55,
+  "legalityAudit": {
+    "activeOrFactoryRoots": 61,
+    "createdObjectTargets": 111,
+    "factoryRoots": 7,
+    "multipleTargetRoots": 9,
+    "roots": 70
+  },
+  "factorial": {
+    "rolls": 8,
+    "factorialCases": 64,
+    "candidateCalculations": 6104,
+    "rollsWithCommonWinner": 6
+  },
+  "independentDpsChecks": 6104,
+  "maxAbsoluteDpsError": 5.684341886080802e-14,
+  "nodeTests": 374,
+  "pythonTests": 60,
+  "productionEligible": false,
+  "actualCobjAcquisition": "pending",
+  "windowsValidation": "pending-new-checkpoint",
+  "linuxSeconds": {
+    "unifiedAcceptance": 1.95,
+    "unifiedGeneral": 1.86,
+    "factorialReview": 1.1
+  }
+}

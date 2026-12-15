@@ -163,3 +163,7 @@ See [PHASE7.3-EXPANDED-CHECKPOINT.md](PHASE7.3-EXPANDED-CHECKPOINT.md) for imple
 ### Phase 7.3 — Ballistic checkpoint (2026-12-14)
 
 See [PHASE7.3-BALLISTIC-CHECKPOINT.md](PHASE7.3-BALLISTIC-CHECKPOINT.md) for implementation, exact assumptions, coverage, tests, and Windows commands. Six additional ballistic primary-channel references and 3.1 observed-schema import support; 8 new scoped complete-roll rows plus 2 previous pistol rows, 0/61 definitive. 408/408 tests pass locally. Windows validation pending; no production grading promotion or Phase 7.4.
+
+## Phase 7.3 — mechanical certification checkpoint
+
+See [PHASE7.3-CERTIFICATION-CHECKPOINT.md](PHASE7.3-CERTIFICATION-CHECKPOINT.md). Targeted 10mm attachment audit (70 roots, 111 requested created-object IDs), five exact missing native dependencies, and independent factorial stacking review (6,104 calculations). 434 Linux tests pass; prior unified and legacy reports unchanged. Actual COBJ acquisition and reviewed role benchmark pending; original coverage 35/61 scoped, 0/61 definitive (target 55/61). Future weapon optimizer unchanged. No Phase 7.4 or disposal policy change.

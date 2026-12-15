@@ -78,8 +78,8 @@ def unpack_record(raw, flags):
     return out
 
 
-def scan(path, selected=TYPES, exact_records=None):
-    """Optional exact (type, FormID integer) selection; still scan all headers."""
+def scan(path, selected=TYPES, exact_records=None, record_filter=None):
+    """Optional exact selection or field predicate; retain only matching records."""
     if exact_records is not None:
         if not exact_records or any(t not in selected or not 0 < i <= 0xffffffff for t,i in exact_records):
             raise ValueError("Invalid exact record selection")
@@ -115,15 +115,19 @@ def scan(path, selected=TYPES, exact_records=None):
                     continue
                 # Unselected records are bounded by the enclosing file/group sizes.
                 # Limit retained records independently of the number traversed.
+                if size > MAX_RECORD or not form:
+                    raise ValueError('Oversized or invalid selected record')
+                raw = unpack_record(exact(f, size), flags)
+                sub = fields(raw)
+                if record_filter is not None and not record_filter(tag, form, sub):
+                    continue
                 if len(records) >= MAX_RECORDS:
                     raise ValueError('Selected record count limit exceeded; extract fewer record types')
-                if size > MAX_RECORD or not form or form in seen:
-                    raise ValueError('Oversized or duplicate selected record')
+                if form in seen:
+                    raise ValueError('Duplicate selected record')
                 seen.add(form)
-                raw = unpack_record(exact(f, size), flags)
                 selected_bytes += len(raw)
                 if selected_bytes > 48*1024*1024: raise ValueError('Selected payload budget exceeded; extract fewer record types')
-                sub = fields(raw)
                 ids = [bytes.fromhex(x['hex']).rstrip(b'\0').decode('utf-8', errors='replace') for x in sub if x['tag']=='EDID']
                 records.append({'type':tag,'formId':f'{form:08X}', 'editorId':ids[0] if len(ids)==1 else None,
                     'flags':flags,'payloadSha256':digest(raw),'fields':sub})

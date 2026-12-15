@@ -51,3 +51,7 @@ Use `extract-targeted --esm PATH --version FOUR_PART_VERSION --records TYPE:FORM
 ### Third targeted batch: explosion payload curves
 
 Use `reference_targets.py CACHE FIRST_JSON --followup SECOND_JSON --explosions THIRD_JSON` to validate the three exact returned snapshots and resolve explosion payload curve inputs against the pinned archive. The output is research-only: no implicit combination of static/curve damage, no grade or DPS, and no assumption that a named template uses its base ammunition projectile. Bunker Buster has an explicit alternate projectile reference. The next extraction is limited to `AVIF:00097341 AVIF:00919EE2 PROJ:0006FEB0` using the existing `extract-targeted` CLI. Preserve raw snapshots privately; never commit them.
+
+## 10mm legality evidence — targeted recipe output search
+
+See [certification checkpoint](../../PHASE7.3-CERTIFICATION-CHECKPOINT.md) for the pinned version/hash, Windows script `extract-10mm-recipes.ps1`, exact output selection and separate five-record dependency request. No bulk COBJ export. `reference_legality.py CACHE --review RECIPE_JSON` produces unreviewed recipe linkage evidence only. Recipe linkage is not full attachment legality, player recipe ownership or permission to score.
