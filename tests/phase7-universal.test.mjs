@@ -40,3 +40,8 @@ test('one unmodeled legal configuration blocks optimized grade even with a stron
 test('native approval binds exact mods, roll, level and patch; synthetic evidence cannot satisfy real gate',()=>{const f=fixture();assert.equal(matchesReviewedNativeReference(f.other,f.legal,[f.native],SYNTHETIC_PATCH,true),true);assert.equal(matchesReviewedNativeReference(f.other,f.legal,[f.native],SYNTHETIC_PATCH),false);for(const r of [{...f.other,level:45},{...f.other,installedModIds:['fo76:omod:00000002']},{...f.other,effects:[{slot:1,effectId:'effect-other'}]}])assert.equal(matchesReviewedNativeReference(r,f.legal,[f.native],SYNTHETIC_PATCH,true),false);f.other.installedModIds=['unregistered-mod'];assert.throws(()=>validateKnowledgeBundle(f.bundle,f.registry,'synthetic'));});
 
 test('population review binds actual ordinary modifications, not only reused IDs',()=>{const f=fixture(),prior=f.completeness.rationale;assert.notEqual(optimizedPopulationBinding(f.ref,[f.ref,{...f.other,installedModIds:['fo76:omod:00000002']}],SYNTHETIC_PATCH,reviewedReferencePlanBinding(f.plan)),prior);});
+
+test('complete reviewed raw optimum survives absent benchmark without yielding a grade',()=>{
+ const f=fixture();f.bundle.benchmarks.records=[];const r=createSyntheticReferenceEvaluator(f.bundle,f.registry,AS_OF,f.plan).evaluateOptimized(f.ref,SYNTHETIC_PATCH,f.reviewId);
+ assert.equal(r.completeMechanics,true);assert.equal(r.certifiedLegalOptimum,1500);assert.equal(r.assessment.grade,null);assert.equal(r.complete,false);assert.ok(r.optimumEvidenceIds.includes(f.completeness.id));
+});

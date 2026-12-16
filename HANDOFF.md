@@ -1,6 +1,34 @@
 # Next-chat handoff — Vault Analyst
 
-> **Latest Phase 7.3 increment — December 15, 2026:** [Universal weapon registry and reviewed optimized-potential bridge](docs/PHASE7.3-UNIVERSAL.md). Full pinned WEAP (1,612) and OMOD (13,274) discovery independent of inventory; dynamic exact-level reference and modifier queries; reusable ordinary-slot search and reviewed locked-roll optimization bridge. 456 tests pass (388 Node + 68 Python), exact historical Windows JSON parity; 38/61 original scoped, 39/62 general scoped, 0 definitive grades. Actual legal graph integration, obtainable catalog classification, real benchmark/holdout and Windows smoke validation remain open. No production activation or disposal changes.
+> **Current Phase 7.3 — native optimizer integration (December 15, 2026):** Real native graphs now execute through the shared ordinary-mod optimizer without an inventory file. 10mm: 61 recipe-linked roots, 1,693,440 combinations represented by 1,386 arithmetic groups, 1,354,752 fully modeled for standard and Quad/Last Shot under declared hypotheses; Handmade L45: 58 roots, 493,920 combinations, 86,240 fully modeled. No reviewed legal optimum or definitive grade. Reviewed raw DPS optimum is now separate from benchmark availability. See HANDOFF.md and [independent calibration protocol](docs/WEAPON-CALIBRATION.md). Linux locked build and 465 tests pass; historical continuation JSON unchanged. Original cohort 38/61 scoped, 0/61 certified, 0/61 graded; newer cohort 39/62 scoped. No production activation or safety changes.
+
+
+## Current functional handoff — native graph to shared optimizer
+
+- `tools/game-data/native_optimizer.py` pins the native cache, resolves exact base identity/level, joins recipe-linked roots and native slot topology, preserves template and unknown applicability evidence. `native-optimizer-engine.mjs` uses the existing shared search, grouping only scenario-specific arithmetic-equivalent roots (with exact multiplicities), and reports conditional candidates separately from reviewed legality. No inventory input required.
+- 10mm standard: modeled maximum across eight declared corners 336.1714–341.6030 DPS; Quad/Last Shot 467.7183–483.3682, no common winner. Quad/Rapid/Swift: 376,320 modeled combinations, 495.7340–543.6591 DPS. These bounds apply only to fully modeled groups at fixed damage/cadence and stated capacity/reload/Last Shot intervals, never to missing mechanics or actual legal optimum. Two reflex sights conditionally modeled, Recon unresolved. 62 recipes (58 no CTDA, four with CTDA); eight exact unconditional noninherited template traces, six complete seven-slot traces representing four distinct root sets. Recipe presence and template co-occurrence are not legal approval.
+- Handmade L45 plain: shared graph/cycle path, 308 groups, 86,240/493,920 modeled, candidate maximum 363.8109 DPS. Unsupported auto timing, projectile and ammo conversion roots remain explicit. No extrapolation of 10mm-specific automatic cadence or legendary models to Handmade.
+- `evaluateOptimized()` now separates reviewed complete legal optimum from benchmark availability. Real reviewed CLI abstains on the active unconfirmed release. No new approved claim, benchmark, grade, or publication. Installed performance remains null independently. [Calibration design](docs/WEAPON-CALIBRATION.md): 16 proposed calibration and 24 held-out locks in disjoint families; independently screen legality and freeze before labels; no measurement yet. 85% exact / 95% within-one thresholds retained.
+- Next critical task: resolve the 14 untargeted nonappearance active headers and prove the relevance/exclusions of 294 appearance headers, resolve FNAM and actual recipe/slot compatibility; trace Recon ENCH 00185922 -> MGEF 00185923 script `ReconScopeEquippedEffectScript` (SPEL 00184D85, QUST 000A07F3, KYWD 0017E5C2), plus default PROJ 0001F277 if material. Use targeted existing evidence first, not wholesale extraction. Independently corroborate timing, capacity, reload and effect interactions; establish a reviewed legal optimum before grading. Do not treat grouped candidate counts as legal configurations. Do not broaden registry tooling before finishing this slice.
+- Locked TypeScript 5.9.3 build, 397 Node +68 Python tests pass. Three historical continuation JSON outputs exactly equal prior validated outputs. Native reference CLI queries 2.33–2.89 seconds on Linux (not complete acceptance grading timing). Windows and browser smoke outstanding. Preserve private/cache locally; no remote push, Phase 7.4, or disposal policy changes.
+
+Windows reproduction (PowerShell, after restoring pinned cache):
+
+```powershell
+npm ci
+npm run build
+npm test
+py -3 -m unittest discover -s tools/game-data -v
+$cache = Join-Path (Get-Location) 'knowledge-cache'
+node weapon-certification.mjs $cache --optimize 00004822 45
+node weapon-certification.mjs $cache --optimize 00004822 45 effect:w:1:quad effect:w:2:last-shot
+node weapon-certification.mjs $cache --optimize 00113854 45
+node weapon-certification.mjs --reviewed weapon:10mm-pistol 45 scenario:exploration optimization:10mm effect:w:1:quad effect:w:2:last-shot
+```
+
+The last command deliberately abstains until the active release has a confirmed patch and reviewed exact population/scenario/model/benchmark; example scenario/optimization IDs are not approved production records. Keep outputs local and ignored; do not modify active release flags to obtain a grade.
+
+> **Prior Universal checkpoint — December 15, 2026:** [Universal weapon registry and reviewed optimized-potential bridge](docs/PHASE7.3-UNIVERSAL.md). Full pinned WEAP (1,612) and OMOD (13,274) discovery independent of inventory; dynamic exact-level reference and modifier queries; reusable ordinary-slot search and reviewed locked-roll optimization bridge. 456 tests pass (388 Node + 68 Python), exact historical Windows JSON parity; 38/61 original scoped, 39/62 general scoped, 0 definitive grades. Actual legal graph integration, obtainable catalog classification, real benchmark/holdout and Windows smoke validation remain open. No production activation or disposal changes.
 
 
 > **Latest checkpoint — December 15, 2026:** Phase 7.3 continuation (38/61 original and 39/62 general scoped rolls; 0 definitive grades) passed Windows validation: 379 Node + 63 Python tests, clean locked install and build, 2.317-second acceptance run. Repository maintenance has now separated source, evidence, test fixtures and historical docs; the cleaned build passes the same 442 tests on Linux with TypeScript 5.9.3, and all three continuation outputs exactly match the supplied Windows JSON. See [repository cleanup](docs/REPOSITORY-CLEANUP.md) and [continuation report](docs/archive/PHASE7.3-CONTINUATION.md). The cleaned layout still needs a Windows smoke run. No change to grading, release, safety, or phase scope. Earlier checkpoint statements below are historical.

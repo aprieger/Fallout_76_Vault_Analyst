@@ -16,7 +16,7 @@ export interface SearchResult {visited:number;legal:number;illegal:number;unreso
 /** Search graph ordered parent-before-child. An absent/inactive slot is not an
  * empty installed mod. Unknown legality and unknown cycle inputs both block
  * completeness. The caller must separately review graph population/semantics. */
-export function searchOrdinaryConfigurations(lock:LockedWeapon,graph:OrdinaryGraph,legal:(lock:LockedWeapon,config:Readonly<Record<string,string|null>>)=>boolean|null,cycle:(lock:LockedWeapon,config:Readonly<Record<string,string|null>>)=>WeaponCycle|null,limit=100000):SearchResult{
+export function searchOrdinaryConfigurations(lock:LockedWeapon,graph:OrdinaryGraph,legal:(lock:LockedWeapon,config:Readonly<Record<string,string|null>>)=>boolean|null,cycle:(lock:LockedWeapon,config:Readonly<Record<string,string|null>>)=>WeaponCycle|null,limit=100000,onUnresolved?:(lock:LockedWeapon,config:Readonly<Record<string,string|null>>)=>void):SearchResult{
  validateLockedWeapon(lock);assertSafeJson(graph);requireValid(Number.isSafeInteger(limit)&&limit>0&&limit<=1000000&&strings(graph.rootSlots)&&Array.isArray(graph.slots)&&graph.slots.length<=64&&strings(graph.slots.map(s=>s.id)),'Invalid graph or search limit');
  const positions=new Map(graph.slots.map((s,i)=>[s.id,i]));requireValid(graph.rootSlots.every(s=>positions.has(s)),'Unknown root slot');
  const allMods=graph.slots.flatMap(s=>s.options.filter(o=>o.modId!==null).map(o=>o.modId!));requireValid(strings(allMods),'Duplicate or invalid mod IDs');
@@ -33,7 +33,7 @@ export function searchOrdinaryConfigurations(lock:LockedWeapon,graph:OrdinaryGra
   if(i===g.slots.length){
    if(out.visited===limit){out.truncated=true;return;}out.visited++;
    const verdict=legal(structuredClone(fixed),structuredClone(cfg));requireValid(verdict===true||verdict===false||verdict===null,'Invalid legality verdict');
-   if(verdict===false){out.illegal++;return;}if(verdict===null){out.unresolvedLegality++;return;}out.legal++;
+   if(verdict===false){out.illegal++;return;}if(verdict===null){out.unresolvedLegality++;onUnresolved?.(structuredClone(fixed),structuredClone(cfg));return;}out.legal++;
    const model=cycle(structuredClone(fixed),structuredClone(cfg));if(model===null){out.unresolvedMechanics++;return;}
    const value=candidateCycleDps(model);
    if(out.bestEvaluatedDps===null||value>out.bestEvaluatedDps){out.bestEvaluatedDps=value;out.winners=[structuredClone(cfg)];}else if(value===out.bestEvaluatedDps)out.winners.push(structuredClone(cfg));return;

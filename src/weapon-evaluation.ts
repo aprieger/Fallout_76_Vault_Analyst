@@ -72,7 +72,7 @@ function createReferenceEvaluator(bundle:KnowledgeBundle,registry:CatalogRegistr
  }
  const legal=(ref:ReferenceConfiguration)=>legality(ref).status;
  const evidenceClosure=(ids:string[]):string[]=>{const visited=new Set<string>();const visit=(id:string)=>{if(visited.has(id))return;visited.add(id);for(const dep of current.get(id)?.dependencyIds??[])visit(dep);};ids.forEach(visit);return ordered([...visited]);};
- function evaluate(referenceId:string,metrics?:Map<string,number>):GradeAssessment {
+ function evaluate(referenceId:string,metrics?:Map<string,number>,rawEvidence?:Map<string,string[]>):GradeAssessment {
   if(!planApproved)return unknown('Exact theoretical reference plan is not reviewed');
   const ref=b.benchmarks.references.find(x=>x.id===referenceId);if(!ref)return unknown('Unknown reference');
   if(!scenario||!scenario.evidenceIds.every(x=>current.has(x))||legal(ref)!==true)return unknown('Reference legality or scenario unresolved');
@@ -97,10 +97,6 @@ function createReferenceEvaluator(bundle:KnowledgeBundle,registry:CatalogRegistr
   };
   const criteria:Criterion[]=p.criteria.map(c=>{
    const fail:Criterion={id:c.metric,weight:c.weight,critical:c.critical,applicable:true,range:null,status:'unknown',evidenceIds:[],sourceIds:[],ruleIds:[],assumptions:[]};
-   const benchmark=selectReviewedBenchmark(b,r,{category:'weapon',roleId:p.roleId,levelMin:p.levelMin,levelMax:p.levelMax,equipmentSlot:null,scenarioId:p.scenarioId,metric:c.metric,methodologyId:p.methodologyId},asOf,patch,mode);
-   if(!benchmark)return {...fail,assumptions:['Exact-context benchmark unavailable']};
-   const lower=b.benchmarks.references.find(x=>x.id===benchmark.lowerReferenceId),upper=b.benchmarks.references.find(x=>x.id===benchmark.upperReferenceId);
-   if(!lower||!upper||legal(lower)!==true||legal(upper)!==true)return {...fail,assumptions:['Benchmark anchor compatibility or legality unresolved']};
    let result:ReturnType<typeof getStat>;
    if(c.metric==='sustained_dps'&&p.cycleModel){
     const cycle:Record<string,unknown>={kind:p.cycleModel};const evidenceIds:string[]=[],ruleIds:string[]=[];
@@ -109,6 +105,11 @@ function createReferenceEvaluator(bundle:KnowledgeBundle,registry:CatalogRegistr
    }else result=getStat(c.metric);
    if(!result)return {...fail,assumptions:['Complete metric or effect handling unresolved: '+c.metric]};
    metrics?.set(c.metric,result.value);
+   rawEvidence?.set(c.metric,evidenceClosure([...result.evidenceIds,...legality(ref).evidenceIds,...scenario.evidenceIds]));
+   const benchmark=selectReviewedBenchmark(b,r,{category:'weapon',roleId:p.roleId,levelMin:p.levelMin,levelMax:p.levelMax,equipmentSlot:null,scenarioId:p.scenarioId,metric:c.metric,methodologyId:p.methodologyId},asOf,patch,mode);
+   if(!benchmark)return {...fail,assumptions:['Exact-context benchmark unavailable']};
+   const lower=b.benchmarks.references.find(x=>x.id===benchmark.lowerReferenceId),upper=b.benchmarks.references.find(x=>x.id===benchmark.upperReferenceId);
+   if(!lower||!upper||legal(lower)!==true||legal(upper)!==true)return {...fail,assumptions:['Benchmark anchor compatibility or legality unresolved']};
    const score=normalizeMetric(result.value,result.unit,benchmark,{contextId:p.scenarioId,methodologyId:p.methodologyId,gameVersion:patch!});
    const evidenceIds=evidenceClosure([...result.evidenceIds,...benchmark.evidenceIds,...legality(ref).evidenceIds,...legality(lower).evidenceIds,...legality(upper).evidenceIds,...scenario.evidenceIds]);
    return {...fail,status:'verified',range:{minimum:score,maximum:score},evidenceIds,sourceIds:ordered(evidenceIds.flatMap(id=>current.get(id)?.sourceIds??[])),ruleIds:result.ruleIds,assumptions:[...scenario.assumptions,modeLabel+' reference: '+ref.id,modeLabel+' context: '+canonicalJson(p.context),...(c.metric==='sustained_dps'?['Candidate cycle-average timing: '+p.cycleModel]:[])]};
@@ -136,7 +137,7 @@ function createReferenceEvaluator(bundle:KnowledgeBundle,registry:CatalogRegistr
   * Raw DPS, not normalized score, selects the winner. */
  function evaluateOptimized(lock:LockedWeapon,targetVersion:string|null,populationReviewId:string){
   const key=lockedWeaponKey(lock);const refs=b.benchmarks.references.filter(ref=>lockedWeaponKey(ref)===key).sort((a,z)=>a.id.localeCompare(z.id));
-  const fail=(reason:string)=>({assessment:unknown(reason),bestEvaluatedDps:null as number|null,winnerReferenceIds:[] as string[],candidateCount:refs.length,complete:false});
+  const fail=(reason:string)=>({assessment:unknown(reason),bestEvaluatedDps:null as number|null,certifiedLegalOptimum:null as number|null,completeMechanics:false,optimumEvidenceIds:[] as string[],winnerReferenceIds:[] as string[],candidateCount:refs.length,complete:false});
   if(targetVersion===null||targetVersion!==patch||!planApproved)return fail('Optimized evaluation patch or plan unresolved');
   if(p.criteria.length!==1||p.criteria[0].metric!=='sustained_dps'||p.criteria[0].weight!==100||!p.criteria[0].critical||!p.cycleModel)return fail('Optimized potential requires sustained DPS as sole critical metric');
   if(!refs.length)return fail('No exact locked-roll references');
@@ -145,23 +146,28 @@ function createReferenceEvaluator(bundle:KnowledgeBundle,registry:CatalogRegistr
   if(!review||review.assumptions.filter(a=>a.startsWith('optimized-population-v1:')).length!==1||!review.assumptions.includes(binding)||!review.evidenceIds.every(x=>current.has(x)))return fail('Complete legal optimization population not reviewed');
   const completeness=review.evidenceIds.map(id=>current.get(id)!).filter(c=>c.property==='optimization_population_complete'&&c.value===true&&c.rationale===binding&&c.subjectId===lock.equipmentId&&b.claims.scopes.some(s=>s.id===c.scopeId&&s.contextId===review.id&&s.roleId===p.roleId&&refs.some(ref=>ref.id===s.referenceId)));
   if(completeness.length!==1||!refs.every(ref=>evidenceClosure(completeness[0].dependencyIds).includes(ref.legalityClaimId)))return fail('Complete optimization population claim or legality dependencies missing');
-  const benchmark=selectReviewedBenchmark(b,r,{category:'weapon',roleId:p.roleId,levelMin:p.levelMin,levelMax:p.levelMax,equipmentSlot:null,scenarioId:p.scenarioId,metric:'sustained_dps',methodologyId:p.methodologyId},asOf,patch,mode);
-  if(!benchmark||benchmark.direction!=='higher')return fail('Independent higher-is-better DPS benchmark unavailable');
-  // Calibration anchors must not be selected from the target's exact roll.
-  if(refs.some(ref=>[benchmark.lowerReferenceId,benchmark.upperReferenceId].includes(ref.id)))return fail('Optimization candidates overlap benchmark anchors');
-  if(mode==='production'){
-   const anchors=b.benchmarks.references.filter(ref=>[benchmark.lowerReferenceId,benchmark.upperReferenceId].includes(ref.id));
-   const masters=new Set([...refs,...anchors].map(ref=>reviewedNativeReferenceMaster(ref,current.get(ref.legalityClaimId),b.sources.records,patch)));
-   if(anchors.length!==2||masters.size!==1||masters.has(null))return fail('Candidate and benchmark references lack a common reviewed native master');
-  }
-  const evaluated=refs.map(ref=>{const metrics=new Map<string,number>();const assessment=evaluate(ref.id,metrics);return {ref,assessment,dps:metrics.get('sustained_dps')??null};});
-  const supported=evaluated.filter(x=>x.dps!==null&&x.assessment.status==='verified'&&x.assessment.grade!==null);
+  // The complete reviewed legal optimum is independent of normalization.
+  const masters=new Set(refs.map(ref=>reviewedNativeReferenceMaster(ref,current.get(ref.legalityClaimId),b.sources.records,patch)));
+  if(mode==='production'&&(masters.size!==1||masters.has(null)))return fail('Candidates lack a common reviewed native master');
+  const evaluated=refs.map(ref=>{const metrics=new Map<string,number>(),rawEvidence=new Map<string,string[]>();const assessment=evaluate(ref.id,metrics,rawEvidence);return {ref,assessment,dps:metrics.get('sustained_dps')??null,evidenceIds:rawEvidence.get('sustained_dps')??[]};});
+  const supported=evaluated.filter(x=>x.dps!==null);
   if(!supported.length)return fail('No fully reviewed candidate');
   const best=Math.max(...supported.map(x=>x.dps!));const winners=supported.filter(x=>x.dps===best);const winnerReferenceIds=winners.map(x=>x.ref.id);
   if(supported.length!==refs.length)return {...fail('Legal candidate mechanics or grade unresolved'),bestEvaluatedDps:best,winnerReferenceIds};
-  const evidenceIds=evidenceClosure([...review.evidenceIds,...supported.flatMap(x=>x.assessment.evidenceIds)]);
+  const optimumEvidenceIds=evidenceClosure([...review.evidenceIds,...supported.flatMap(x=>x.evidenceIds)]);
+  const optimum={...fail('Independent higher-is-better DPS benchmark unavailable'),bestEvaluatedDps:best,certifiedLegalOptimum:best,completeMechanics:true,optimumEvidenceIds,winnerReferenceIds};
+  const benchmark=selectReviewedBenchmark(b,r,{category:'weapon',roleId:p.roleId,levelMin:p.levelMin,levelMax:p.levelMax,equipmentSlot:null,scenarioId:p.scenarioId,metric:'sustained_dps',methodologyId:p.methodologyId},asOf,patch,mode);
+  if(!benchmark||benchmark.direction!=='higher')return optimum;
+  if(refs.some(ref=>[benchmark.lowerReferenceId,benchmark.upperReferenceId].includes(ref.id)))return {...optimum,assessment:unknown('Optimization candidates overlap benchmark anchors')};
+  if(mode==='production'){
+   const anchors=b.benchmarks.references.filter(ref=>[benchmark.lowerReferenceId,benchmark.upperReferenceId].includes(ref.id));
+   const anchorMasters=new Set([...masters,...anchors.map(ref=>reviewedNativeReferenceMaster(ref,current.get(ref.legalityClaimId),b.sources.records,patch))]);
+   if(anchors.length!==2||anchorMasters.size!==1||anchorMasters.has(null))return {...optimum,assessment:unknown('Candidate and benchmark references lack a common reviewed native master')};
+  }
+  if(supported.some(x=>x.assessment.status!=='verified'||x.assessment.grade===null))return {...optimum,assessment:unknown('Legal optimum available; reviewed grade unresolved')};
+  const evidenceIds=evidenceClosure([...optimumEvidenceIds,...supported.flatMap(x=>x.assessment.evidenceIds)]);
   const assessment={...winners[0].assessment,evidenceIds,sourceIds:ordered(evidenceIds.flatMap(id=>current.get(id)?.sourceIds??[])),assumptions:[...winners[0].assessment.assumptions,binding,'Reviewed complete legal ordinary-mod population; legendary roll locked']};
-  return {assessment,bestEvaluatedDps:best,winnerReferenceIds,candidateCount:refs.length,complete:true};
+  return {...optimum,assessment,complete:true};
  }
  return {evaluate:(referenceId:string)=>evaluate(referenceId),compare,evaluateOwned,evaluateOptimized};
 }
