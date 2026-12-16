@@ -22,3 +22,29 @@ export function matchesNativeDefault(ref:{equipmentId:string;level:number;varian
  return expected!==null&&ref.variantId===null&&Array.isArray(ref.intrinsicMechanicIds)&&ref.intrinsicMechanicIds.length===0&&Array.isArray(ref.installedModIds)&&
   ref.installedModIds.length===expected.length&&expected.every((id,i)=>ref.installedModIds[i]===id);
 }
+
+/** Explicit opt-in attestation for a non-default native reference. The existing
+ * approved source/claim/patch validator remains the trust boundary; the
+ * attestation binds the exact configuration and master, not just a FormID.
+ * It does not prove the reviewer's interpretation of the native data. */
+import {canonicalJson} from './snapshot-evaluation.js';
+import type {ReferenceConfiguration,ReviewedClaim,EvidenceSource} from './knowledge-claims.js';
+export function nativeConfigurationReviewBinding(ref:ReferenceConfiguration,version:string,masterSha256:string):string{
+ return 'native-configuration-v1:'+canonicalJson([version,masterSha256,ref.id,ref.equipmentId,ref.level,ref.variantId,ref.installedModIds,ref.intrinsicMechanicIds,ref.effects]);
+}
+export function reviewedNativeReferenceMaster(ref:ReferenceConfiguration,claim:ReviewedClaim|undefined,sources:readonly EvidenceSource[],version:string,synthetic=false):string|null{
+ if(!claim||claim.id!==ref.legalityClaimId||claim.gameVersion!==version||claim.subjectId!==ref.equipmentId||claim.property!=='configuration_legal'||claim.value!==true||claim.status!=='verified'||claim.reviewStatus!=='approved')return null;
+ const masters=new Set<string>();
+ if(!synthetic&&matchesNativeDefault(ref,version)&&sources.some(s=>s.id===NATIVE_REFERENCE_SOURCE_ID&&claim.sourceIds.includes(s.id)&&s.kind==='permitted_game_data'&&!s.synthetic&&s.gameVersion===version&&s.reviewStatus==='approved'&&s.methodology.includes(NATIVE_REFERENCE_SOURCE_HASH)))masters.add(NATIVE_REFERENCE_SOURCE_HASH);
+ // Intrinsic models are not yet represented in the mechanical evaluator. Do
+ // not relax this constraint merely to enable named variants.
+ if(ref.intrinsicMechanicIds.length||!ref.installedModIds.every(m=>/^fo76:omod:[0-9A-F]{8}$/.test(m)))return null;
+ for(const s of sources){
+  const m=/^native-reference-snapshot-v1:([0-9a-f]{64})$/.exec(s.methodology);
+  if(m&&s.kind==='permitted_game_data'&&s.synthetic===synthetic&&s.gameVersion===version&&s.reviewStatus==='approved'&&claim.sourceIds.includes(s.id)&&claim.rationale===nativeConfigurationReviewBinding(ref,version,m[1]))masters.add(m[1]);
+ }
+ return masters.size===1?[...masters][0]:null;
+}
+export function matchesReviewedNativeReference(ref:ReferenceConfiguration,claim:ReviewedClaim|undefined,sources:readonly EvidenceSource[],version:string,synthetic=false):boolean{
+ return reviewedNativeReferenceMaster(ref,claim,sources,version,synthetic)!==null;
+}

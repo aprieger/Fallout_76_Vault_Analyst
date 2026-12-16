@@ -1,5 +1,8 @@
 # Changelog
 
+> **Latest Phase 7.3 increment — December 15, 2026:** [Universal weapon registry and reviewed optimized-potential bridge](docs/PHASE7.3-UNIVERSAL.md). Full pinned WEAP (1,612) and OMOD (13,274) discovery independent of inventory; dynamic exact-level reference and modifier queries; reusable ordinary-slot search and reviewed locked-roll optimization bridge. 456 tests pass (388 Node + 68 Python), exact historical Windows JSON parity; 38/61 original scoped, 39/62 general scoped, 0 definitive grades. Actual legal graph integration, obtainable catalog classification, real benchmark/holdout and Windows smoke validation remain open. No production activation or disposal changes.
+
+
 ## 0.6.0 — Phase 7.3 repository maintenance (2026-12-15)
 
 - Moved TypeScript implementation into `src/`, root Node tests into `tests/`, permanent native evidence into `evidence/`, and expected-output fixtures into `test-fixtures/`.

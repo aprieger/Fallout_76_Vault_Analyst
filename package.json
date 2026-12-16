@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "node generate-data.mjs && tsc && node validate-data.mjs",
-    "test": "node --test tests/test.mjs tests/knowledge.test.mjs tests/evaluation.test.mjs tests/optimization.test.mjs tests/community.test.mjs tests/cli-regression.test.mjs web/service.test.mjs tests/phase7-foundation.test.mjs tests/phase7-knowledge.test.mjs tests/phase7-weapons.test.mjs tests/phase7-research.test.mjs tests/phase7-observations.test.mjs tests/phase7-reference.test.mjs tests/phase7-base-reference.test.mjs tests/phase7-effect-reference.test.mjs tests/phase7-inventory-grading.test.mjs tests/phase7-potential.test.mjs tests/phase7-sustained.test.mjs tests/phase7-expanded.test.mjs tests/phase7-ballistic.test.mjs tests/phase7-specialized.test.mjs tests/phase7-certification.test.mjs",
+    "test": "node --test tests/test.mjs tests/knowledge.test.mjs tests/evaluation.test.mjs tests/optimization.test.mjs tests/community.test.mjs tests/cli-regression.test.mjs web/service.test.mjs tests/phase7-foundation.test.mjs tests/phase7-knowledge.test.mjs tests/phase7-weapons.test.mjs tests/phase7-research.test.mjs tests/phase7-observations.test.mjs tests/phase7-reference.test.mjs tests/phase7-base-reference.test.mjs tests/phase7-effect-reference.test.mjs tests/phase7-inventory-grading.test.mjs tests/phase7-potential.test.mjs tests/phase7-sustained.test.mjs tests/phase7-expanded.test.mjs tests/phase7-ballistic.test.mjs tests/phase7-specialized.test.mjs tests/phase7-certification.test.mjs tests/phase7-universal.test.mjs",
     "import": "node cli.mjs",
     "coverage": "node coverage.mjs",
     "evaluate": "node evaluate.mjs",
