@@ -7,7 +7,7 @@ from reference_base import id_array,templates,trace_template
 MEDIC='001F109B'
 WEAPONS={'weapon:railway-rifle','weapon:tesla-rifle','weapon:auto-grenade-launcher'}
 
-def evaluate(ix,ballistic,specialized):
+def evaluate(ix,ballistic,specialized,weapons=WEAPONS):
     effect=specialized['effects']['crippling']
     need(ix['kywd'][MEDIC]['editorId']=='HasLegendary_Weapon_HealAllies','Unexpected common perk keyword')
     need(ix['kywd']['001E6D6C']['editorId']=='HasLegendary_Weapon_DamageLimb','Unexpected Crippling keyword')
@@ -23,7 +23,7 @@ def evaluate(ix,ballistic,specialized):
     # and all fixed factory includes, including collection alternatives.
     rows=[]
     for r in ballistic['references']+specialized['references']:
-        if r['equipmentId'] not in WEAPONS:continue
+        if r['equipmentId'] not in weapons:continue
         w=ix['weap'][r.get('weapon') or r['native']['weapon']];ds=[t for t in templates(w) if t['default']];need(len(ds)==1 and not ds[0]['properties'],'Ambiguous factory')
         base=trace_template(ds[0],ix);hashes=dict(base['recordHashes']) if 'recordHashes' in base else dict(base['hashes'])
         for choices in r['choices'].values():
@@ -38,7 +38,7 @@ def evaluate(ix,ballistic,specialized):
         need(MEDIC not in id_array(w,'KWDA') and not added,'Medic keyword present in scoped configuration')
         need(effect['effectId'] in r['effects'],'Crippling not statically linked')
         rows.append({'equipmentId':r['equipmentId'],'weapon':w['formId'],'weaponHash':w['payloadSha256'],'checkedModRecordHashes':hashes,'medicKeywordPresent':False})
-    need({r['equipmentId'] for r in rows}==WEAPONS,'Missing Crippling reference scope')
+    need({r['equipmentId'] for r in rows}==weapons,'Missing Crippling reference scope')
     # Check all known effect operations, not just those in the original roll;
     # this yields an explicit compatible-with-scope allowlist, not gameplay legality.
     nonMedic=[]

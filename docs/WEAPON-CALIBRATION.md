@@ -1,5 +1,7 @@
 # Phase 7.3 independent calibration and held-out validation protocol
 
+> Long-term certification protocol. The user-authorized informational MVP uses its own explicitly provisional, same-weapon theoretical baseline and does not require independent calibration before display. This protocol and its thresholds remain for definitive grading only. No independent labels have been measured.
+
 Status: design predeclared, **not measured or approved**. Snapshot 1.7.28.16, master d60b875c08cf37f4afcc6bb698581b2b1d475806e0e0de227a4bbe796af039ed. The original 61 rows and newer 62 rows are regression/acceptance populations, never calibration anchors. Development 10mm and its alternatives are excluded from the pilot holdout. The Handmade base lookup/candidate search was used in development, so it is not held out either.
 
 ## Fixed pilot scope and population

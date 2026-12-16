@@ -9,9 +9,12 @@ import {defaultUserPreferences} from '../dist/evaluation.js';
 import {evaluatorForStore} from '../community-evaluation.mjs';
 import {newState,queues,bulkControls,createChecklist,checklistAction,refreshChecklists,cleanupReport,reconcile} from '../dist/optimization.js';
 import {validateState} from '../state-store.mjs';
+import {estimateOwned,estimateWeapon,previewCatalog,previewScenarios,methodology} from '../weapon-mvp.mjs';
 const now=()=>new Date().toISOString();
 const assert=(x,msg='Invalid request')=>{if(!x)throw Error(msg)};
-const equipment=i=>[4,8].includes(i.stats.filterFlag)||i.category==='protective_apparel';
+const equipment=i=>[4,8].includes(i.stats.filterFlag)||i.category==='weapon'||i.category==='protective_apparel';
+const scenarioOf=b=>{const v=b.weaponScenario??'standard';assert(previewScenarios.some(s=>s.id===v),'Invalid weapon scenario');return v};
+const safePreview=(item,scenario)=>{try{return estimateOwned(item,scenario)}catch{return {status:'unavailable',reason:'Weapon preview evidence/model unavailable; no grade calculated.',estimatedGrade:null,estimatedDps:null,installedPerformance:null,installedGrade:null,certifiedGrade:null,confidence:'Unknown',productionEligible:false}}};
 export function service(dir){
  mkdirSync(dir,{recursive:true,mode:0o700});const path=join(dir,'application.private.json');const lock=path+'.lock';
  const read=()=>{const d=existsSync(path)?JSON.parse(readFileSync(path,'utf8')):{schemaVersion:1,snapshots:[],profiles:[]};assert(d.schemaVersion===1&&Array.isArray(d.snapshots)&&Array.isArray(d.profiles),'Invalid local state');for(const s of d.snapshots)validateState(s.workflow);return d};
@@ -24,10 +27,12 @@ export function service(dir){
  return {handle(action,b={}){
  if(action==='index'){const d=read();return {snapshots:d.snapshots.map(summary),profiles:d.profiles,archetypes:archetypes.records,metadata}}
  if(action==='catalog')return {catalog,legendary,sources,metadata};
- if(action==='preview'){assert(typeof b.text==='string'&&Buffer.byteLength(b.text)<=25*1024*1024,'Invalid or oversized export');const checksum=createHash('sha256').update(b.text).digest('hex'),id='evaluation-'+checksum;const inventory=parseInventory(b.text,catalog,id,legendary);const d=read();const existing=d.snapshots.find(s=>s.id===id);const profiles=d.profiles.length?d.profiles:[profileFromArchetype(archetypes.records[0])];const s={id,createdAt:now(),inventory,...evaluate(inventory,profiles),workflow:newState(id)};pending.clear();const token=randomUUID();pending.set(token,s);return {token,duplicate:!!existing,...summary(s),sample:inventory.items.slice(0,12),matched:inventory.items.filter(equipment).filter(i=>i.match?.status==='matched').length,effects:inventory.items.filter(equipment).flatMap(i=>i.effects).filter(e=>e.match?.status==='matched').length}}
+ if(action==='weaponCatalog')return previewCatalog();
+ if(action==='weaponEstimate'){assert(typeof b.equipmentId==='string'&&b.equipmentId.length<=120&&Number.isSafeInteger(b.level)&&b.level>0&&Array.isArray(b.effects)&&b.effects.length<=4&&b.effects.every(e=>e&&typeof e.effectId==='string'&&e.effectId.length<=120&&Number.isSafeInteger(e.slot)),'Invalid weapon query');return estimateWeapon(b.equipmentId,b.level,b.effects,scenarioOf(b));}
+ if(action==='preview'){assert(typeof b.text==='string'&&Buffer.byteLength(b.text)<=25*1024*1024,'Invalid or oversized export');const checksum=createHash('sha256').update(b.text).digest('hex');let id='evaluation-'+checksum;const d=read();const prior=d.snapshots.find(s=>s.id===id);const missingLegacyWeapon=prior?.inventory.items.some(i=>i.category==='weapon'&&!prior.evaluations.some(e=>e.itemId===i.id))??false;if(missingLegacyWeapon)id+='-mvp1';const inventory=parseInventory(b.text,catalog,id,legendary);const existing=d.snapshots.find(s=>s.id===id);const profiles=d.profiles.length?d.profiles:[profileFromArchetype(archetypes.records[0])];const s={id,createdAt:now(),inventory,...evaluate(inventory,profiles),workflow:newState(id)};pending.clear();const token=randomUUID();pending.set(token,s);return {token,duplicate:!!existing,reimportLegacy:missingLegacyWeapon&&!existing,...summary(s),sample:inventory.items.slice(0,12),matched:inventory.items.filter(equipment).filter(i=>i.match?.status==='matched').length,effects:inventory.items.filter(equipment).flatMap(i=>i.effects).filter(e=>e.match?.status==='matched').length}}
  if(action==='cancel'){pending.delete(b.token);return {ok:true}}
  if(action==='confirm'){const s=pending.get(b.token);assert(s,'Preview expired');const result=write(d=>{if(!d.snapshots.some(x=>x.id===s.id))d.snapshots.push(s);return {id:s.id}});pending.delete(b.token);return result}
- if(action==='snapshot'){const s=get(read(),b.id);return {...summary(s),rows:rows(s),checklists:s.workflow.checklists,history:s.workflow.history}}
+ if(action==='snapshot'){const s=get(read(),b.id),scenario=scenarioOf(b);return {...summary(s),rows:rows(s).map(r=>({...r,weaponPreview:safePreview(r.item,scenario)})),weaponScenario:scenario,weaponMethodology:methodology,weaponScenarios:previewScenarios,legacyMissingWeapons:s.inventory.items.filter(i=>i.category==='weapon'&&!s.evaluations.some(e=>e.itemId===i.id)).length,checklists:s.workflow.checklists,history:s.workflow.history}}
  if(action==='report'){const s=get(read(),b.id);return cleanupReport(rows(s),s.workflow,now())}
  if(action==='compare'){const d=read(),a=get(d,b.id),c=get(d,b.other);return {before:summary(a),after:summary(c),candidates:reconcile(rows(a),rows(c)),warning:'Candidates are uncertain; no decisions transferred.'}}
  if(action==='export')return read();

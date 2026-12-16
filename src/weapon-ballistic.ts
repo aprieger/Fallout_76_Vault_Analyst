@@ -42,19 +42,21 @@ function effectBonus(e:Evidence,n:string,c:Scenario):number|null{
  if(n==='furious')return c.onslaughtStacks*.05; // historical publisher fixed-stack sensitivity only
  return n==='executioners'&&c.targetHealth<=e.locked.executioners.threshold.value?e.locked.executioners.bonus:0;
 }
-function candidate(r:Ref,rc:Choice,mc:Choice|null,effects:string[],c:Scenario,h:Hypothesis,e:Evidence){
+export interface InformationalEffectInputs {known:string[];bonuses:Record<string,number>;inactiveReasons:Record<string,string>;allowManualRapid:boolean;targetHealth:number;explosiveRatio?:number}
+function candidate(r:Ref,rc:Choice,mc:Choice|null,effects:string[],c:Scenario,h:Hypothesis,e:Evidence,preview?:InformationalEffectInputs){
  const ops=[...rc.operations,...(mc?.operations??[])];const by=(k:number)=>ops.filter(o=>o.property===k).map(o=>o.value);const has=(x:string)=>effects.includes(x);const n=r.raw;
  if([0,4,25,28,106].some(k=>by(k).length>1)||r.fixedBlockers.length||r.templateTraceBlockers.some(x=>x!=='keyword_null_operation_unresolved'))return null;
  const automatic=Boolean(n.flags&32768)||by(25).length===1,bolt=Boolean(n.flags&4194304),seq=Boolean(n.flags&33554432);
  const speedOp=ops.find(o=>o.property===0);let speed=n.speed,rate:number,timing:string;
  if(speedOp){if(speedOp.function===0)speed=speedOp.value;else if(speedOp.function===2)speed+=speedOp.value;else return null;}
  if(automatic){if(bolt||seq||by(4).length)return null;rate=9.1*speed*(has('rapid')?1.25:1);timing='historical-auto-9.1-times-native-speed';}
- else if(bolt||seq){if(speedOp||by(4).length||has('rapid'))return null;rate=r.equipmentId===ids[4]?.3:.5;timing=seq?'sequential-raw-reload-sensitivity':'bolt-rounded-rate-sensitivity';}
- else{if(speedOp||has('rapid'))return null;rate=1/(n.attackDelaySeconds*percentFactor(by(4),h));timing='manual-native-delay-sensitivity';}
+ else if(bolt||seq){if(speedOp||by(4).length||has('rapid')&&!preview?.allowManualRapid)return null;rate=(r.equipmentId===ids[4]?.3:.5)*(has('rapid')?1.25:1);timing=(seq?'sequential-raw-reload-sensitivity':'bolt-rounded-rate-sensitivity')+(has('rapid')?'-rapid-rate-hypothesis':'');}
+ else{if(speedOp||has('rapid')&&!preview?.allowManualRapid)return null;rate=(has('rapid')?1.25:1)/(n.attackDelaySeconds*percentFactor(by(4),h));timing=has('rapid')?'manual-native-delay-rapid-rate-hypothesis':'manual-native-delay-sensitivity';}
  const rawCapacity=n.capacityUnits*percentFactor([...by(12),...(has('quad')?[3]:[])],h);if(!Number.isSafeInteger(rawCapacity)||rawCapacity<=0||!positive(rate))return null;
  const reload=n.reloadAnimationSeconds/(n.reloadSpeed*percentFactor([...by(76),...(has('swift')?[Math.fround(.15)]:[])],h));
- const base=r.channel.point*percentFactor(by(28),h);const bonuses=effects.map(x=>effectBonus(e,x,c));if(bonuses.some(x=>x===null))return null;
- const damage=base*(1+by(106).reduce((a,b)=>a+b,0)+(bonuses as number[]).reduce((a,b)=>a+b,0));
+ const base=r.channel.point*percentFactor(by(28),h);const bonuses=effects.map(x=>preview&&Object.hasOwn(preview.bonuses,x)?preview.bonuses[x]:effectBonus(e,x,c));if(bonuses.some(x=>x===null))return null;
+ const direct=base*(1+by(106).reduce((a,b)=>a+b,0)+(bonuses as number[]).reduce((a,b)=>a+b,0));
+ const damage=direct+(has('explosive')&&preview?.explosiveRatio?(h==='additive-percent'?base:direct)*preview.explosiveRatio:0);
  const last=has('last-shot')?.25*(h==='additive-percent'?base:damage):0;
  const dps=candidateCycleDps({kind:r.equipmentId===ids[3]?'heavy-magazine':'magazine',damagePerAttack:damage+last/rawCapacity,attacksPerSecond:rate,magazine:rawCapacity,reloadSeconds:reload,startupSeconds:0});
  return {receiver:rc.root,magazine:mc?.root??null,automatic,timing,capacity:rawCapacity,attacksPerSecond:rate,reloadSeconds:reload,damagePerAttack:damage,projectilesPerAttack:has('two-shot')?2:1,projectileDamageDistribution:has('two-shot')?'unresolved-aggregate-perfect-hits-only':null,lastShotExpectedBonus:last,expectedDamagePerMagazine:damage*rawCapacity+last,sustainedDps:dps,grade:null,productionEligible:false};
@@ -64,11 +66,11 @@ export const cripplingInactiveReason='Direct-health-only scenario; shared attack
 export function limbScopeAllows(scope:DirectLimbScope|undefined,equipmentId:string,roll:string[]):boolean {
  return !!scope&&scope.schemaVersion===1&&scope.grade===null&&scope.productionEligible===false&&scope.effectId==='effect:w:2:crippling'&&scope.medicKeyword==='001F109B'&&scope.references.some(r=>r.equipmentId===equipmentId&&r.medicKeywordPresent===false)&&roll.includes(scope.effectId)&&roll.every(id=>scope.allowedOtherEffectIds.includes(id));
 }
-export function evaluateBallisticRoll(r:Ref,roll:string[],c:Scenario,e:Evidence,scope?:DirectLimbScope){
+export function evaluateBallisticRoll(r:Ref,roll:string[],c:Scenario,e:Evidence,scope?:DirectLimbScope,preview?:InformationalEffectInputs){
  requireValid(roll.length<=4&&new Set(roll.map(x=>x.split(':')[2])).size===roll.length&&Object.values(c).every(finite)&&c.healthFraction>=0&&c.healthFraction<=1&&c.targetHealth>=0&&c.targetHealth<=1&&c.healthPoints>=0&&c.caps>=0&&c.addictions>=0&&c.conditionRatio>=0&&Number.isSafeInteger(c.onslaughtStacks)&&c.onslaughtStacks>=0&&c.onslaughtStacks<=9,'Invalid scenario or roll');
- const names=roll.map(effectName);if(roll.some((id,i)=>!r.effects.includes(id)||(!supported.has(names[i])&&!(names[i]==='crippling'&&limbScopeAllows(scope,r.equipmentId,roll)))))return null;
+ const names=roll.map(effectName);if(roll.some((id,i)=>!preview?.known.includes(id)&&(!r.effects.includes(id)||(!supported.has(names[i])&&!(names[i]==='crippling'&&limbScopeAllows(scope,r.equipmentId,roll))))))return null;
  const rs=r.choices[REC].filter(x=>x.blocker===null),ms=r.choices[MAG]?.filter(x=>x.blocker===null)??[null];
- return {roll,scenario:c,inactiveEffects:names.filter(n=>n in inactiveReasons||n==='crippling').map(n=>({effectId:e.effects[n].effectId,reason:n==='crippling'?cripplingInactiveReason:inactiveReasons[n]})),alternatives:(['additive-percent','compound-percent'] as const).map(h=>{const candidates=rs.flatMap(rc=>ms.flatMap(mc=>{const v=candidate(r,rc,mc,names,c,h,e);return v?[v]:[];})).sort((a,b)=>b.sustainedDps-a.sustainedDps||a.receiver.localeCompare(b.receiver)||String(a.magazine).localeCompare(String(b.magazine)));return {hypothesis:h,factory:candidates.find(x=>x.receiver===r.defaults[REC]&&x.magazine===(r.defaults[MAG]??null))??null,best:candidates[0]??null,candidates};}),globalOptimum:null,grade:null,productionEligible:false};
+ return {roll,scenario:c,inactiveEffects:names.filter(n=>n in inactiveReasons||n==='crippling'||preview&&Object.hasOwn(preview.inactiveReasons,n)).map(n=>({effectId:roll[names.indexOf(n)],reason:n==='crippling'?cripplingInactiveReason:preview?.inactiveReasons[n]??inactiveReasons[n]})),alternatives:(['additive-percent','compound-percent'] as const).map(h=>{const candidates=rs.flatMap(rc=>ms.flatMap(mc=>{const v=candidate(r,rc,mc,names,c,h,e,preview);return v?[v]:[];})).sort((a,b)=>b.sustainedDps-a.sustainedDps||a.receiver.localeCompare(b.receiver)||String(a.magazine).localeCompare(String(b.magazine)));return {hypothesis:h,factory:candidates.find(x=>x.receiver===r.defaults[REC]&&x.magazine===(r.defaults[MAG]??null))??null,best:candidates[0]??null,candidates};}),globalOptimum:null,grade:null,productionEligible:false};
 }
 export function evaluateBallistic(e:Evidence,items:readonly Item[]|null=null,mode:'acceptance'|'general'='general',scope?:DirectLimbScope){
  validateBallistic(e);

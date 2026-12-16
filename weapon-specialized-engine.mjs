@@ -27,6 +27,24 @@ function bonus(e,n,c){
  if(n==='furious')return c.onslaughtStacks*.05;
  return 0;
 }
+/** Shared theoretical effect inputs for the informational single-projectile ranged MVP.
+ * General/ranged native target and star match are provisional applicability, not approval.
+ * Unknown, melee-only, explosive and unmodeled interactions are never neutralized. */
+export function previewDirectLegendary(e,roll,c){
+ const bonuses={},inactiveReasons={},known=[];let explosiveRatio=0;
+ for(const id of roll){const n=name(id),f=e.effects[n],slot=Number(id.split(':')[2]);
+  if(!f||f.effectId!==id||f.slot!==slot||f.blockers.length||!(supported.has(n)||['explosive','hunters','glowing'].includes(n))||!['ma_legendarycrafting_weapon','ma_legendarycrafting_weaponranged'].includes(f.targetEditorId)||f.attach!==['','001E32C8','004E89A8','004E89A9','004E89AA'][slot])continue;
+  if(n==='explosive'){const op=f.operations.filter(o=>o.property===94&&o.function===2&&o.linkedFormId==='007A6C35');if(op.length!==1||op[0].actorValueParameter!==20)continue;explosiveRatio=op[0].actorValueParameter/100;}
+  const b=bonus(e,n,c);if(b===null||!Number.isFinite(b)||b<0)continue;
+  known.push(id);bonuses[n]=b;
+  if(n in inactive)inactiveReasons[n]=inactive[n];
+  else if(n==='hunters')inactiveReasons[n]='fixed non-animal target';
+  else if(n==='glowing')inactiveReasons[n]='no kills or radiation feedback';
+  else if(n==='executioners'&&c.targetHealth>e.locked.executioners.threshold.value)inactiveReasons[n]='target above executioner threshold';
+  else if(n==='instigating'&&b===0)inactiveReasons[n]='target below native Instigating threshold';
+ }
+ return {known,bonuses,inactiveReasons,allowManualRapid:known.includes('effect:w:2:rapid'),targetHealth:c.targetHealth,explosiveRatio};
+}
 function choices(r){
  // Full Cartesian search over unique supported mechanical signatures in each fixed
  // factory slot. Equivalent roots remain recorded in native evidence. No cross-slot
@@ -38,7 +56,7 @@ function choices(r){
  });
  let all=[[]];for(const a of arrays){guard(all.length*a.length<=10000,'Configuration candidate limit');all=all.flatMap(x=>a.map(v=>[...x,v]));}return all;
 }
-function projection(r,mods,names,c,h,e){
+function projection(r,mods,names,c,h,e,preview){
  const n=r.native.raw,ops=mods.flatMap(x=>x.operations),by=k=>ops.filter(o=>o.property===k),vs=k=>by(k).map(o=>o.value),has=x=>names.includes(x);
  if(new Set(ops.map(o=>`${o.record}:${o.offset}`)).size!==ops.length||[0,4,25,28,106].some(k=>by(k).length>1))return null;
  if(n.ammoUnitsPerAttack!==1||!pos(n.reloadAnimationSeconds)||!pos(n.reloadSpeed)||r.native.trace.blockers.length||r.factoryBlockers.length)return null;
@@ -51,9 +69,9 @@ function projection(r,mods,names,c,h,e){
  // Tesla automatic has a native SET delay, distinct from the historical speed model.
  // Use the delay-based branch as an explicit sensitivity; other auto weapons reuse
  // the existing historical factor, not a current-patch animation measurement.
- if(auto&&d?.function===0){rate=1/delay;timing='automatic-set-delay-sensitivity';if(has('rapid'))return null;}
+ if(auto&&d?.function===0){rate=1/delay;timing='automatic-set-delay-sensitivity';if(has('rapid')){if(!preview?.allowManualRapid)return null;rate*=1.25;timing+='-rapid-rate-hypothesis';}}
  else if(auto){if(d)return null;rate=9.1*speed*(has('rapid')?1.25:1);timing='historical-auto-speed-sensitivity';}
- else {if(has('rapid')||so)return null;rate=1/delay;timing='native-delay-sensitivity';}
+ else {if((has('rapid')&&!preview?.allowManualRapid)||so)return null;rate=1/delay*(has('rapid')?1.25:1);timing=has('rapid')?'native-delay-rapid-rate-hypothesis':'native-delay-sensitivity';}
  if(!pos(rate))return null;
  // Core ammo: distinct fields for capacity versus charge. Quad and ammo-health
  // perk duplicates are alternative representations, NEVER multiplied twice.
@@ -69,25 +87,26 @@ function projection(r,mods,names,c,h,e){
  const units=core?Math.floor(capacityUnits*fraction+1e-9):Number.isSafeInteger(capacityUnits)?capacityUnits:Math.floor(capacityUnits+1e-9); // floor is explicit sensitivity, not runtime rounding certification
  if(!Number.isSafeInteger(units)||units<=0)return null;
  const reload=n.reloadAnimationSeconds/(n.reloadSpeed*percentFactor([...vs(76),...(has('swift')?[Math.fround(.15)]:[])],h));
- const bs=names.map(x=>bonus(e,x,c));if(bs.some(x=>x===null))return null;
+ const bs=names.map(x=>preview&&Object.hasOwn(preview.bonuses,x)?preview.bonuses[x]:bonus(e,x,c));if(bs.some(x=>x===null))return null;
  const factor=1+vs(106).reduce((a,b)=>a+b,0)+bs.reduce((a,b)=>a+b,0);if(!pos(factor))return null;
  const nativeChannels=r.kind==='explosion'?[{channel:'EXPL',damageTypeId:null,...r.payload.explosionCurve}]:r.native.channels;
  if(r.kind==='explosion'&&(vs(28).length||vs(77).length))return null;
  // No multiplying an aggregate curve by projectile count. Typed OMOD applies
  // only to the exact DAMA type, never also to CVT0. Unmatched types are retained.
- const channels=nativeChannels.map(ch=>{const modifiers=ch.channel==='DAMA'?by(77).filter(o=>o.value1Raw===parseInt(ch.damageTypeId,16)).map(o=>o.value):ch.channel==='CVT0'?vs(28):[];const base=ch.point*percentFactor(modifiers,h);const damage=base*factor;const last=has('last-shot')?.25*(h==='additive-percent'?base:damage):0;return {channel:ch.channel,damageTypeId:ch.damageTypeId,curveId:ch.curveId,nativePoint:ch.point,baseDamage:base,damagePerAttack:damage,lastShotExpectedBonus:last,expectedDamagePerMagazine:damage*units+last};});
+ const channels=nativeChannels.map(ch=>{const modifiers=ch.channel==='DAMA'?by(77).filter(o=>o.value1Raw===parseInt(ch.damageTypeId,16)).map(o=>o.value):ch.channel==='CVT0'?vs(28):[];const base=ch.point*percentFactor(modifiers,h);const direct=base*factor;const damage=direct+(has('explosive')&&preview?.explosiveRatio?(h==='additive-percent'?base:direct)*preview.explosiveRatio:0);const last=has('last-shot')?.25*(h==='additive-percent'?base:damage):0;return {channel:ch.channel,damageTypeId:ch.damageTypeId,curveId:ch.curveId,nativePoint:ch.point,baseDamage:base,damagePerAttack:damage,lastShotExpectedBonus:last,expectedDamagePerMagazine:damage*units+last};});
  if(!channels.length)return null;
  const damage=channels.reduce((a,b)=>a+b.damagePerAttack,0),last=channels.reduce((a,b)=>a+b.lastShotExpectedBonus,0),startup=r.spinUp?c.spinUpSeconds:0;
  const dps=candidateCycleDps({kind:r.spinUp?'heavy-magazine':'magazine',damagePerAttack:damage+last/units,attacksPerSecond:rate,magazine:units,reloadSeconds:reload,startupSeconds:startup});
- return {configuration:Object.fromEntries(mods.map(m=>[m.slot,m.root])),factory:mods.every(m=>r.defaults[m.slot]===m.root),hypothesis:h,automatic:auto,timing,capacityUnits,capacity:units,capacityRounding:units===capacityUnits?'exact':core?'floor-after-charge':'floor-ordinary-hypothesis',coreChargeFraction:core?fraction:null,coreCapacityInterpretation:core?'one matched capacity/health modifier per effect; not both':null,attacksPerSecond:rate,reloadSeconds:reload,startupSeconds:startup,channels,damagePerAttack:damage,projectilesPerAttack:n.projectiles+(has('two-shot')?1:0),projectileDistribution:n.projectiles>1?'aggregate curve once; equal pellet share not asserted':has('two-shot')?'aggregate bonus only; split unresolved':null,lastShotExpectedBonus:last,expectedDamagePerMagazine:damage*units+last,sustainedDps:dps,grade:null,productionEligible:false};
+ return {configuration:Object.fromEntries(mods.map(m=>[m.slot,m.root])),factory:mods.every(m=>r.defaults[m.slot]===m.root),hypothesis:h,automatic:auto,timing,capacityUnits,capacity:units,capacityRounding:units===capacityUnits?'exact':core?'floor-after-charge':'floor-ordinary-hypothesis',coreChargeFraction:core?fraction:null,coreCapacityInterpretation:core?'one matched capacity/health modifier per effect; not both':null,attacksPerSecond:rate,reloadSeconds:reload,startupSeconds:startup,channels,damagePerAttack:damage,projectilesPerAttack:n.projectiles+(has('two-shot')?1:0),projectileDistribution:n.projectiles>1?(preview&&has('two-shot')?'aggregate curve once; Two Shot bonus once; pellet share not asserted':'aggregate curve once; equal pellet share not asserted'):has('two-shot')?'aggregate bonus only; split unresolved':null,lastShotExpectedBonus:last,expectedDamagePerMagazine:damage*units+last,sustainedDps:dps,grade:null,productionEligible:false};
 }
-export function evaluateSpecializedRoll(r,roll,c,e,scope){
+export function evaluateSpecializedRoll(r,roll,c,e,scope,preview){
  guard(roll.length<=4&&new Set(roll.map(x=>x.split(':')[2])).size===roll.length&&Object.values(c).every(Number.isFinite)&&c.healthFraction>=0&&c.healthFraction<=1&&c.targetHealth>=0&&c.targetHealth<=1&&c.coreChargeFraction>0&&c.coreChargeFraction<=1&&c.spinUpSeconds>=0&&c.onslaughtStacks>=0&&c.onslaughtStacks<=9,'Invalid roll or scenario');
- const names=roll.map(name);if(roll.some((x,i)=>!r.effects.includes(x)||(!supported.has(names[i])&&!(names[i]==='crippling'&&limbScopeAllows(scope,r.equipmentId,roll)))))return null;
+ const names=roll.map(name);if(roll.some((x,i)=>!r.effects.includes(x)||(!supported.has(names[i])&&!preview?.known.includes(x)&&!(names[i]==='crippling'&&limbScopeAllows(scope,r.equipmentId,roll)))))return null;
  // Explosion and multi-pellet Two Shot interaction is not aggregate single projectile.
- if(names.includes('two-shot')&&(r.kind==='explosion'||r.kind==='shotgun'))return null;
- const configs=choices(r);const alternatives=hypotheses.map(h=>{const candidates=configs.map(m=>projection(r,m,names,c,h,e)).filter(Boolean).sort((a,b)=>b.sustainedDps-a.sustainedDps||JSON.stringify(a.configuration).localeCompare(JSON.stringify(b.configuration)));return {hypothesis:h,factory:candidates.find(x=>x.factory)??null,best:candidates[0]??null,candidates};});
- return {roll,scenario:c,inactiveEffects:names.filter(n=>n in inactive||n==='crippling').map(n=>({effectId:e.effects[n].effectId,reason:n==='crippling'?cripplingInactiveReason:inactive[n]})),alternatives,globalOptimum:null,grade:null,productionEligible:false};
+ if(names.includes('two-shot')&&(r.kind==='explosion'||r.kind==='shotgun')&&!preview)return null;
+ if(names.includes('explosive')&&(!preview?.explosiveRatio||r.kind==='explosion'))return null;
+ const configs=choices(r);const alternatives=hypotheses.map(h=>{const candidates=configs.map(m=>projection(r,m,names,c,h,e,preview)).filter(Boolean).sort((a,b)=>b.sustainedDps-a.sustainedDps||JSON.stringify(a.configuration).localeCompare(JSON.stringify(b.configuration)));return {hypothesis:h,factory:candidates.find(x=>x.factory)??null,best:candidates[0]??null,candidates};});
+ return {roll,scenario:c,inactiveEffects:names.filter(n=>n in inactive||n==='crippling'||preview&&Object.hasOwn(preview.inactiveReasons,n)).map(n=>({effectId:e.effects[n].effectId,reason:n==='crippling'?cripplingInactiveReason:preview?.inactiveReasons[n]??inactive[n]})),alternatives,globalOptimum:null,grade:null,productionEligible:false};
 }
 export function evaluateSpecialized(e,items=null,mode='general',scope){
  validateSpecialized(e);

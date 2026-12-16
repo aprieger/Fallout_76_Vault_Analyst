@@ -3,6 +3,7 @@ import {assertSafeJson,finite,requireValid} from './foundation-validation.js';
 import {candidateCycleDps} from './weapon-models.js';
 import {linearPosition} from './scoring.js';
 import {resolveConfiguration} from './configuration.js';
+import type {InformationalEffectInputs} from './weapon-ballistic.js';
 import type {Item} from './importer.js';
 type Op={record:string;offset:number;property:number;function:number;type:number;value:number;value1Raw:number;value2Raw:number};
 type Choice={root:string;editorId:string;slot:string;rootHash:string;recordHashes:Record<string,string>;operations:Op[];blocker:string|null};
@@ -47,11 +48,11 @@ function validate(e:Evidence){
 /** Explicit alternative stacking hypotheses, not statistical or physical bounds. */
 export function percentFactor(values:number[],h:Hypothesis){requireValid(['additive-percent','compound-percent'].includes(h)&&values.every(x=>finite(x)&&x>-1),'Invalid percentage operands');const v=h==='additive-percent'?1+sum(values):product(values.map(x=>1+x));requireValid(positive(v),'Nonpositive combined multiplier');return v;}
 /** Uses the same cycle engine as the previous checkpoint. Different timing families remain labeled. */
-function evaluatePair(p:Pistol,r:Choice,m:Choice|null,roll:Roll,h:Hypothesis,e:Evidence,acquired=false){
+function evaluatePair(p:Pistol,r:Choice,m:Choice|null,roll:Roll,h:Hypothesis,e:Evidence,acquired=false,preview?:InformationalEffectInputs){
  const n=p.native,ops=[...r.operations,...(m?.operations??[])];const by=(k:number)=>ops.filter(o=>o.property===k).map(o=>o.value);const has=(k:string)=>roll.effects.includes(k);
  if([4,25,28,106].some(k=>by(k).length>1)||(!acquired&&by(0).length>1))return null;
  const automatic=by(25).length===1,rapid=has(E(2,'rapid')),swift=has(E(3,'swift')),quad=has(E(1,'quad'));
- if(rapid&&!automatic)return null; // speed versus manual or bolt animation interaction remains unknown
+ if(rapid&&!automatic&&!preview?.allowManualRapid)return null; // speed versus manual or bolt animation interaction remains unknown
  const speed=ops.find(o=>o.property===0&&o.function===0),speedScale=ops.filter(o=>o.property===0&&o.function===1),allSpeed=ops.filter(o=>o.property===0);let rate:number, timing:string;
  const prime=acquired&&['00470A07','00470A08'].includes(r.root);
  if(prime){requireValid(speedScale.length===1&&speedScale[0].record==='004709B1'&&speedScale[0].value===Math.fround(-.1)&&allSpeed.length===(automatic?2:1),'Unresolved Prime speed operands');}
@@ -61,14 +62,17 @@ function evaluatePair(p:Pistol,r:Choice,m:Choice|null,roll:Roll,h:Hypothesis,e:E
   if(allSpeed.length||by(4).length)return null; // no speculative receiver speed scaling on bolt action
   rate=p.equipmentId===identities[4]?3.3:.6;timing=n.sequentialReloadKeyword?'sequential-reload-raw-field-sensitivity':p.equipmentId===identities[4]?'bolt-pipe-raw-field-sensitivity':'bolt-rounded-rate-sensitivity';
  }
+ if(rapid&&!automatic){rate*=1.25;timing+='-rapid-rate-hypothesis';}
  const capacityRaw=n.capacity*percentFactor([...by(12),...(quad?[3]:[])],h);if(!Number.isSafeInteger(capacityRaw))return null;
  const reload=n.nativeReloadAnimationSeconds/percentFactor([...by(76),...(swift?[Math.fround(.15)]:[])],h);
  const base=n.damageCurvePoint*percentFactor(by(28),h);
  const exec=has(E(1,'executioners'))&&roll.targetHealthFraction<=e.rollEvidence.executioners.threshold.value?e.rollEvidence.executioners.bonus:0;
  // Target-specific actor-value operand is not an unconditional damage bonus.
  const conditional=acquired&&roll.scorchedTarget?sum(ops.filter(o=>o.property===94&&o.value1Raw===0x58d36).map(o=>o.value/100)):0;
- const ordinaryDamage=base*(1+sum(by(106))+exec);
- const damage=conditional===0?ordinaryDamage:h==='additive-percent'?base*(1+sum(by(106))+exec+conditional):ordinaryDamage*(1+conditional);
+ const extra=preview?sum(roll.effects.filter(id=>id!==E(1,'executioners')).map(id=>preview.bonuses[id.split(':').at(-1)!]??0)):0;
+ const ordinaryDamage=base*(1+sum(by(106))+exec+extra);
+ const direct=conditional===0?ordinaryDamage:h==='additive-percent'?base*(1+sum(by(106))+exec+conditional):ordinaryDamage*(1+conditional);
+ const damage=direct+(has(E(2,'explosive'))&&preview?.explosiveRatio?(h==='additive-percent'?base:direct)*preview.explosiveRatio:0);
  const last=has(E(2,'last-shot'))?base*e.rollEvidence.lastShot.chance.value/100*e.rollEvidence.lastShot.bonus:0;
  // Additive versus final-shot Last Shot stacking unresolved with damage-changing receivers.
  // Report two interpretations, using the existing hypothesis dimension for disclosure.
@@ -77,14 +81,14 @@ function evaluatePair(p:Pistol,r:Choice,m:Choice|null,roll:Roll,h:Hypothesis,e:E
  const sustainedDps=candidateCycleDps({kind:'magazine',damagePerAttack:expectedDamagePerMagazine/capacityRaw,attacksPerSecond:rate,magazine:capacityRaw,reloadSeconds:reload,startupSeconds:0});
  return {receiver:r.root,magazine:m?.root??null,automatic,timing,capacity:capacityRaw,attacksPerSecond:rate,reloadSeconds:reload,damagePerAttack:damage,expectedDamagePerMagazine,lastShotExpectedBonus:lastExtra,sustainedDps,hypothesis:h,grade:null,productionEligible:false};
 }
-function evaluateRoll(p:Pistol,roll:Roll,e:Evidence,acquired=false){
+function evaluateRoll(p:Pistol,roll:Roll,e:Evidence,acquired=false,preview?:InformationalEffectInputs){
  requireValid(finite(roll.targetHealthFraction)&&roll.targetHealthFraction>=0&&roll.targetHealthFraction<=1&&roll.effects.length<=4&&new Set(roll.effects.map(x=>x.split(':')[2])).size===roll.effects.length,'Invalid roll');
- if(roll.effects.some(x=>!supported.includes(x)))return null;
+ if(roll.effects.some(x=>!supported.includes(x)&&!preview?.known.includes(x)))return null;
  // Only the pinned 10mm roll evidence currently establishes target/attachment links for these effects.
- if(roll.effects.length&&p.equipmentId!==identities[0])return null;
+ if(roll.effects.length&&p.equipmentId!==identities[0]&&(!preview||!roll.effects.every(x=>preview.known.includes(x))))return null;
  const rs=p.choices[rec].filter(c=>c.blocker===null),ms=p.choices[mag]?.filter(c=>c.blocker===null)??[null];
  const alternatives=(['additive-percent','compound-percent'] as const).map(h=>{
-  const candidates=rs.flatMap(r=>ms.flatMap(m=>{const v=evaluatePair(p,r,m,roll,h,e,acquired);return v?[v]:[];})).sort((a,b)=>b.sustainedDps-a.sustainedDps||a.receiver.localeCompare(b.receiver)||String(a.magazine).localeCompare(String(b.magazine)));
+  const candidates=rs.flatMap(r=>ms.flatMap(m=>{const v=evaluatePair(p,r,m,roll,h,e,acquired,preview);return v?[v]:[];})).sort((a,b)=>b.sustainedDps-a.sustainedDps||a.receiver.localeCompare(b.receiver)||String(a.magazine).localeCompare(String(b.magazine)));
   const factory=candidates.find(c=>c.receiver===p.defaults[rec]&&c.magazine===(p.defaults[mag]??null))??null;
   return {hypothesis:h,factory,bestEvaluatedCandidate:candidates[0]??null,candidates};
  });
@@ -156,4 +160,10 @@ export function evaluateAcquired10mm(e:Evidence,a:AcquiredEvidence){
  const scorched=rolls.map(roll=>evaluateRoll(pistol,{...roll,scorchedTarget:true},e,true)!);
  // Factorial engine retains its exact historical contract for non-Scorched target.
  return { ...historical, references:[{...historical.references[0],choices:pistol.choices,result:results[0]},...historical.references.slice(1)],locked:results.slice(1),scorched,peerBenchmark:null,acquiredReceiverIds:['003C3457','00470A07','00470A08'],acquiredAssumptions:['All other ordinary slots remain factory-fixed; verified recipe links do not establish global legality.','Prime slowdown is applied to modeled rate after automatic speed SET, or to inverse manual delay; historical publisher corroboration, not runtime proof.','Non-Scorched scenarios do not activate STAT_DmgVsScorched. Separate Scorched scenarios vary additive versus final multiplier interpretation; not physical bounds.','Ammo DATA/DNAM identical, acquired projectile overrides have no linked EXPL; ideal direct-hit primary channel only. Base projectile record absent.']};
+}
+
+/** Exact-level informational preview; existing candidate mechanics, no release promotion. */
+export function evaluatePistolPreview(e:Evidence,a:AcquiredEvidence,equipmentId:string,level:number,roll:Roll,preview?:InformationalEffectInputs){
+ validate(e);const p=e.pistols.find(x=>x.equipmentId===equipmentId&&x.native.level===level);if(!p)return null;
+ const acquired=p.equipmentId===identities[0];return evaluateRoll(acquired?acquiredPistol(e,a):p,roll,e,acquired,preview);
 }

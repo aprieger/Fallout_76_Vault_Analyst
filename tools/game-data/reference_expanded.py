@@ -15,7 +15,7 @@ TIMING={0,4,76}; NUMERIC=TIMING|{12,28,106}
 # Pinned xEdit enum: aim model, scope, sound, cosmetic, sneak-only properties.
 SAFE = SAFE | {22,*range(33,50),52,53,54,55,56,57,58,59,66,67,68,69,70,71,72,74,78,89,101,103,107,108,113,114}
 
-def choice(ix,mid,default,slot,ballistic=False,ammo=None,specialized=False,projectile=None,acquired_10mm=False,changed_layout=False):
+def choice(ix,mid,default,slot,ballistic=False,ammo=None,specialized=False,projectile=None,acquired_10mm=False,changed_layout=False,preview_rank=False):
     r=ix['omod'][mid]; out={'root':mid,'editorId':r['editorId'],'slot':slot,'rootHash':r['payloadSha256'],'operations':[],'blocker':None,'recordHashes':{}}
     try:
         need(not r['flags']&(4|16|256) and not r['editorId'].lower().startswith(('zzz','deprecated','testaudio') if ballistic else ('zzz',)),'retired_or_template_root')
@@ -30,6 +30,8 @@ def choice(ix,mid,default,slot,ballistic=False,ammo=None,specialized=False,proje
             need(all(b[pos+i*7+4:pos+i*7+7]==b'\0\0\1' for i in range(len(children))),'conditional_include')
             for p in ops:
                 k=p['property'];v=p['value1'];v2=p['value2'];fn=p['function'];ty=p['type'];curve=p['curve']
+                if preview_rank and k==10:
+                    need(ty==0 and fn==2 and v2==0 and curve=='00000000' and 0<=v<=100,'unsupported_rank_operand');continue
                 if (k in SAFE or (ballistic and k in (7,73))) and k not in NUMERIC:
                     need(curve=='00000000','linked_handling_curve');continue
                 need(curve=='00000000','linked_combat_curve:'+str(k))
