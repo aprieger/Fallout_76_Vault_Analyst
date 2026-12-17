@@ -9,7 +9,10 @@ export async function simulateFactory(provider,request){
  const roots=Object.entries(g.defaults).map(([slot,id])=>g.roots.find(x=>x.mod.formId===id&&x.mod.slot===slot));
  if(roots.some(x=>!x||x.trace.blocker!==null)||r.trace.blockers.length||r.curveBlockers.length){output.blockers.push('Unresolved factory operations');return output;}
  const ops=roots.flatMap(x=>x.trace.operations);
- output.operationTrace=ops;output.provenance.factoryRoots=roots.map(x=>({formId:x.mod.formId,hash:x.mod.hash,recordHashes:x.trace.recordHashes}));
+ const {inspectNativeOperations}=await import('./dist/modifier-registry.js');
+ const inspection=inspectNativeOperations(ops);
+ output.operationTrace=inspection.trace;
+ if(inspection.blockers.length){output.blockers.push(...inspection.blockers);return output;}output.provenance.factoryRoots=roots.map(x=>({formId:x.mod.formId,hash:x.mod.hash,recordHashes:x.trace.recordHashes}));
  const {projectCycle}=await import('./native-optimizer-engine.mjs');
  const {candidateCycleDps}=await import('./dist/weapon-models.js');
  const lock={equipmentId:r.equipmentId,level,variantId:null,intrinsicMechanicIds:[],effects:[]};

@@ -1,34 +1,36 @@
-# MI-2.1 — historical pack provider and factory adapter
+# MI-2 simulation
 
-Target: feature/mechanical-intelligence-index, verified HEAD e7f070bb4e0752fa23ddfe37fd0d9ca978e2bd79. Additive source-only patch; not a complete MI-2 release. No changes to existing evaluator, inventory state, release or disposal policy.
+The opt-in path consumes the pinned MI-1 historical pack. It remains informational only. The existing evaluator, inventory handling, and release policies remain unchanged.
 
-The provider accepts exactly the operator-validated MI-1 v1 pack (snapshot, pack and dataset hashes supplied in the MI-2 handoff). It checks the manifest digest using original compact Python JSON bytes with the packId member removed, avoiding Python/JS float serialization differences. The pinned pack ID authenticates content against the supplied trusted digest, not publisher identity. A new historical pack requires explicit review and new pins; arbitrary self-hashed packs are intentionally rejected. No SQLite, Python, game files or extraction cache needed at runtime, aside from the selected compiled pack itself. The pack is not distributed in this delivery.
+## Operation registry
 
-Canonical pack IDs and native FormIDs are resolved exactly, level 45 only. Native reference equipmentId remains distinct. Returned knowledge is deeply frozen. The factory adapter calls the existing native projectCycle and candidateCycleDps functions, preserving all eight existing hypothesis corners. It does not optimize or grade; Legendary requests abstain with the complete locked roll intact, because MI-1 lacks the requisite effect evidence. The roll input validates slot sequence and ID namespace, not catalog membership. Scenario labels are accepted only for standard/conditional; for the no-effect direct-hit cycle these are identical. No claim of current live mechanics or legal configuration.
+`src/modifier-registry.ts` provides ordered numeric operations, unit checks, three-state conditions, exact curve lookup and native operand classification. Numeric operations require explicit stages. Ambiguous stages and duplicate source IDs are rejected. Native classification validates decoded operands for the historical direct ranged scope. The existing projector retains responsibility for family-specific arithmetic and scoped native behavior. Classification alone does not establish runtime semantics.
 
-## Windows integration
+## Candidate simulation
 
-From a clean feature checkout at the stated HEAD:
+`simulation-candidates.mjs` uses the existing native projector and ordinary configuration search with arithmetic grouping. Each of eight hypotheses is evaluated separately. Search limits and unresolved legality are reported. The grade uses matched hypothesis results and the existing relative score thresholds. Factory mode has no grade. The graph population remains incomplete and no legal optimum is certified.
+
+Legendary preview requires an explicit selection of `pinned-legacy-preview-v1`. This adapter reads the existing two repository evidence files after verifying their SHA-256 digests and checks their historical source identity against the pack. It uses the existing preview interpreter and scenarios. The pack itself contains no Legendary evidence. Unsupported rolls abstain and retain all slots. New effects and named variants require evidence and validation. This temporary adapter should eventually be replaced by a versioned compiler output.
+
+The historical direct model retains existing cadence restrictions, including unsupported Handmade automatic configurations. Candidate search reports a modeled subset and makes no claim of complete gameplay coverage. Scenario assumptions, stacking and timing remain hypotheses. No live patch verification has been performed.
+
+## Windows usage
+
+From the repository root after building, set `$packDir` to the validated MI-1 pack directory.
 
 ```powershell
-git switch feature/mechanical-intelligence-index
-git rev-parse HEAD
-git apply --check C:\path\MI-2.1.patch
-git apply C:\path\MI-2.1.patch
 npm ci
 npm run build
 npm test
 py -3 -m unittest discover -s tools/game-data -v
-$env:MI2_PACK = 'C:\path\knowledge-cache\packs\0ef6ca55ae3ab0df7883a0296fc8ce0b344e97ded19bf83363445a7449e84613'
-node --test tests/mi-knowledge-provider.test.mjs
-node simulation-cli.mjs --pack "$env:MI2_PACK" --weapon weapon:10mm-pistol --level 45 --scenario standard
-node simulation-cli.mjs --pack "$env:MI2_PACK" --weapon weapon:handmade-rifle --level 45 --scenario standard
+$env:MI2_PACK = $packDir
+npm test
+npm run simulate:weapon -- --pack "$packDir" --weapon weapon:10mm-pistol --level 45 --mode candidates
+npm run simulate:weapon -- --pack "$packDir" --weapon weapon:10mm-pistol --level 45 --mode candidates --scenario conditional --effect-evidence pinned-legacy-preview-v1 --effects '[{"slot":1,"effectId":"effect:w:1:quad"}]'
 ```
 
-Check $LASTEXITCODE after each command. No automatic activation. Run with existing compiled dist. The existing npm test script is unchanged, so run the MI-2 test explicitly. The CLI uses direct node invocation rather than a package script to avoid touching existing package configuration.
+PowerShell versions differ in native JSON argument quoting. If the last command fails to parse, use PowerShell 7 with `$PSNativeCommandArgumentPassing = 'Standard'`. Use `--limit 100` for a bounded search. The environment variable enables the real-pack acceptance test. Unset it after testing.
 
-## Verification and limitations
+## Remaining work
 
-Linux Node 22.16.0: four standalone tests passed, one real-pack acceptance test skipped. No complete checkout, generated pack, dist or locked dependencies available here. Direct Git transport failed DNS; source inspected through GitHub connector. No actual DPS, real-pack load, legacy parity, Windows build or full regression executed. Previous 411 Node/91 Python baseline and real native MI-1 acceptance are user-reported. Do not count this as passing MI-2 acceptance. The proposed factory adapter is integration-untested. Governance spec located in Library, only relevant scoring excerpt reviewed; separate implementation plan and MI-0/1 report not found in inspected locations. No remote write attempted.
-
-Next increment: execute the real-pack acceptance and compare factory cycles with existing native projector; introduce typed provider contracts and operation registry extracting existing native dispatch (no duplicate formulas); extend compiler with versioned effect dependencies and parity; expose grouped optimizer and matched-hypothesis grades; run complete regression and safety suite. Maintain research-only eligibility and all unresolved native semantics.
+Extend the compiler with indexed, provenance-preserving Legendary evidence and additional exact identities. Separate the family registry from the historical projector and migrate native arithmetic into the shared registry with per-operation parity. Model more families only with supporting evidence. Add independent calibration, legality review, matched-population comparisons and a reviewed release process. Keep production eligibility false until separately approved.
