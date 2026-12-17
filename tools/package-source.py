@@ -6,7 +6,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 ROOT = Path(__file__).resolve().parents[1]
 DIRS = ('.github', 'src', 'web', 'data', 'docs', 'evidence', 'tests', 'test-fixtures', 'tools')
 ROOT_FILES = {'.gitignore', '.gitattributes', 'package.json', 'package-lock.json', 'tsconfig.json'}
-SUFFIXES = {'.md', '.mjs', '.js', '.ts', '.py', '.ps1', '.json', '.css', '.html', '.yml', '.yaml'}
+SUFFIXES = {'.md', '.mjs', '.js', '.ts', '.py', '.ps1', '.json', '.css', '.html', '.yml', '.yaml', '.sql'}
 GENERATED = {'src/catalog.ts', 'src/gear-data.ts'}
 
 def eligible(path):

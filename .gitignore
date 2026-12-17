@@ -19,6 +19,10 @@ preferences.local.json
 *.private.json.*.tmp
 __pycache__/
 knowledge-cache/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
 external-tools/
 *.esm
 *.ba2

@@ -33,7 +33,12 @@
     "weapon:unified": "node weapon-unified.mjs",
     "weapon:certification": "node weapon-certification.mjs",
     "package:source": "python tools/package-source.py",
-    "weapon:preview": "node weapon-preview-cli.mjs"
+    "weapon:preview": "node weapon-preview-cli.mjs",
+    "knowledge:sync": "node knowledge-index-cli.mjs sync",
+    "knowledge:index": "node knowledge-index-cli.mjs index",
+    "knowledge:query": "node knowledge-index-cli.mjs query",
+    "knowledge:pack": "node knowledge-index-cli.mjs pack",
+    "intelligence:validate": "node knowledge-index-cli.mjs validate"
   },
   "devDependencies": {
     "typescript": "^5.8.3"

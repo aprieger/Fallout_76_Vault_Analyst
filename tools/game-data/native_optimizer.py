@@ -23,10 +23,10 @@ def scope_reflex_projection(ix, root, trace):
     need([(o['property'],o['type'],o['function']) for o in a['operations']]==[(72,1,0)] and [(o['property'],o['type'],o['function']) for o in b['operations']]==[(49,1,0),(47,1,1),(102,1,1),(83,1,1),(30,1,1),(97,1,1),(29,1,1),(31,4,2)] and all(o['curve']=='00000000' for r in (a,b) for o in r['operations']),'Unexpected reflex scope operation')
     return {**trace,'blocker':None,'operations':[],'recordHashes':{r['formId']:r['hash'] for r in (a,b)},'conditionalProjection':'FNAM unresolved; no direct shot/cycle operand if attached in ideal scenario'}
 
-def build(cache,form,level):
+def build(cache,form,level,*,loaded=None,registry=None):
     verify_manifest(cache)
-    loaded=load_pinned_reference_cache(cache);_,ix,tables,archive=loaded
-    reg=discover(read_population(cache,VERSION,MASTER));q=query(reg,form);w=q['weapon']
+    loaded=loaded if loaded is not None else load_pinned_reference_cache(cache);_,ix,tables,archive=loaded
+    reg=registry if registry is not None else discover(read_population(cache,VERSION,MASTER));q=query(reg,form);w=q['weapon']
     need(level in w['levels'],'Unsupported exact native level')
     ref=decode_base_reference(ix,tables,{'equipmentId':'fo76:weap:'+form,'formId':form,'editorId':w['editorId'],'level':level,'count':0})
     del ref['ownedRecords']
