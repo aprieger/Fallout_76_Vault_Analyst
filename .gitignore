@@ -1,0 +1,9 @@
+node_modules/
+dist/
+server-dist/
+data/
+*.sqlite*
+playwright-report/
+test-results/
+.env*
+*.ini
