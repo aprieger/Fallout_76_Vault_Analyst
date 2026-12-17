@@ -67,3 +67,15 @@ test('truncated Legendary candidate search withholds provisional grade',()=>{
  assert.equal(result.estimatedGrade,null);
  assert.ok(result.blockers.some(x=>x.includes('truncated')));
 });
+test('physical channel and timing contracts retain pilot source evidence',()=>{
+ for(const identity of Object.keys(graphs)){
+  const result=simulateCandidates(provider,{identity,level:45});
+  assert.equal(result.physicalMetrics.length,8);
+  for(const [i,metric] of result.physicalMetrics.entries()){
+   assert.equal(metric.damageChannels[0].damagePerAttack,result.cases[i].cycle.damagePerAttack);
+   assert.equal(metric.damageChannels[0].provenance.curveSha256,graphs[identity].reference.channels[0].curveSha256);
+   assert.equal(metric.timing.cycleConvention,'N/r + reload + startup');
+   assert.equal(metric.productionEligible,false);
+  }
+ }
+});

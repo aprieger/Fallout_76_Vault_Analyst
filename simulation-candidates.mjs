@@ -3,6 +3,7 @@ import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {buildCandidateGraph,projectCycle} from './native-optimizer-engine.mjs';
 import {candidateCycleDps} from './dist/weapon-models.js';
+import {describeDirectMagazine} from './dist/simulation-types.js';
 import {searchOrdinaryConfigurations,validateLockedWeapon} from './dist/weapon-optimizer.js';
 import {inspectNativeOperations} from './dist/modifier-registry.js';
 import {validateSpecialized,previewDirectLegendary,scenarios} from './weapon-specialized-engine.mjs';
@@ -66,6 +67,16 @@ export function simulateCandidates(provider,request){
  }
  const result=run(lock,preview);
  output.cases=result.cases;output.searchCoverage=result.coverage;
+ // Channel decomposition is only safe for no-Legendary direct single-channel
+ // cycles. Legendary projectile and conditional contributions remain unresolved.
+ if(!effects.length&&r.channels.length===1&&r.channels[0].channel==='CVT0'){
+  const ch=r.channels[0];
+  output.physicalMetrics=result.cases.map(c=>({
+   hypothesis:c.hypothesis,
+   ...describeDirectMagazine({channelId:ch.channel,damagePerAttack:c.cycle.damagePerAttack,unit:'damage/attack',provenance:{curveId:ch.curveId,curvePath:ch.curvePath,curveSha256:ch.curveSha256}},
+    {family:'magazine',attacksPerSecond:c.cycle.attacksPerSecond,capacity:c.cycle.magazine,reloadSeconds:c.cycle.reloadSeconds,startupSeconds:c.cycle.startupSeconds,cycleConvention:'N/r + reload + startup',status:'historical-hypothesis'})
+  }));
+ }
  if(!result.cases.length){output.blockers.push('Unsupported cycle or unresolved operations');return output;}
  const range=cs=>({min:Math.min(...cs.map(c=>c.sustainedDps)),max:Math.max(...cs.map(c=>c.sustainedDps))});
  output.estimatedDps=range(result.cases);
