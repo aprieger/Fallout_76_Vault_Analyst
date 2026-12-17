@@ -73,15 +73,16 @@ export function simulateCandidates(provider,request){
   const ops=Object.values(c.configuration).flatMap(id=>roots.get(id)?.trace.operations??[]);
   return {hypothesis:c.hypothesis,entries:inspectNativeOperations(ops).trace};
  });
- if(effects.length&&mode==='candidates'){
+ if(effects.length&&mode==='candidates'&&!result.coverage.truncated){
   const baseline=run({...lock,effects:[]},null);
-  if(baseline.cases.length===8&&baseline.cases.every(c=>c.sustainedDps>0)){
+  if(!baseline.coverage.truncated&&baseline.cases.length===8&&baseline.cases.every(c=>c.sustainedDps>0)){
    output.baselineDps=range(baseline.cases);
    const scores=result.cases.map((c,i)=>Math.min(100,60*c.sustainedDps/baseline.cases[i].sustainedDps));
    const grade=n=>n>=90?'S':n>=75?'A':n>=60?'B':n>=40?'C':'D';
    output.estimatedGrade={min:Math.min(...scores),max:Math.max(...scores),grades:[grade(Math.min(...scores)),grade(Math.max(...scores))]};
   }
  }
+ if(result.coverage?.truncated)output.blockers.push('Candidate search truncated; provisional grade withheld.');
  output.blockers.push('Historical scenario hypotheses only. Candidate legality, runtime stacking and timing remain unverified.');
  return output;
 }

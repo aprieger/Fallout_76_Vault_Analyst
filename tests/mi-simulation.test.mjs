@@ -61,3 +61,9 @@ test('locked candidate hypotheses match the pinned native preview optimizer',asy
   assert.equal(now.searchCoverage.modeled,old.search.fullyModeledCombinations);
  }
 });
+test('truncated Legendary candidate search withholds provisional grade',()=>{
+ const result=simulateCandidates(provider,{identity:'weapon:10mm-pistol',level:45,mode:'candidates',limit:2,effects:[{slot:1,effectId:'effect:w:1:quad'}],effectEvidence:'pinned-legacy-preview-v1'});
+ assert.equal(result.searchCoverage.truncated,true);
+ assert.equal(result.estimatedGrade,null);
+ assert.ok(result.blockers.some(x=>x.includes('truncated')));
+});
